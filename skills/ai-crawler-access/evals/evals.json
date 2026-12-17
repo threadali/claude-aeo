@@ -1,0 +1,19 @@
+{
+  "skill_name": "ai-crawler-access",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our robots.txt has 'User-agent: GPTBot Disallow: /' and 'User-agent: * Disallow: /blog/'. We use a bot protection service on the CDN. We never show up in ChatGPT or Perplexity answers. The client wants to stay out of AI training. What is wrong and what should robots.txt say?",
+      "expected_output": "Finds the wildcard blocking /blog/ for all search agents, explains search versus training agents, asks for an edge test, gives a paste ready robots.txt that allows search agents and blocks training agents.",
+      "assertions": [
+        "Flags that the wildcard rule blocks the blog for search agents such as OAI-SearchBot and PerplexityBot",
+        "Explains that blocking GPTBot alone does not stop citations and that search agents are separate",
+        "Says the CDN bot protection may block allowed agents and asks for or describes a user agent request test",
+        "Gives a robots.txt that names and allows the search agents and disallows the training agents",
+        "Marks anything it could not test as not checked rather than assuming it passes",
+        "Does not present llms.txt as the fix"
+      ],
+      "files": []
+    }
+  ]
+}

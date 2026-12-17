@@ -1,0 +1,19 @@
+{
+  "skill_name": "aeo-schema",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add schema so ChatGPT and Google AI Overviews cite our guide 'how to choose a commercial roofing contractor'. The guide has an FAQ in a collapsed accordion, written by our estimator Dana Price who has a LinkedIn page. We have no reviews yet. Can you add 5 star review markup and FAQ schema for 10 extra questions we did not put on the page? Will schema make AI cite us?",
+      "expected_output": "Builds a linked graph with Organization, Person with sameAs, Article and FAQPage for visible questions only, refuses invented reviews and hidden FAQs, and says schema helps clarity but does not cause citations.",
+      "assertions": [
+        "Uses @id links between Article, Person and Organization",
+        "Includes a Person node for the author with sameAs to the real profile",
+        "Marks up only the FAQ questions visible on the page, noting accordion content counts as visible",
+        "Refuses to add review markup with no real reviews",
+        "Refuses FAQ markup for questions not on the page and names the spam risk",
+        "States that Google does not require special markup for AI features and that the answer text earns citations"
+      ],
+      "files": []
+    }
+  ]
+}

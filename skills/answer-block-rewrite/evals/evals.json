@@ -1,0 +1,19 @@
+{
+  "skill_name": "answer-block-rewrite",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "This page ranks 6th for 'can you use a pressure washer on composite decking' but AI answers never cite it. Section under H2 'Our Thoughts': 'Many homeowners wonder about this. As mentioned above, composite is different. It can be fine if you are careful, but it might cause damage. Contact us for more.' Rewrite it for AEO. Should I move it to a new URL?",
+      "expected_output": "Turns the heading into a question, puts a direct answer first, removes the cross reference and hedges, adds a specific claim or marks one needed, keeps the URL and explains why.",
+      "assertions": [
+        "Replaces 'Our Thoughts' with a question heading in buyer words",
+        "The rewritten section opens with a direct answer to whether a pressure washer can be used",
+        "Removes 'as mentioned above' and pronouns that point outside the section",
+        "Adds a specific claim such as a pressure limit or nozzle distance, or marks it as a fact needed rather than inventing a source",
+        "Advises keeping the same URL because the intent has not changed",
+        "Shows a before and after with the checks that failed"
+      ],
+      "files": []
+    }
+  ]
+}

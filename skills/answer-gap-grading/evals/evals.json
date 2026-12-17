@@ -1,0 +1,19 @@
+{
+  "skill_name": "answer-gap-grading",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Rank these for a family run boiler repair firm in Bristol. Notes from my checks: Q1 'how much does a boiler service cost in Bristol' ChatGPT said 'prices vary, contact a local engineer', Perplexity cited a national price site from 2022. Q2 'what is a combi boiler' both engines gave a clear sourced answer. Q3 'why does my boiler lose pressure overnight' Perplexity answered well, ChatGPT drifted into general heating advice. Q4 'best smart thermostat' strong answers citing big review sites, and we do not sell thermostats.",
+      "expected_output": "Grades Q1 weak, Q2 strong, Q3 mixed, Q4 strong with low fit; scores gap, fit and proof; puts Q1 in the first wave and Q2 and Q4 last.",
+      "assertions": [
+        "Grades Q1 as weak citing the hedge and the outdated source",
+        "Grades Q2 as strong",
+        "Grades Q3 as mixed because the engines disagree",
+        "Gives Q4 a low fit score because the firm does not sell thermostats",
+        "Scores gap, fit and proof from 1 to 5 and sorts waves by those scores",
+        "Puts Q1 in the first wave and names the local price data the firm can add"
+      ],
+      "files": []
+    }
+  ]
+}

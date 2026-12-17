@@ -1,0 +1,21 @@
+{
+  "skill_name": "answer-first-writing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an AEO article answering 'how often should a small restaurant deep clean its kitchen exhaust hood'. We are a hood cleaning company in Chicago. Our data: of 310 hoods we cleaned in 2025, 41 percent were past the cleaning interval their cooking volume called for. H2s from the fan-out map: What does deep cleaning a hood involve? How often for high volume frying? How often for low volume cafes? What happens if you skip it? How do I know my hood is due?",
+      "expected_output": "Answer first article with summary bullets, a single sentence opening answer short enough to read aloud in one breath, standalone question H2s that each open with a two or three sentence answer, uses the 41 percent figure with its sample and year, an FAQ, a factual brand mention and no invented facts.",
+      "assertions": [
+        "The opening answer (the first sentence after the title and summary) fully answers the question in one short sentence of about 40 words or fewer",
+        "Includes three to five summary bullets near the top",
+        "Every H2 is a question and its first lines answer it directly",
+        "Uses the 41 percent of 310 hoods in 2025 figure with its sample and year",
+        "No section relies on 'as mentioned above' or a pronoun pointing to another section",
+        "Includes an FAQ block of questions the body does not already answer",
+        "Mentions the company factually without salesy phrases",
+        "Does not invent other statistics or studies and marks any needed fact"
+      ],
+      "files": []
+    }
+  ]
+}

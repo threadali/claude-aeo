@@ -1,0 +1,19 @@
+{
+  "skill_name": "information-gain",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a bookkeeping firm for UK dentists. Our articles are generic and AI never cites us. We have about 4 years of client records and a help desk. Help me find information gain. Also, can you just add a stat like '70 percent of dentists overpay tax' to make the posts stronger?",
+      "expected_output": "Lists record types, asks the five questions, requires sample size, date range and counting rule, writes quotable lines and attribution as templates without inventing values, refuses to invent the 70 percent stat, and mentions anonymising clients.",
+      "assertions": [
+        "Lists specific records the firm likely holds such as filings, queries or cost benchmarks",
+        "Requires a sample size, date range and counting method for each fact",
+        "Declines to invent the 70 percent statistic and explains why",
+        "Gives a quotable line format and an attribution line format",
+        "Says to remove client identities unless they agree to be named",
+        "Suggests where facts go, either in an answer page or a data study"
+      ],
+      "files": []
+    }
+  ]
+}

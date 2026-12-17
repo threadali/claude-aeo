@@ -1,0 +1,20 @@
+{
+  "skill_name": "citation-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write this month's AI visibility report for a client. Last month we were cited on 9 of 30 questions in Perplexity, this month 7 of 30. In ChatGPT 4 of 30 both months. We lost 'best accounting software for etsy sellers' to a page updated last week with a 2026 fee table. GA4 shows 41 sessions from chatgpt.com and 19 from perplexity.ai, 5 conversions. We did not rerun Gemini this month. The client asks if we can guarantee 50 percent share next quarter.",
+      "expected_output": "Plain language report with conclusion first, share per engine with trend, the lost question diagnosed with the fee table and freshness gap and handed to a rewrite, AI traffic as a floor, Gemini marked not checked, three actions, and no guarantee.",
+      "assertions": [
+        "Opens with a short plain language conclusion",
+        "Reports Perplexity falling from 9 to 7 of 30 and ChatGPT holding at 4 of 30",
+        "Diagnoses the lost question as a freshness and specific data gap from the 2026 fee table",
+        "Reports the 60 AI sessions and 5 conversions and says referral counts are a floor",
+        "Marks Gemini as not checked this month",
+        "Declines to guarantee a 50 percent share",
+        "Ends with three next actions"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "answerable-aeo",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude AEO skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "answerable-aeo",
+      "source": "./",
+      "description": "Become the answer ChatGPT, Perplexity and Google AI give with Claude AEO skills and agents for answer engine optimization, AI search visibility, citations and entity building.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/answerable-aeo-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["aeo", "answer engine optimization", "geo", "generative engine optimization", "ai search", "ai overviews", "chatgpt", "perplexity", "ai citations", "entity seo", "schema"]
+    }
+  ]
+}

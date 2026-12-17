@@ -1,0 +1,19 @@
+{
+  "skill_name": "ai-visibility-baseline",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I run a dog grooming studio in Leeds. Set up a baseline for how ChatGPT, Perplexity and Google AI Overviews talk about us and our competitors. You cannot browse those engines yourself.",
+      "expected_output": "Builds a stage spread question set in buyer words including local, branded and competitor questions, fixes run conditions, asks for multiple runs, gives the log sheet and share of voice method, and does not invent answers.",
+      "assertions": [
+        "Writes at least 20 natural language questions spread across problem, options, comparison and decision stages",
+        "Includes local questions that name Leeds and at least one branded and one competitor question",
+        "Sets fixed conditions such as logged out, same wording and same location",
+        "Asks for two or three runs per question per engine",
+        "Separates cited from mentioned and explains share of voice",
+        "Says it cannot see the engines and gives the person the prompts and sheet instead of inventing answers"
+      ],
+      "files": []
+    }
+  ]
+}

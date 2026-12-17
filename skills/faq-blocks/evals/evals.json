@@ -1,0 +1,19 @@
+{
+  "skill_name": "faq-blocks",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the FAQ for our page on 'is a heat pump worth it in Scotland'. We are an installer. Also fix this draft FAQ: Q 'How much does it cost and how long does install take?' A 'It depends on lots of things. Our expert team offers best in class heat pumps with app control, quiet running, 7 year warranty and finance options. Get in touch!'",
+      "expected_output": "Three to eight single questions, mostly general with only real buyer questions about the installer, answers of up to four sentences with a direct answer first and a limit, scores each, and rewrites the draft by splitting the compound question and removing the hedge and feature list.",
+      "assertions": [
+        "Writes between three and eight FAQ questions, each a single question",
+        "Most questions are about heat pumps in general, with only a few about the installer",
+        "Each answer starts with a direct answer and includes a limit or exception",
+        "Splits the cost and install time draft into two separate questions",
+        "Removes 'it depends' and the feature list from the draft answer",
+        "Scores each answer out of 10 and rewrites any under 8"
+      ],
+      "files": []
+    }
+  ]
+}

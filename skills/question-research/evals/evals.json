@@ -1,0 +1,20 @@
+{
+  "skill_name": "question-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell a scheduling app for physiotherapy clinics. I can export our help desk tickets and we have reviews on two software review sites. Build me the question bank for AI search. Our keyword tool says most of these questions have no volume, so should I skip them?",
+      "expected_output": "Defines three narrow personas, mines tickets first then reviews, communities and search data last, tags by persona and stage, keeps buyer wording, adds constraints, builds a language bank, and says not to drop zero volume questions.",
+      "assertions": [
+        "Defines three specific personas rather than generic ones",
+        "Puts help desk tickets ahead of keyword tools in the source order",
+        "Tags questions by persona and by buying stage",
+        "Keeps problem stage questions free of product names",
+        "Adds constrained questions such as clinic size, location or the tool already used",
+        "Says zero volume questions should be kept",
+        "Mentions removing personal data from ticket text"
+      ],
+      "files": []
+    }
+  ]
+}

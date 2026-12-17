@@ -1,0 +1,19 @@
+{
+  "skill_name": "ai-answer-correction",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Perplexity and ChatGPT both say our starter plan costs $29 a month. It has been $49 since March. Perplexity links to a 2023 comparison post on a review blog and to our old /pricing-2023/ page that is still live. ChatGPT gives no source. How do we fix this?",
+      "expected_output": "Captures the error per engine, traces the two Perplexity sources, fixes the owned old page first with a redirect or update, drafts a correction request to the review blog, adds corroboration on the pricing page and elsewhere, explains ChatGPT's unsourced answer may be training data and slower, and sets recheck dates.",
+      "assertions": [
+        "Logs the exact wrong claim, engines and date",
+        "Fixes or redirects the live /pricing-2023/ page first",
+        "Drafts a correction request to the review blog for the person to send",
+        "Adds corroborating sources that state the $49 price with a visible updated date",
+        "Explains the unsourced ChatGPT answer may come from training data and change more slowly",
+        "Sets recheck dates rather than promising an immediate fix"
+      ],
+      "files": []
+    }
+  ]
+}

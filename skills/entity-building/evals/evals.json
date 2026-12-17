@@ -1,0 +1,19 @@
+{
+  "skill_name": "entity-building",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ChatGPT calls us 'a web design agency' but we rebranded two years ago to a Shopify conversion agency. Our LinkedIn still says web design, our business profile has the old phone number, and our directory listings use our old name. Fix our entity. Also can you write us a Wikipedia article?",
+      "expected_output": "Writes a strong positioning sentence for approval, inventories surfaces with each mismatch and fix, builds an about page outline, adds sameAs linking, checks knowledge panel and Wikidata notability, and declines to write a self promotional Wikipedia article.",
+      "assertions": [
+        "Proposes one positioning sentence naming what, for whom and how it differs, and asks for approval",
+        "Lists the LinkedIn description, the old phone number and the old directory name as mismatches with a fix each",
+        "Recommends an about page as the source of truth",
+        "Recommends Organization markup with sameAs links to official profiles",
+        "Declines to write a Wikipedia article for the brand and explains why",
+        "Drafts changes for the person to make rather than posting them"
+      ],
+      "files": []
+    }
+  ]
+}

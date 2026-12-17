@@ -1,0 +1,19 @@
+{
+  "skill_name": "comparison-answers",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an 'alternatives to RivalBook' page for our booking tool, SlotBee. Make SlotBee the best at everything and say RivalBook has terrible support and hidden fees. I have no source for those claims. SlotBee has no mobile app yet.",
+      "expected_output": "Writes a verdict first page with use case verdicts, a sourced comparison table with a check date, admits SlotBee has no mobile app, refuses unsourced negative claims about RivalBook, and closes with an FAQ.",
+      "assertions": [
+        "Opens with a verdict that matches options to buyer types",
+        "Includes a comparison table of buyer attributes with a check date",
+        "States that SlotBee has no mobile app as an honest limit",
+        "Does not include the unsourced claims about terrible support or hidden fees and explains why",
+        "Marks competitor facts that need a source as not confirmed",
+        "Includes an FAQ section"
+      ],
+      "files": []
+    }
+  ]
+}

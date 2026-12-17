@@ -1,0 +1,20 @@
+{
+  "skill_name": "aeo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do an AEO audit for a payroll software company. Facts: robots.txt blocks PerplexityBot. The pricing and features pages render only with JavaScript. Blog posts start with 'In today's fast paced world'. H2s are 'Overview', 'Benefits', 'Conclusion'. No author names. Reviews on two review sites describe the product differently from the home page. No analytics segment for AI referrals.",
+      "expected_output": "Scores six areas, names access as the weakest area and first fix, flags structure, evidence and entity gaps, sets up measurement, sorts fixes by impact over effort.",
+      "assertions": [
+        "Reports blocked PerplexityBot and JavaScript only pages as critical access findings first",
+        "Flags the preamble opening and the label style H2s as answer structure failures",
+        "Flags missing named authors as an evidence or trust gap",
+        "Flags inconsistent product descriptions across the site and review sites",
+        "Recommends a baseline across engines and an AI referral segment",
+        "Gives a score per area and sorts fixes by impact and effort",
+        "Does not promise citations or a share of answers"
+      ],
+      "files": []
+    }
+  ]
+}
