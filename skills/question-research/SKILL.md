@@ -1,8 +1,8 @@
 ---
 name: question-research
-description: Find the real questions buyers ask AI assistants about a business, sourced inside out from support tickets, sales calls, chat logs, reviews and communities before keyword tools, then sorted by persona and buying stage. Use when asked what questions to answer for AEO, what people ask ChatGPT about a product or service, to build a question bank, a persona by stage question grid, a customer language bank, or topics for AI search content when keyword tools show zero volume.
+description: Find the real questions buyers ask AI assistants about a business, sourced inside out from support tickets, sales calls, chat logs, reviews and communities before keyword tools, then sorted by persona and buying stage. Use when asked what questions to answer for AEO, what people ask ChatGPT about a product or service, for prompt research, to build a question bank, a persona by stage question grid, a customer language bank, or topics for AI search content when keyword tools show zero volume.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Question research

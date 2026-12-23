@@ -1,6 +1,6 @@
 ---
 name: aeo-schema
-description: Add structured data that helps AI engines identify the brand, the author and the answers on a page, using Organization, Person, Article, FAQPage, HowTo, Product and Dataset JSON-LD linked with ids and sameAs, while being honest that markup is a help and not a ranking lever. Use when asked for schema for AEO or GEO, structured data for AI Overviews, ChatGPT or Perplexity, FAQ schema, author schema with sameAs, organization schema for a knowledge panel, or whether schema helps AI citations.
+description: Add structured data that helps AI engines identify the brand, the author and the answers on a page, using Organization, Person, Article, FAQPage, HowTo, Product and Dataset JSON-LD linked with ids and sameAs, while being honest that markup is a help and not a ranking lever. Use when asked for schema markup or JSON-LD for AEO or GEO, structured data for AI Overviews, ChatGPT or Perplexity, FAQ schema, author schema with sameAs, organization schema for a knowledge panel, or whether schema helps AI citations.
 metadata:
   version: 1.1.0
 ---

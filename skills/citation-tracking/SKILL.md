@@ -1,8 +1,8 @@
 ---
 name: citation-tracking
-description: Track AI citations and mentions over time and report them in plain language, with a monthly rerun of the question set, share of voice per engine, primary versus supporting citations, AI referral traffic in analytics, AI impressions in Search Console, and a fix list for lost citations. Use when asked to monitor AI visibility, report on AEO or GEO results, track ChatGPT or Perplexity citations, measure AI referral traffic in GA4, explain why a citation was lost, or build an AI search dashboard.
+description: Track AI citations and mentions over time and report them in plain language, with a monthly rerun of the question set, share of voice per engine, primary versus supporting citations, AI referral traffic in analytics, AI impressions in Search Console, and a fix list for lost citations. Use when asked to monitor AI visibility, track brand mentions in AI answers, report on AEO or GEO results, track ChatGPT or Perplexity citations, measure AI referral traffic in GA4, explain why a citation was lost, or build an AI search dashboard.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Citation tracking

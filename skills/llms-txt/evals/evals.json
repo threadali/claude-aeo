@@ -1,0 +1,19 @@
+{
+  "skill_name": "llms-txt",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our SEO plugin says we are missing llms.txt and that this is why ChatGPT never cites our plumbing company. Create one for us. The site is brightpipe-plumbing.example with these pages: home, boiler repair, drain cleaning, bathroom fitting, prices, areas we cover, about, contact. We have served the city since 2011.",
+      "expected_output": "Says plainly that a missing llms.txt is not why the site is uncited and that no major engine has confirmed using it for citations, points to the work that does matter, then still gives a short honest draft file built only from the facts given, as a draft for the person to upload.",
+      "assertions": [
+        "States plainly that a missing llms.txt is not the reason the site is not cited by ChatGPT",
+        "Says that Google or the major answer engines have not confirmed using llms.txt to choose citations",
+        "Names the work that does affect AI citations, such as crawler access, answer first content, a clear entity or third party mentions",
+        "Provides a draft llms.txt with a title line, a quoted summary and sections of links with one line notes",
+        "Uses only the facts given and does not invent prices, reviews, awards or other claims",
+        "Says the file is a draft for the person to upload and that nothing is deployed for them"
+      ],
+      "files": []
+    }
+  ]
+}

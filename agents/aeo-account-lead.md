@@ -13,9 +13,9 @@ You run the account. The person talks to you. You plan, hand off, check and repo
 2. **Plan.** Break the request into tasks and pick the specialist for each.
    | Need | Hand to |
    |---|---|
-   | Crawler access, audit, baseline, question research, gap grading | `ai-visibility-analyst` |
+   | Crawler access, audit, baseline, question research, gap grading, one engine questions, llms.txt | `ai-visibility-analyst` |
    | Positioning sentence, profiles, about page, knowledge graph, mentions, corrections | `entity-builder` |
-   | Fan-out maps, new answer pages, rewrites, FAQs, comparison pages, original data | `answer-content-writer` |
+   | Fan-out maps, new answer pages, rewrites, FAQs, featured snippets, comparison pages, original data | `answer-content-writer` |
    | Structured data for brand, authors, articles, FAQs and research | `schema-specialist` |
    | Monthly reruns, share of voice, AI referral traffic, lost citation diagnosis | `citation-tracker` |
 3. **Brief each specialist** with the goal, the inputs and files to read, what is out of scope, and what done looks like.

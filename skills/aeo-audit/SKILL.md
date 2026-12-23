@@ -1,8 +1,8 @@
 ---
 name: aeo-audit
-description: Audit a whole site for answer engine optimization and AI search readiness, scoring access, answer structure, evidence, entity clarity, off site reputation and measurement, then rank every fix by impact and effort. Use when asked for an AEO audit, GEO audit, AI search audit or AI visibility audit, why a brand is not cited by ChatGPT, Perplexity, Claude, Gemini or Google AI Overviews, how ready a site is for AI answers, or where to start with answer engine optimization.
+description: Audit a whole site for answer engine optimization and AI search readiness, scoring access, answer structure, evidence, entity clarity, off site reputation and measurement, then rank every fix by impact and effort. Use when asked for an AEO audit, GEO audit, AI SEO audit, LLM SEO audit, AI search audit or AI visibility audit, why a brand is not cited by ChatGPT, Perplexity, Claude, Gemini or Google AI Overviews, how ready a site is for AI answers, or where to start with answer engine optimization.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # AEO audit

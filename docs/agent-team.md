@@ -5,9 +5,9 @@ A team of Claude Code agents that work like a real AEO agency. You talk to the A
 | Agent | Does | Skills it uses |
 |---|---|---|
 | `aeo-account-lead` | Plans, hands off, checks and reports back | all, through the team |
-| `ai-visibility-analyst` | Access checks, audits, baselines, question research, gap grading | ai-crawler-access, aeo-audit, ai-visibility-baseline, question-research, answer-gap-grading |
+| `ai-visibility-analyst` | Access checks, audits, baselines, question research, gap grading, one engine checks, llms.txt | ai-crawler-access, aeo-audit, ai-visibility-baseline, question-research, answer-gap-grading, ai-engine-playbook, llms-txt |
 | `entity-builder` | Positioning, profiles, knowledge graph, mentions, corrections | entity-building, brand-mentions, ai-answer-correction |
-| `answer-content-writer` | Fan-out maps, answer pages, rewrites, FAQs, comparisons, original data | fan-out-map, information-gain, answer-first-writing, answer-block-rewrite, faq-blocks, comparison-answers |
+| `answer-content-writer` | Fan-out maps, answer pages, rewrites, FAQs, featured snippets, comparisons, original data | fan-out-map, information-gain, answer-first-writing, answer-block-rewrite, faq-blocks, featured-snippets, comparison-answers |
 | `schema-specialist` | Linked structured data for brand, authors, pages and research | aeo-schema |
 | `citation-tracker` | Monthly reruns, share of voice, AI referral traffic, lost citations | citation-tracking, ai-visibility-baseline |
 

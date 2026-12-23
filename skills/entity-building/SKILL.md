@@ -1,8 +1,8 @@
 ---
 name: entity-building
-description: Make a brand a clear, consistent entity that AI engines and knowledge graphs recognise, with one positioning sentence used everywhere, matching business details across profiles, sameAs links, an about page, author entities, knowledge panel and Wikidata checks, and owned definitions for the niche's key terms. Use when asked to build a brand entity, get a knowledge panel, fix how AI describes a company, make ChatGPT know a brand, set up Wikidata or sameAs, keep business details consistent, or own the definition of a term in a niche.
+description: Make a brand a clear, consistent entity that AI engines and knowledge graphs recognise, with one positioning sentence used everywhere, matching business details across profiles, sameAs links, an about page, author entities, knowledge panel and Wikidata checks, and owned definitions for the niche's key terms. Use when asked to build a brand entity, do entity SEO, get a knowledge panel, fix how AI describes a company, make ChatGPT know a brand, set up Wikidata or sameAs, keep business details consistent, or own the definition of a term in a niche.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Entity building

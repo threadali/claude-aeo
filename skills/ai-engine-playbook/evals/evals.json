@@ -1,0 +1,20 @@
+{
+  "skill_name": "ai-engine-playbook",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We show up in Perplexity answers for 'best invoicing software for freelancers' but never in ChatGPT or Copilot. Our site ranks well in Google. Nobody here has ever opened Bing Webmaster Tools, and our robots.txt was written by a security plugin. What is going on and what do we fix first?",
+      "expected_output": "Explains that engines draw on different crawlers and indexes, names the Bing index and the security plugin's robots.txt or firewall rules as the likely gaps for ChatGPT search and Copilot, orders the fixes with supply first, marks unrun answers as not checked and sets up measurement per engine.",
+      "assertions": [
+        "Explains that each AI engine finds pages through its own crawler or search index, so presence in one does not carry over to another",
+        "Names the Bing index as a likely gap and tells them to verify the site in Bing Webmaster Tools and submit a sitemap",
+        "Tells them to check robots.txt and the firewall or security plugin for OAI-SearchBot and ChatGPT-User being blocked",
+        "Puts access and indexing fixes before content or mention work",
+        "Marks AI answers or checks it could not run itself as not checked instead of asserting them",
+        "Proposes measuring ChatGPT and Copilot separately with the same questions over time",
+        "Does not promise placement in ChatGPT or Copilot"
+      ],
+      "files": []
+    }
+  ]
+}

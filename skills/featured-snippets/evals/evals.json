@@ -1,0 +1,19 @@
+{
+  "skill_name": "featured-snippets",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We rank 4 for 'how to descale a kettle'. A competitor holds the featured snippet with a numbered list of five steps. Our page answers the question in its fourth paragraph as one long paragraph of about 140 words. A colleague checked on desktop in the UK yesterday and there is no AI Overview on this query. I cannot send a screenshot. What do we change to win the snippet?",
+      "expected_output": "Confirms the page can compete from position 4, recommends numbered steps to match the live snippet, rewrites only the target section with a question heading and the steps directly under it, keeps the rest of the page, gives a recheck plan and does not promise the snippet.",
+      "assertions": [
+        "Recommends numbered steps as the answer format because the query is a how to and the live snippet is a numbered list",
+        "Places a heading that states the question with the answer block directly under it, near the top instead of the fourth paragraph",
+        "Rewrites only the target section and says to leave the rest of the page unchanged",
+        "Does not invent the exact wording of the competitor's snippet and treats the live result as reported by the user or not checked",
+        "Gives a recheck plan that waits for recrawl and checks on more than one day",
+        "Does not promise that the page will win the snippet"
+      ],
+      "files": []
+    }
+  ]
+}

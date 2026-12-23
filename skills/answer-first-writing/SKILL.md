@@ -1,8 +1,8 @@
 ---
 name: answer-first-writing
-description: Write an article or page built to be quoted by AI answer engines, with the answer in the first sentence, a short summary, question headings that each stand alone, specific claims with proof, original information, an FAQ block and a natural product mention. Use when asked to write an AEO article, a GEO optimised blog post, content that ChatGPT or Perplexity will cite, an answer page, a page for Google AI Overviews, or to turn a fan-out map into a draft.
+description: Write an article or page built to be quoted by AI answer engines, with the answer in the first sentence, a short summary, question headings that each stand alone, specific claims with proof, original information, an FAQ block and a natural product mention. Use when asked to write an AEO article, a GEO optimised blog post, content for AI search, content that ChatGPT or Perplexity will cite, an answer page, a page for Google AI Overviews, or to turn a fan-out map into a draft.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Answer first writing

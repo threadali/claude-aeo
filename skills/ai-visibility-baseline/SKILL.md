@@ -1,8 +1,8 @@
 ---
 name: ai-visibility-baseline
-description: Measure where a brand stands in AI answers today by running a fixed question set across ChatGPT, Perplexity, Claude, Gemini, Copilot and Google AI Overviews, recording who is cited, who is mentioned, how the brand is described and how strong each answer is. Use when asked to check AI visibility, AI share of voice, whether ChatGPT or Perplexity mentions a brand, which competitors AI recommends, how AI describes a company, or to set a starting point before AEO or GEO work.
+description: Measure where a brand stands in AI answers today by running a fixed question set across ChatGPT, Perplexity, Claude, Gemini, Copilot and Google AI Overviews, recording who is cited, who is mentioned, how the brand is described and how strong each answer is. Use when asked to check AI visibility, AI share of voice, whether ChatGPT or Perplexity mentions a brand, which competitors AI recommends, how AI describes a company, which prompts to track, or to set a starting point before AEO or GEO work.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # AI visibility baseline

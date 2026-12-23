@@ -1,6 +1,6 @@
 ---
 name: ai-crawler-access
-description: Check and fix whether AI answer engines can actually fetch, read and cite a site, covering robots.txt rules for AI crawlers, search bots versus training bots, CDN and firewall blocks, JavaScript rendering, noindex and snippet controls, and Bing plus Google indexing. Use when asked if ChatGPT, Perplexity, Claude, Copilot, Gemini or Google AI Overviews can see a site, why a site never gets cited, how to block AI training but stay citable, what to put in robots.txt for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended, or whether llms.txt is worth adding.
+description: Check and fix whether AI answer engines can actually fetch, read and cite a site, covering robots.txt rules for AI crawlers, search bots versus training bots, CDN and firewall blocks, JavaScript rendering, noindex and snippet controls, and Bing plus Google indexing. Use when asked if ChatGPT, Perplexity, Claude, Copilot, Gemini or Google AI Overviews can see a site, why a site never gets cited, how to block AI training but stay citable, or what to put in robots.txt for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot or Google-Extended.
 metadata:
   version: 1.1.0
 ---
