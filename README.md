@@ -1,11 +1,26 @@
-# Answerable · Claude AEO Skills and Agents
+# Answerable · Claude AEO and GEO Skills and Agents
 
-Become the answer ChatGPT, Perplexity and Google AI give with Claude AEO skills and agents for answer engine optimization, AI search visibility, citations and entity building. Install once and ask Claude Code to audit, write or track.
+Claude AEO skills for Claude Code that work on one thing, getting your brand named and your pages cited when people ask ChatGPT, Perplexity, Gemini, Copilot or Google AI Overviews. You get 19 skills and 6 agents for answer engine optimization (AEO) and generative engine optimization (GEO), from the first AI search audit to monthly citation tracking. Install once and ask in plain words.
 
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#quick-start)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
+[![Skills 19](https://img.shields.io/badge/skills-19-brightgreen.svg)](#the-19-aeo-and-geo-skills)
+[![Agents 6](https://img.shields.io/badge/agents-6-brightgreen.svg)](#the-aeo-agent-team)
 
-## Quick start
+**Who it is for.** Business owners, in house marketers, SEO freelancers and agencies whose buyers now ask an AI assistant before they search.
+
+**What you get.**
+
+- An AI search audit that scores access, answers, proof, brand entity and tracking, with every fix ranked by impact and effort
+- A check that AI crawlers such as OAI-SearchBot, GPTBot, ClaudeBot and PerplexityBot can reach and quote your pages
+- An AI visibility baseline that shows who the engines cite today and how they describe your brand
+- The questions to answer first, graded by how weak the AI answers are right now
+- Answer first articles, FAQ blocks, featured snippet answers and fair comparison pages
+- Schema markup, entity fixes and a plan to earn the brand mentions AI recommendations lean on
+- A monthly AI visibility report with citations, share of voice and AI referral traffic
+- No paid AEO tool needed to start, an honest answer on llms.txt, and nothing published without your yes
+
+## Install in 60 seconds
 
 In Claude Code run
 
@@ -14,11 +29,36 @@ In Claude Code run
 /plugin install answerable-aeo@answerable-aeo
 ```
 
-Then just ask. "Can ChatGPT and Perplexity see example.com", "Which questions should we answer first to get cited" or "Write an answer page for how long does a home battery last". Claude picks the right skill by itself.
+Then just ask. "Can ChatGPT and Perplexity see example.com", "Which questions should we answer first to get cited" or "Write an answer page for how long does a home battery last". Claude picks the right AEO skill by itself.
 
-## What you get
+Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-claude-skills)? Then one line is enough.
 
-Sixteen skills that follow one method from access to tracking, and a team of six agents that run them like an agency.
+```
+/plugin install answerable-aeo@rankarrow
+```
+
+Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
+
+```
+git clone https://github.com/threadali/answerable-aeo-claude-skills
+mkdir -p ~/.claude/skills ~/.claude/agents
+cp -r answerable-aeo-claude-skills/skills/* ~/.claude/skills/
+cp answerable-aeo-claude-skills/agents/*.md ~/.claude/agents/
+```
+
+<details>
+<summary>Update or remove</summary>
+
+```
+/plugin marketplace update answerable-aeo
+/plugin uninstall answerable-aeo@answerable-aeo
+```
+
+</details>
+
+## The 19 AEO and GEO skills
+
+The skills follow one method from access to tracking, so the output of one is the input of the next.
 
 ```mermaid
 flowchart LR
@@ -28,32 +68,160 @@ flowchart LR
   D --> C
 ```
 
+### AI search audit and AI visibility skills
+
 | Skill | Ask it to |
 |---|---|
-| `ai-crawler-access` | Check that AI assistants can fetch and cite the site, and block training without losing answers |
 | `aeo-audit` | Score a site's AI answer readiness and rank every fix by impact and effort |
+| `ai-crawler-access` | Check that AI assistants can fetch and cite the site, and block AI training without losing answers |
 | `ai-visibility-baseline` | Log who AI engines cite and how they describe the brand today |
+| `ai-engine-playbook` | Find out why a brand shows in one engine and not another, for ChatGPT, Perplexity, Google AI Overviews, AI Mode, Gemini, Copilot and Claude |
+| `llms-txt` | Decide whether llms.txt is worth having and write an honest one when it is |
+
+### Question research and content planning skills
+
+| Skill | Ask it to |
+|---|---|
 | `question-research` | Find the real questions buyers ask, from support, sales and reviews first |
 | `answer-gap-grading` | Rank questions by how weak AI answers are and what proof the business can add |
 | `fan-out-map` | Split one question into the sub questions AI engines search, then plan the headings |
+
+### Answer first content writing skills
+
+| Skill | Ask it to |
+|---|---|
 | `answer-first-writing` | Write a page where every section answers its own question and is worth quoting |
 | `answer-block-rewrite` | Fix pages that rank but never get cited, section by section, on the same URL |
 | `faq-blocks` | Write short FAQ answers that engines can lift as they are |
+| `featured-snippets` | Win a featured snippet or People Also Ask spot by rewriting one section in the right format |
 | `information-gain` | Turn the business's own records into citable facts and data studies |
 | `comparison-answers` | Build fair versus, alternatives and best for pages that engines trust |
+
+### Schema, entity and brand mention skills
+
+| Skill | Ask it to |
+|---|---|
 | `aeo-schema` | Link brand, author, article and FAQ markup so machines know who said what |
 | `entity-building` | Make the brand one clear, consistent entity everywhere it appears |
 | `brand-mentions` | Earn the reviews, press and community mentions that AI recommendations lean on |
 | `ai-answer-correction` | Fix wrong things AI says about the brand at their source |
+
+### AI citation tracking skills
+
+| Skill | Ask it to |
+|---|---|
 | `citation-tracking` | Report citations, share of voice and AI referral traffic every month |
 
-### The agent team
+## The AEO agent team
 
-Talk to `aeo-account-lead`. It plans the job and hands parts to the AI visibility analyst, entity builder, answer content writer, schema specialist and citation tracker, then checks their work and gives you one answer. More in [docs/agent-team.md](docs/agent-team.md).
+Talk to the lead. It plans the job, hands each part to a specialist, checks what comes back and gives you one answer. More in [docs/agent-team.md](docs/agent-team.md).
+
+| Agent | Talk to it when |
+|---|---|
+| `aeo-account-lead` | A request covers more than one area and you want one plan and one answer |
+| `ai-visibility-analyst` | You need an audit, a crawler check, a baseline or a ranked question list |
+| `answer-content-writer` | You need answer pages, rewrites, FAQs, snippet answers or comparison pages |
+| `entity-builder` | AI describes the brand wrongly, or names competitors and never you |
+| `schema-specialist` | You need linked structured data that matches the page |
+| `citation-tracker` | You want the monthly report and the reason behind every lost citation |
+
+## A worked example
+
+One request to the `aeo-account-lead` agent on a public open source site, with no analytics, no Search Console and no access to any AI engine. It asked for crawler access, a page score for three pages, entity consistency, ten likely questions, the top five fixes and one answer first outline, in under 1,800 words.
+
+The crawler check it returned, unedited.
+
+| Check | Result |
+|---|---|
+| GPTBot, OAI-SearchBot, ChatGPT-User | **Allowed.** None is named, so the `*` rule applies. |
+| ClaudeBot, PerplexityBot, Google-Extended, CCBot, Applebot-Extended, Bytespider | **Allowed**, for the same reason. |
+| Blocked paths | Only `/dev/log.cgi`. |
+| Sitemap line | **None** in robots.txt. |
+| Pages load as server HTML without scripts | **Yes** for the 4 pages I fetched, using my fetch tool's user agent only. |
+
+The page scores it returned, unedited.
+
+| Item | Tutorial | FAQ | Man page |
+|---|---|---|---|
+| A. Direct answer in the first 50 words | Fail | Partial | Pass |
+| B. Headings match how people ask | Fail | Pass | Partial |
+| C. Each section stands alone with its own anchor | Not checked | Pass | Pass |
+| D. Command example near the top of each section | Partial | Does not apply | Pass (only the part I read) |
+| E. Visible freshness (version or date) | Fail | Fail | Partial |
+| F. Named owner or author visible | Fail | Pass | Not checked |
+| G. No stale or broken content found | Fail | Fail | Partial |
+| H. Structured data | Not checked | Not checked | Not checked |
+| **Score** | **0.5 / 6** | **3.5 / 6** | **4.5 / 6** |
+
+Its strongest finding was one no checklist would catch. The largest reference page was about three times longer than the agent's own fetch could read, so an AI fetcher with a similar limit would never see the entries near the end. It marked every AI answer as not checked because no engine was run. The full output with the fixes and the outline is in [docs/examples/first-aeo-review.md](docs/examples/first-aeo-review.md). The site is a neutral public example, not a client.
 
 ## How it behaves
 
-Every skill restates your brief, works from your data, and marks anything it could not check as not checked instead of guessing. It never invents an AI answer it did not see, a statistic or a review. Suggestions stay suggestions until you confirm them. Nothing is published, posted or sent for you.
+Every skill restates your brief, works from your data, and marks anything it could not check as not checked instead of guessing. It never invents an AI answer it did not see, a statistic or a review. Suggestions stay suggestions until you confirm them. Nothing is published, posted or sent for you, and no skill promises a citation.
+
+## FAQ
+
+### What is answer engine optimization?
+
+Answer engine optimization (AEO) is the work of getting your pages quoted and your brand named when people ask an AI assistant a question. It covers access for AI crawlers, pages that answer in their first lines, proof worth citing, a clear brand entity and mentions on other sites.
+
+### What is the difference between SEO, AEO and GEO?
+
+SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because answer engines mostly quote pages that are already indexed and ranking. For that side use [Page One](https://github.com/threadali/page-one-seo-claude-skills).
+
+### How do I get my brand mentioned by ChatGPT?
+
+Ask "Why does ChatGPT never mention us" and Claude starts with the audit. It checks that OpenAI's search crawler can reach the site, that Bing has indexed it, that your pages answer the question in their first lines, and that other sites describe the brand the way you do. Then it ranks the fixes. No skill can promise a mention, and this one says so.
+
+### How do I show up in Google AI Overviews and AI Mode?
+
+Google's AI features draw on its normal search index. The page has to be indexed, allowed to show a snippet and already competitive for the question. From there `fan-out-map` covers the sub questions Google searches and `answer-block-rewrite` puts a clean answer at the top of each section.
+
+### Does llms.txt help AI search?
+
+Not for citations, as far as any engine has confirmed. Google has said its search features do not use the file. The `llms-txt` skill tells you that plainly and still writes a good file when one is useful, which is mostly on documentation sites that coding agents read.
+
+### Does schema markup help AI citations?
+
+Schema helps machines tell who wrote a page and which organisation stands behind it. It is not the reason a page gets cited, and Google no longer shows FAQ rich results. `aeo-schema` writes linked markup that matches the visible page and is honest about what it can do.
+
+### Can I track AI visibility without a paid tool?
+
+Yes. `ai-visibility-baseline` gives you a fixed question set and a log sheet. `citation-tracking` reruns it every month and adds the AI referral traffic from your own analytics. It is slower than a paid tracker, and nothing is filled in for an engine that was not run.
+
+### Does it work outside Claude Code?
+
+The skills are plain Markdown in the open Agent Skills format, so tools that read `SKILL.md` folders can use them. The plugin commands and the agents need Claude Code.
+
+### Will it publish or change anything on my site?
+
+No. Every robots.txt rule, page, schema block and outreach message is a draft for you to approve and apply.
+
+### Is it free?
+
+Yes. Everything here is under the MIT licence. You only need your own Claude plan.
+
+## More Claude skills from Rank Arrow
+
+All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills).
+
+| Skill set | What it helps with |
+|---|---|
+| [Page One](https://github.com/threadali/page-one-seo-claude-skills) | SEO audits, keyword research, topical maps and content briefs |
+| [SEO Agency Autopilot](https://github.com/threadali/seo-agency-autopilot-claude-skills) | Running an SEO agency day to day |
+| [Human Touch](https://github.com/threadali/human-touch-copywriting-claude-skills) | Copywriting that reads like a person |
+| [Press Worthy](https://github.com/threadali/press-worthy-pr-claude-skills) | Digital PR and earned coverage |
+| [Converted](https://github.com/threadali/converted-cro-claude-skills) | Conversion rate optimisation |
+| [Measured](https://github.com/threadali/measured-analytics-claude-skills) | Analytics and tracking |
+| [Fast Lane](https://github.com/threadali/fast-lane-performance-claude-skills) | Web performance and Core Web Vitals |
+| [Click Magnet](https://github.com/threadali/click-magnet-ads-claude-skills) | Paid ads |
+| [Feed Worthy](https://github.com/threadali/feed-worthy-social-claude-skills) | Social media content |
+| [Inbox Ready](https://github.com/threadali/inbox-ready-email-claude-skills) | Email marketing |
+| [Pipeline Full](https://github.com/threadali/pipeline-full-sales-claude-skills) | Sales |
+| [Scroll Stopper](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video |
+| [Pixel Perfect](https://github.com/threadali/pixel-perfect-design-claude-skills) | Design |
+| [Ship It](https://github.com/threadali/ship-it-webdev-claude-skills) | Web development |
+| [Locked Down](https://github.com/threadali/locked-down-security-claude-skills) | Security |
 
 ## Why I built this
 
@@ -61,7 +229,7 @@ I run an SEO agency, and more of our clients' buyers now ask an assistant before
 
 ## Contributing
 
-Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories.
+Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories. To check the repo before a pull request run `python scripts/validate.py`.
 
 ## Credits
 

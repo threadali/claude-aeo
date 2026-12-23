@@ -1,7 +1,7 @@
 {
   "name": "answerable-aeo",
   "description": "Become the answer ChatGPT, Perplexity and Google AI give with Claude AEO skills and agents for answer engine optimization, AI search visibility, citations and entity building.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/threadali/answerable-aeo-claude-skills",
   "repository": "https://github.com/threadali/answerable-aeo-claude-skills",
   "license": "MIT",
-  "keywords": ["aeo", "answer engine optimization", "geo", "generative engine optimization", "ai search", "ai overviews", "chatgpt", "perplexity", "ai citations", "entity seo", "schema"]
+  "keywords": ["aeo", "answer engine optimization", "geo", "generative engine optimization", "ai seo", "llm seo", "ai search", "ai visibility", "ai overviews", "ai mode", "chatgpt", "perplexity", "gemini", "copilot", "ai citations", "citation tracking", "llms.txt", "featured snippets", "entity seo", "schema markup"]
 }
