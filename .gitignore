@@ -8,7 +8,7 @@ __pycache__/
 STATUS.md
 OWNER-*.md
 
-# Temporary and planning files (owner rule 2026-12-14)
+# Temporary and planning files
 tmp/
 
 # Owner notes, kept on disk only
