@@ -35,6 +35,7 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 Allow: /
+Disallow: /admin/
 
 User-agent: GPTBot
 User-agent: ClaudeBot
@@ -49,7 +50,7 @@ Disallow: /admin/
 Sitemap: https://<domain>/sitemap.xml
 ```
 
-Remove the training block if the client is happy to be in training data. Keep private areas disallowed for everyone.
+Remove the training block if the client is happy to be in training data. Keep private areas disallowed for everyone. A crawler that finds its own group ignores the `*` group, so repeat every private path in each group that allows access.
 
 ## Edge test
 
