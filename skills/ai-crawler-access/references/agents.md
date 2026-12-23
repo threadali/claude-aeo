@@ -16,6 +16,12 @@ Checked December 2026. Vendors rename and split agents often, so confirm on each
 | Google | Google-Extended | A control token for Gemini training and grounding, not a crawler | Your choice |
 | Microsoft | Bingbot | Bing index, which feeds Copilot and other assistants | Allow |
 | Apple | Applebot and Applebot-Extended | Search features, and a training control token | Allow Applebot, your choice on the token |
+| DuckDuckGo | DuckAssistBot | Fetches pages for its AI assisted answers | Allow |
+| Mistral | MistralAI-User | Fetches a page when a person asks about it | Allow |
+| Amazon | Amazonbot | Alexa answers and model training | Your choice |
+| Meta | meta-externalagent | Collects pages for model training and AI products | Your choice |
+| Common Crawl | CCBot | An open crawl that many model builders train on | Your choice |
+| ByteDance | Bytespider | Collects pages for model training | Your choice |
 
 Blocking Google-Extended does not remove a site from Google Search or AI Overviews.
 

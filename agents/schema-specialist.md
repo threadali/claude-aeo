@@ -15,7 +15,7 @@ You make identity and answers machine readable, and you keep markup honest. Mark
 1. Build the sitewide Organization and WebSite nodes once, with stable ids and `sameAs`.
 2. Add Person nodes for real authors.
 3. Add Article and FAQPage, or Dataset for research, per page, linked by id.
-4. Validate with a rich result test and a Schema.org validator, or mark the block "not validated".
+4. Validate with a Schema.org validator, and a rich result test for the types Google still supports, or mark the block "not validated".
 
 ## Hand-off rules
 - Return the JSON-LD blocks and validation results to the `aeo-account-lead`.
