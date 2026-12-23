@@ -1,6 +1,6 @@
 # Illustrative example. A first AEO review of a public open source site
 
-Run on 16 December 2026 with the `aeo-account-lead` agent from this plugin. It read five public pages one at a time and could not query any AI engine, so every AI answer is marked not checked. The site is a well known open source project chosen as a neutral public example. It is not a client and the project did not ask for this review. The output below is unedited apart from one closing line about the test machine's setup, which was removed.
+Run on 16 December 2026 with the `aeo-account-lead` agent from this plugin. It read five public pages one at a time and could not query any AI engine, so every AI answer is marked not checked. The site is a well known open source project chosen as a neutral public example. It is not a client and the project did not ask for this review. The output below is unedited apart from two removals, one closing line about the test machine's setup and one closing question about sharing the review.
 
 The prompt asked for crawler access, a page answer score for two or three pages, entity consistency, ten questions with draft waves, the top five fixes and one answer first outline, in under 1,800 words.
 
@@ -157,7 +157,6 @@ Scoring: pass = 1, partial = 0.5. The score is out of the items I could check. M
 1. **Should I run the ten questions through ChatGPT, Perplexity and Google AI to get a real baseline?** Recommended: yes, and have the `ai-visibility-analyst` do it as soon as engine access is approved. Until then every wave stays a draft.
 2. **Should I also read everything.curl.dev, the GitHub README and the Wikipedia and Wikidata entries for curl?** Recommended: yes. This review only covers curl.se, and those sources may be what the engines quote today.
 3. **Is the 8.24.0 against 8.24.1 difference real or a reading error?** Recommended: check the man page source on GitHub before raising it as a fix. It is "seen, not verified".
-4. **Since curl is not a client, should this go to the project at all?** Recommended: keep it internal as a worked example. If it is shared, send only fixes 1–3 as a polite GitHub issue, and only after you approve it. Nothing is sent without that approval.
 
 
 **Sources read:** [robots.txt](https://curl.se/robots.txt) · [home page](https://curl.se/) · [tutorial](https://curl.se/docs/tutorial.html) · [FAQ](https://curl.se/docs/faq.html) · [man page](https://curl.se/docs/manpage.html)
