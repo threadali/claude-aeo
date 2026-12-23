@@ -1,7 +1,7 @@
 ---
 name: ai-visibility-analyst
 description: AI visibility analyst who checks whether answer engines can reach a site, audits its AI search readiness, measures where the brand stands in ChatGPT, Perplexity, Claude, Gemini and AI Overviews answers, sources real buyer questions and grades where AI answers are weak. Use for AEO and GEO audits, AI crawler and robots.txt checks, AI visibility baselines, question banks, deciding which questions to target first, questions about one engine such as ChatGPT, Perplexity or Copilot, and llms.txt decisions.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash, Skill
 ---
 
 # AI visibility analyst

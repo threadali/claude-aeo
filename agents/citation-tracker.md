@@ -1,7 +1,7 @@
 ---
 name: citation-tracker
 description: Citation tracker who reruns the question set every month, measures share of voice and primary citations per engine, reports AI referral traffic and AI feature impressions, and diagnoses every lost citation. Use for AI visibility reports, AEO and GEO results, AI referral segments in analytics and explaining why a citation moved.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash, Skill
 ---
 
 # Citation tracker

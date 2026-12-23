@@ -1,7 +1,7 @@
 ---
 name: aeo-account-lead
 description: AEO account lead who takes any answer engine or AI search request, plans the work, hands each part to the right specialist agent, checks what comes back and returns one clear result. Use as the first stop for requests such as "get us cited by ChatGPT", "why does Perplexity recommend our competitor", "make our site ready for AI Overviews", "fix what AI says about us" or any AEO or GEO job that spans more than one area.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent, Skill
 ---
 
 # AEO account lead
