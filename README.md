@@ -25,25 +25,25 @@ Claude AEO skills for Claude Code that work on one thing, getting your brand nam
 In Claude Code run
 
 ```
-/plugin marketplace add threadali/answerable-aeo-claude-skills
+/plugin marketplace add threadali/claude-aeo
 /plugin install answerable-aeo@answerable-aeo
 ```
 
 Then just ask. "Can ChatGPT and Perplexity see example.com", "Which questions should we answer first to get cited" or "Write an answer page for how long does a home battery last". Claude picks the right AEO skill by itself.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-claude-skills)? Then one line is enough.
+Already use the [360 Marketing marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
-/plugin install answerable-aeo@rankarrow
+/plugin install answerable-aeo@360-marketing
 ```
 
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
 
 ```
-git clone https://github.com/threadali/answerable-aeo-claude-skills
+git clone https://github.com/threadali/claude-aeo
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r answerable-aeo-claude-skills/skills/* ~/.claude/skills/
-cp answerable-aeo-claude-skills/agents/*.md ~/.claude/agents/
+cp -r claude-aeo/skills/* ~/.claude/skills/
+cp claude-aeo/agents/*.md ~/.claude/agents/
 ```
 
 <details>
@@ -167,7 +167,7 @@ Answer engine optimization (AEO) is the work of getting your pages quoted and yo
 
 ### What is the difference between SEO, AEO and GEO?
 
-SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because answer engines mostly quote pages that are already indexed and ranking. For that side use [Page One](https://github.com/threadali/page-one-seo-claude-skills).
+SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because answer engines mostly quote pages that are already indexed and ranking. For that side use [Page One](https://github.com/threadali/claude-seo-skills).
 
 ### How do I get my brand mentioned by ChatGPT?
 
@@ -201,27 +201,27 @@ No. Every robots.txt rule, page, schema block and outreach message is a draft fo
 
 Yes. Everything here is under the MIT licence. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
-| [Page One](https://github.com/threadali/page-one-seo-claude-skills) | SEO audits, keyword research, topical maps and content briefs |
-| [SEO Agency Autopilot](https://github.com/threadali/seo-agency-autopilot-claude-skills) | Running an SEO agency day to day |
-| [Human Touch](https://github.com/threadali/human-touch-copywriting-claude-skills) | Copywriting that reads like a person |
-| [Press Worthy](https://github.com/threadali/press-worthy-pr-claude-skills) | Digital PR and earned coverage |
-| [Converted](https://github.com/threadali/converted-cro-claude-skills) | Conversion rate optimisation |
-| [Measured](https://github.com/threadali/measured-analytics-claude-skills) | Analytics and tracking |
-| [Fast Lane](https://github.com/threadali/fast-lane-performance-claude-skills) | Web performance and Core Web Vitals |
-| [Click Magnet](https://github.com/threadali/click-magnet-ads-claude-skills) | Paid ads |
-| [Feed Worthy](https://github.com/threadali/feed-worthy-social-claude-skills) | Social media content |
-| [Inbox Ready](https://github.com/threadali/inbox-ready-email-claude-skills) | Email marketing |
-| [Pipeline Full](https://github.com/threadali/pipeline-full-sales-claude-skills) | Sales |
-| [Scroll Stopper](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video |
-| [Pixel Perfect](https://github.com/threadali/pixel-perfect-design-claude-skills) | Design |
-| [Ship It](https://github.com/threadali/ship-it-webdev-claude-skills) | Web development |
-| [Locked Down](https://github.com/threadali/locked-down-security-claude-skills) | Security |
+| [Page One](https://github.com/threadali/claude-seo-skills) | SEO audits, keyword research, topical maps and content briefs |
+| [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency day to day |
+| [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
+| [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
+| [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimisation |
+| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and tracking |
+| [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
+| [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
+| [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
+| [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing |
+| [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Sales |
+| [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video |
+| [Pixel Perfect](https://github.com/threadali/claude-design-skills) | Design |
+| [Ship It](https://github.com/threadali/claude-web-dev) | Web development |
+| [Locked Down](https://github.com/threadali/claude-website-security) | Security |
 
 ## Why I built this
 
@@ -233,6 +233,6 @@ Ideas and fixes are welcome as issues or pull requests. Please follow the [Contr
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)

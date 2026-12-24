@@ -6,8 +6,8 @@
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
-  "homepage": "https://github.com/threadali/answerable-aeo-claude-skills",
-  "repository": "https://github.com/threadali/answerable-aeo-claude-skills",
+  "homepage": "https://github.com/threadali/claude-aeo",
+  "repository": "https://github.com/threadali/claude-aeo",
   "license": "MIT",
   "keywords": ["aeo", "answer engine optimization", "geo", "generative engine optimization", "ai seo", "llm seo", "ai search", "ai visibility", "ai overviews", "ai mode", "chatgpt", "perplexity", "gemini", "copilot", "ai citations", "citation tracking", "llms.txt", "featured snippets", "entity seo", "schema markup"]
 }
