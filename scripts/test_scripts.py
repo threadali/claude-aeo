@@ -134,6 +134,15 @@ class Scripts(unittest.TestCase):
         self.assertIn("page nobody needs here", out)
         self.assertIn("instruction to an assistant", out)
 
+    def test_facts_diff(self):
+        old = '<h2 id="cost">Cost</h2><p>It costs $49 and lasts 12 years. <a href="/care">Care</a></p>'
+        new = '<h2 id="price">What does it cost?</h2><p>It costs $49 and lasts 15 years.</p>'
+        out = run("answer-block-rewrite", "facts_diff", {"o.html": old, "n.html": new}, "o.html", "n.html")
+        self.assertIn("missing 1, added 1", out)
+        self.assertIn("| 12 years |", out)
+        self.assertIn("- /care", out)
+        self.assertIn("- cost", out)
+
     def test_every_script_is_covered(self):
         source = Path(__file__).read_text(encoding="utf-8")
         for path in (ROOT / "skills").glob("*/scripts/*.py"):

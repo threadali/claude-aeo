@@ -68,7 +68,18 @@ Facts already on the page can be wrong. When a figure on the page differs from t
 1. Save the current HTML and text, with the date.
 2. Save title, description, updated date, markup and internal links in and out.
 3. Note position, clicks and citations today, or "not checked".
-4. List every fact, number, link and image. This is the list you check against at the end.
+4. List every fact, number, link and image. This is the list you check against at the end. The layout is in `references/publish-and-recover.md`.
+5. Note which blocks are shared with other pages, and whether a second copy exists for phones.
+
+**Which pages to take first, when there are many**
+
+| Condition | Order |
+|---|---|
+| Near a sale, ranks in the first two pages of results, not cited | First |
+| Holds a wrong fact that engines repeat | First, as a correction |
+| Many pages with one template fault | One fix in the template, then look again |
+| Informational, ranks well, not cited | Second |
+| Ranks low and has no links or visits | Last. A rewrite alone seldom rescues it |
 
 ## Step 2. Read what gets cited now
 
@@ -97,6 +108,18 @@ The script flags suspects. You decide by reading. Split at each heading and run 
 | 5. Has a limit | Says when it does not apply | True for everyone, so useful to no one |
 | 6. Right size | One question, ideally under about 250 words | Two topics under one heading |
 | 7. Still true | Facts current and equal to the rest of the site | Old price, retired product, dead link |
+
+When a section fails and the reason is not clear, look up its kind in `references/section-faults.md`. Lines N1 to N37 name the usual fault in introductions, definitions, costs, steps, comparisons, benefits, FAQs, proof and conclusions, with the smallest fix for each.
+
+**When tests pull against each other**
+
+| Conflict | Settle it by |
+|---|---|
+| A short answer leaves out a safety condition | The condition stays, even if the sentence gets longer |
+| Standing alone means repeating a name three times | Name it in the first two sentences, then write normally |
+| The buyer's word is less exact than the trade's | Buyer's word in the heading, exact word in the answer |
+| The best answer sentence is the owner's favourite line, further down | Move it. Do not write a second one |
+| The script flags a section that reads well | Your reading wins. Write down why |
 
 **Decide per section**
 
@@ -129,6 +152,16 @@ Work through these moves in order, and stop when the section passes.
 | "It can be fine if you are careful." | Name, bind, prove | "[Subject] is safe with [method] at [limit, with source]." |
 | "Contact us for pricing." | Prove | The range, what moves it, then the link |
 | "There are pros and cons." | Shape | A table with who each suits |
+
+Five before and after pairs, one of them a section to leave alone, are at the end of `references/section-faults.md`.
+
+**How far to go**
+
+| Edit | Use when | Touches |
+|---|---|---|
+| Light | One or two tests fail | A heading, a pronoun, a first line |
+| Medium | The answer is there, in the wrong place or shape | Order, and the join between paragraphs |
+| Heavy | The answer is missing | New text from a fact, or a slot. Show this one to the owner first |
 
 ## Step 5. Add the missing angle
 
@@ -173,6 +206,16 @@ Score each category by the share of sections that pass. Pass is 80, and no categ
 
 ## Step 7. Recheck
 
+Before anything is handed over, compare the versions.
+
+```
+python "${CLAUDE_SKILL_DIR}/scripts/facts_diff.py" old.html new.html
+```
+
+It lists every figure, link, image and heading id that is in only one version. Every missing one needs a reason, and every added figure needs a source. It cannot see a fact without a number, so go through the fact list by hand as well.
+
+The checks for the person who applies the draft (Z1 to Z12), the change log and what to do if results get worse are in `references/publish-and-recover.md`.
+
 - After publishing, open the live page and confirm the raw HTML holds the new text.
 - Ask Google and Bing to recrawl.
 - Look at live search engines after a couple of weeks, and at Google's AI features later. These are practitioner estimates, not promises.
@@ -188,6 +231,7 @@ Score each category by the share of sections that pass. Pass is 80, and no categ
 ## Done when
 
 - Every section has a decision, and untouched sections are identical to the saved copy.
+- The comparison script was run, and each line it printed has a reason or a source.
 - Every fact on the step 1 list is still there, corrected, or removed with a yes.
 - Every rewritten section passes all seven tests, or carries a "[fact needed]".
 - Both scores are shown, and the change log is ready to paste.
