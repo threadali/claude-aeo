@@ -106,11 +106,12 @@ Write this once and reuse it every month.
 
 | Engine | Note |
 |---|---|
-| ChatGPT | Searches only when it decides to. Log whether sources were shown |
-| Perplexity | Always lists sources. Log the numbered ones used in the text, not the whole list |
+| ChatGPT | May search on its own or when search is picked. Log whether sources were shown |
+| Perplexity | Its help page describes numbered citations. Log the numbered ones used in the text, not the whole list |
 | Google AI Overviews | Does not show for every query. "No overview" is a valid result, not a blank |
 | Google AI Mode | A separate surface from AI Overviews. Log it as its own engine |
-| Gemini, Copilot, Claude | Sources can sit behind a button. Open it before writing "no sources" |
+| Gemini, Copilot | Sources can sit behind a button. Open it before writing "no sources" |
+| Claude | Decides for itself when to search, and cites when it does. Ask it to search the web if the test needs sources |
 
 Before the first question, run lines C1 to C9 in `references/run-checks.md`. Most ruined baselines are ruined there, by a signed in account or a location nobody looked at.
 
@@ -236,7 +237,7 @@ This grades the quality of the measurement, not the brand.
 | Conditions written down and repeatable | 15 |
 | Exact descriptions and sources logged | 20 |
 
-Pass is 80. Under that, call it a snapshot and not a baseline, and say what is missing.
+Pass is 80 as a starting value you can change. Under that, call it a snapshot and not a baseline, and say what is missing.
 
 ## Ask only when it changes the work
 
@@ -286,14 +287,14 @@ Pass is 80. Under that, call it a snapshot and not a baseline, and say what is m
 
 ## Illustration
 
-*Duolingo, with a made up result to show the reading. No engine was run.*
+*Palabra Daily, an invented language app, with a made up result. No engine was run.*
 
 | Id | Question | Group | Engine | Runs | Named | Cited | Described as |
 |---|---|---|---|---|---|---|---|
 | Q07 | What is a good way to learn Spanish in ten minutes a day? | Options | (example) | 3 of 3 | 3 | 0 | "a free app with short daily lessons" (illustrative) |
 
-- **Reading.** Named every time and never cited. The brand is well known, so the engine does not need its site, and it quotes review pages instead.
-- **What that means for work.** More mentions would add little here. A page that answers how far ten minutes a day gets a learner, with the company's own data, would give engines a reason to cite the source.
+- **Reading.** Named every time and never cited. The likely reading is that the brand is known and its site gave nothing worth quoting. Open the sources to see who was quoted instead.
+- **What that means for work.** More mentions would add little here. A page that answers how far ten minutes a day gets a learner, with the company's own data, would give an engine something to cite. The next run shows whether it does.
 - **What would be wrong.** Reporting "100 percent visible in AI" from one question.
 
 ## Hand-offs

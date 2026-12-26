@@ -48,8 +48,8 @@ Answers change week to week, so one good screenshot proves nothing. Tracking mea
 | Last log and this log | Yes | Movement | With one log only, run `ai-visibility-baseline` first |
 | Conditions sheet | Yes | Proof that the two are comparable | Ask. If conditions differ, say so in the first lines |
 | Analytics export by session source | Helps | Visits and conversions | "skipped: no analytics" |
-| Search Console | Helps | Google impressions and clicks, with AI features inside the web totals | "skipped: no Search Console" |
-| Bing Webmaster Tools, AI performance report where shown | Helps | Citations counted by Microsoft, with the pages cited | "skipped: no Bing report" |
+| Search Console | Helps | The generative AI report, with clicks and impressions from AI Overviews and AI Mode by page, country, date and device | "skipped: no Search Console" |
+| Bing Webmaster Tools, AI performance report (public preview) | Helps | Citations counted by Microsoft, with the pages cited | "skipped: no Bing report" |
 | Server log | Helps | Whether the engines fetched the new pages | "skipped: no server log" |
 | Change log of the site | Helps | Cause | Ask what shipped, once |
 
@@ -120,9 +120,9 @@ python "${CLAUDE_SKILL_DIR}/scripts/referral_share.py" this_month.csv --before l
 - List the top five landing pages from assistants, and check each says what the visitor was told.
 - Compare engagement with organic search on the same pages, not with the whole site.
 - State that counts are a floor. Many answers get no click, and app visits often carry no referrer.
-- Google AI Overviews and AI Mode clicks sit inside normal Google organic traffic. Do not guess a split.
-- In Search Console, AI feature impressions sit inside web search totals. Where a separate view exists in the account, report impressions and say they are not clicks.
-- ChatGPT search adds `utm_source=chatgpt.com` to its links, so check the campaign fields too, and do not count the visit twice.
+- In analytics, Google AI Overviews and AI Mode clicks sit inside Google organic traffic. Do not guess a split there.
+- Take the split from [Search Console's generative AI report](https://support.google.com/webmasters/answer/16984139), open to every property since 31 August 2026. It gives clicks, impressions and click rate, has no queries and leaves out the Gemini app. The same clicks are also in the web totals, so never add the two.
+- We often see `utm_source=chatgpt.com` on links from ChatGPT. Check your own campaign fields for it, and do not count the visit twice.
 - With fewer than about 30 AI sessions, give the count and no rates.
 - Before the figures go into the report, run lines T1 to T10 of `references/month-checks.md`.
 
@@ -186,7 +186,7 @@ Each action has an owner, an effort and the question ids it should move.
 | Visits reported with the floor stated | 10 |
 | Three actions with owner and effort | 20 |
 
-Pass is 80. Below it, do not send the report. Fix the gap or name it in the limits line.
+Pass is 80 as a starting value you can change. Below it, do not send the report. Fix the gap or name it in the limits line.
 
 ## Ask only when it changes the work
 
@@ -231,9 +231,9 @@ Write for a business owner. "Perplexity quoted you on 7 of 30 questions" needs n
 
 ## Illustration
 
-*Spotify, with invented numbers to show the reading.*
+*Larkhall Music, an invented streaming service, with made up numbers to show the reading.*
 
-- **Conclusion.** "Perplexity quoted Spotify's own pages on 6 of 30 questions, against 8 last month (illustrative). The drop is small, and one lost question about family plans matters."
+- **Conclusion.** "Perplexity quoted Larkhall's own pages on 6 of 30 questions, against 8 last month (illustrative). The drop is small, and one lost question about family plans matters."
 - **Lost.** "How many people can share a family music plan". The new source is a review site with a comparison table of plans. Main cause, format. Fix, a plain table on the plan page with the limit in the first line.
 - **Noise.** Four lost and two gained. A split this uneven happens by chance about 69 times in 100, so the report says "little change overall" and spends its space on the one question.
 - **Not said.** That the fix will win the citation back.

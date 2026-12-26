@@ -1,17 +1,17 @@
 # AI referrer hosts
 
-Dated December 2026. New assistants appear often, so review the list each quarter against your own referral report.
+Hosts as we see them in analytics, dated December 2026. The vendor pages we read do not promise them. New assistants appear often, so review the list each quarter against your own referral report.
 
 | Assistant | Referrer host to match | Note |
 |---|---|---|
-| ChatGPT | chatgpt.com, chat.openai.com | Links from search answers also carry `utm_source=chatgpt.com` |
+| ChatGPT | chatgpt.com, chat.openai.com | Links often carry `utm_source=chatgpt.com` too. Confirm it in your own data |
 | Perplexity | perplexity.ai | Visits from its apps may arrive with no referrer |
 | Claude | claude.ai | |
 | Gemini | gemini.google.com | Separate from Google Search |
-| Copilot | copilot.microsoft.com, copilot.com | Copilot answers inside Bing arrive as Bing |
+| Copilot | copilot.microsoft.com, copilot.com | Copilot answers inside Bing may arrive as Bing. Click one and look |
 | Others | you.com, phind.com, kagi.com, poe.com, chat.mistral.ai, meta.ai, grok.com, chat.deepseek.com | Kagi is a search engine too, so read its visits with care |
 
-Google AI Overviews and AI Mode clicks arrive as normal Google search traffic.
+Google AI Overviews and AI Mode clicks count as organic search in GA4. Search Console's generative AI report shows them apart.
 
 ## Analytics segment rule
 
@@ -26,7 +26,7 @@ Without the `(^|\.)` parts, a short name such as `you.com` also matches unrelate
 ## Set it up in GA4
 
 1. Admin, Data display, Channel groups. Copy the default group instead of editing it.
-2. First check whether your property already shows a channel for AI assistants. If it does, compare its rule with the list above before adding a second one.
+2. GA4 now has a default channel named AI Assistant. [Google's page](https://support.google.com/analytics/answer/9756891) names ChatGPT, Gemini, Deepseek, Copilot and Grok as examples, and leaves out AI Overviews and AI Mode. It did not name Perplexity or Claude when read on 26 December 2026. Compare it with the list above, and build your own channel only when hosts you care about are missing.
 3. Add a channel named "AI assistants". Condition, source matches regex, with the rule above. When the operator needs a full match, put `.*` before and after each host, or choose the partial match option.
 4. Drag it above Referral. The first matching channel wins, so below Referral it catches nothing.
 5. Open Traffic acquisition, choose the new group, and check that at least one known source landed in it.
