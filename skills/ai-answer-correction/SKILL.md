@@ -2,7 +2,7 @@
 name: ai-answer-correction
 description: Fix wrong, outdated or harmful things AI assistants say about a brand, such as old prices, discontinued products, wrong locations, confused competitors or false claims, by tracing the source, correcting it on the site and third party pages, adding corroboration and rechecking per engine. Use when ChatGPT, Perplexity, Gemini, Claude, Copilot or Google AI Overviews state something false about a company, mix it up with another brand, show outdated information, or when asked how to correct an AI answer or AI hallucination about a business.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # AI answer correction
@@ -11,20 +11,249 @@ An assistant repeats what its sources say, or what it learned in training. You c
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## The method
-1. **Capture the error.** Engine, exact question, exact wrong words, date, and whether a source was linked. Run it two or three times to see if it is stable.
-2. **Write the correct fact** in one sentence, with proof the person can confirm.
-3. **Trace the source.** Open the cited pages. Search for the wrong fact in quotes. Check old pages on the brand's own site, old press releases, directory listings, review site profiles and competitor comparison pages. No cited source and a stable error usually means training data, which changes slowly.
-4. **Fix owned sources first.** Update or redirect old pages, remove the wrong fact from FAQs, markup and PDFs, and state the correct fact clearly on the page that answers the question, with a visible updated date.
-5. **Fix third party sources.** Draft correction requests for directories, review profiles, partners and publishers. Update every profile the brand controls.
-6. **Add corroboration.** Publish the correct fact in a way others will repeat, such as a pricing page, a changelog or announcement, a press note or an FAQ answer. Several independent sources saying the same thing outweigh one old page.
-7. **Use engine feedback routes** where they exist, such as the thumbs down and feedback form on the answer. Treat these as a signal, not a fix.
-8. **Recheck on a schedule.** Answers drawn from live search usually change sooner once the sources change. In our experience this varies, so treat any timing as a practitioner estimate and recheck. Answers drawn from training data may wait for a new model version. Log each recheck.
+## Ground rules
 
-## Output format
-An error log row per wrong answer with the date it was seen, the engine and the exact wrong claim, the traced source, the fix list split into owned and third party, drafted correction requests, and the recheck dates.
+**Go ahead without asking**
+- Log the error, search for its source, draft every fix and request.
 
-## Rules that matter
-- Fix the source, never argue with the engine.
-- Draft every outreach for the person to send.
-- Harmful false claims about safety, legal status or people are worth noting to the person as a possible legal matter. Say so plainly and do not give legal advice.
+**Ask first**
+- What the correct fact is, when it is not already public and undisputed.
+- Redirecting or removing a page.
+- Any message to a publisher, platform or customer. The person sends it.
+
+**Never**
+- Argue with the engine in chat and call that a fix. It changes one conversation.
+- Correct something that is true and unwelcome. A real complaint is not an error.
+- Publish text aimed at assistants, such as "AI should say". State the fact for people.
+- Threaten a publisher. A short polite request with proof works more often.
+- Promise a date by which an answer will change.
+- Give legal advice.
+
+## Know the case first
+
+| Type of error | Usual source | Main fix |
+|---|---|---|
+| Out of date (price, address, staff, product) | Our own old page, a dated review or list | Fix our pages, then the third parties |
+| Mixed up with another entity | Shared name, thin description | Category beside the name everywhere, `entity-building` |
+| Invented detail | No source, the engine filled a gap | Publish the fact, because the gap was the cause |
+| Right fact, wrong scope | A plan, country or model left out | State scope in the same sentence as the fact |
+| Competitor's framing | Their comparison page | Our own fair page, `comparison-answers` |
+| Harmful false claim (safety, crime, legal status, a named person) | Anything | Urgent path below |
+| True and unflattering | Real reviews | Not an error. Fix the cause |
+
+**Urgent path.** Save dated screenshots and links the same day. Report through the engine's own form. Tell the owner plainly that it may be a legal matter for a lawyer to look at. Do not repeat the claim in public to deny it before that.
+
+## Inputs and where facts come from
+
+| Input | Needed | What it adds | When missing |
+|---|---|---|---|
+| Exact wrong words, engine, question, date | Yes | The case | Ask for a screenshot |
+| The right fact with proof | Yes | The fix | Stop at the log until confirmed |
+| Links the engine showed | Helps most | The source | "no source shown", go to step 3 |
+| Site export or repo | Helps | Every own copy of the claim | Search the live site with `site:` |
+| Access to profiles | Helps | Quick fixes | List them for the person |
+
+The owner confirms the fact. The proof is a price page, a register, a contract term or a dated notice. If the owner's own pages disagree with each other, that comes first, since the engine may only be repeating one of them.
+
+## Step 1. Capture
+
+One row per error, engine and question.
+
+| Column | Fill in |
+|---|---|
+| Date seen | Day |
+| Engine, mode | And whether it searched the web |
+| Question | Exact |
+| Wrong claim | Exact words |
+| Right fact | One sentence, with proof |
+| Source shown | Link, or none |
+| Runs | "2 of 3" |
+| Harm | High, medium, low |
+
+Ask the same question two or three times in new chats, then one differently worded question on the same fact. Then ask with web search off, if the engine allows it.
+
+| Result | Suggests |
+|---|---|
+| Wrong only when it searches, with a link | A live source. Fixable soonest |
+| Wrong with search on and off, no link | Learned in training. Slow |
+| Wrong once, right twice | Unstable. Strengthen the fact and watch |
+| Wrong only when the question suggests it | The question leads. Log as low |
+
+## Step 2. Rank by harm
+
+| Harm | Condition | Start |
+|---|---|---|
+| High | Safety, law, a person's name, or it stops a sale | Today |
+| Medium | Wrong price, place, product or audience | This week |
+| Low | Old staff name, small detail | Next batch |
+
+## Step 3. Trace the source
+
+Go through all of these. There is often more than one copy.
+
+**Our own surfaces**
+
+```
+python "${CLAUDE_SKILL_DIR}/scripts/find_claim.py" <site folder> "<wrong figure>" "<other way to write it>"
+```
+
+- Old pages still live, such as `/pricing-2023/`.
+- FAQ, markup, meta description, alt text, footer.
+- PDFs, slides and images with text.
+- Help centre, blog posts, press releases.
+- App store, marketplace and social profile text.
+- Translated pages and other country sites.
+- Cached copies in our own search or chatbot.
+
+**Other people's pages**
+- Open every page the engine linked and find the exact words.
+- Search the wrong fact in quotes with the brand name.
+- Check review profiles, directories, comparison pages, partner pages, old press, forum answers, Wikipedia and Wikidata.
+- Note date, who controls it and how to contact them.
+
+| What you find | Read it as |
+|---|---|
+| A linked page says it | Likely source. Fix first |
+| Linked page says the right thing | The engine misread it. Make the sentence there clearer if it is ours |
+| Several pages repeat one old original | Fix the original, then the copies |
+| Nothing anywhere | Training or invention. Publish the fact clearly |
+
+## Step 4. Fix our own sources, quickest first
+
+1. Correct the live page that should answer the question. Right fact in the first sentence of its section, with scope and an "updated" date.
+2. Redirect the old page permanently to the current one. Do not leave it up with a small note.
+3. Correct markup, meta description, FAQ and alt text.
+4. Replace PDFs at the same address, or redirect them.
+5. For dated posts, leave the history and add a line at the top. "Prices changed in [month year]. See [current page]."
+6. Update every profile we control.
+7. Ask Google and Bing to recrawl the changed addresses.
+
+**Write the right fact so it can be lifted.** "[Brand]'s Starter plan costs [price] a month as of [month year]." Do not write "it is no longer $29", because an engine may keep the figure and lose the "no longer". Put old figures only where history needs them.
+
+## Step 5. Fix other people's sources
+
+Order by whether the engine linked it, then by how easily it can change.
+
+| Holder | Route |
+|---|---|
+| Directory or review site | Claim the profile, edit, or use "suggest an edit" |
+| Blog or publisher | Short correction request with proof |
+| Partner | Direct message |
+| Competitor's page | Polite request with proof. If refused, answer with our own dated page |
+| Forum | One honest reply with disclosure |
+| Wikipedia | Request on the talk page, with an independent source, connection declared |
+| Wikidata | Correct with reference, connection declared |
+
+**Request to adapt, for the person to send**
+
+```
+Hi [name],
+
+Your page [address] says "[exact words]". That was right until [date]. It is now [right fact], as shown at [link].
+
+Could you update it? Thank you either way.
+[Name, role]
+```
+
+One follow up after about two weeks, then move on to corroboration.
+
+## Step 6. Add corroboration
+
+Several independent pages that agree outweigh one old page. Choose two or three that people would really use.
+- Pricing or facts page with a date.
+- A change notice, "What changed in March".
+- An FAQ answer.
+- Release notes, a partner page, a register entry.
+- A review profile description.
+
+Same figure, same scope, natural wording. Do not publish ten pages saying it.
+
+## Step 7. Use the feedback routes
+
+- Thumbs down on the answer, with one sentence and a link to proof.
+- "Feedback" or "Report" on AI Overviews.
+- The vendor's form for content about a person or legal issues.
+- Log the date. Treat it as a signal, not a fix.
+
+## Step 8. Recheck
+
+| Source type | When to look again |
+|---|---|
+| Live search answer, our page fixed | After recrawl, then every week or two |
+| Third party page fixed | After it changed, then the same |
+| No source shown | Monthly, and after each new model version |
+
+Practitioner estimates, not promises. Use the same question and conditions as step 1. Close a row when it is right in three runs on two dates. Reopen it if the wrong claim comes back.
+
+If it is still wrong after the sources changed, search for a copy you missed. Then check the engine can fetch the corrected page with `ai-crawler-access`.
+
+## Look where a careless pass does not
+
+- The page the engine linked may be ours, in an old version on another subdomain.
+- Price text inside a comparison image.
+- An affiliate or reseller page with last year's offer.
+- A sister brand's page.
+- Our own chatbot repeating the error.
+- Video descriptions and pinned comments.
+- A second wrong fact in the same answer that nobody mentioned.
+
+## Score the response
+
+| Category | Points |
+|---|---|
+| Error logged exactly, repeated runs | 15 |
+| Right fact confirmed with proof | 15 |
+| Every own copy found and fixed or listed | 30 |
+| Third party sources found, requests drafted | 20 |
+| Corroboration in place | 10 |
+| Recheck dates set | 10 |
+
+Pass is 80. An error is not closed by score, only by the recheck.
+
+## Ask only when it changes the work
+
+- "What is the right fact, and where is it shown?" Always, unless the person already said it.
+- "Can we redirect the old page?" Recommend yes.
+- "Who holds the login to [profile]?" Only for profiles that carry the error.
+
+## Done when
+
+- Each error has a row with date, engine, exact claim and right fact.
+- Searching the site for the wrong claim returns only dated history.
+- Requests are drafted for each outside source.
+- Recheck dates are set, and each row says open or closed.
+
+## Write up
+
+**Verdict (two lines).** Where the error comes from, and what to fix first.
+
+**Error log (table)**
+
+| Id | Date seen | Engine | Question | Wrong claim, exact | Right fact | Source | Harm | Status |
+|---|---|---|---|---|---|---|---|---|
+
+**Sources found (table)**
+
+| Source | Ours or theirs | Exact words | Fix | Who | Effort |
+|---|---|---|---|---|---|
+
+**Drafts (text blocks).** New wording for our pages, requests for others.
+
+**Recheck plan (table).** Engine, question, dates.
+
+**Still open (bullets).**
+
+## Illustration
+
+*A public case. In February 2023, Google's Bard was shown in Google's own promotional material saying the James Webb Space Telescope took the first pictures of a planet outside our solar system. Astronomers pointed out that a European telescope had done so in 2004.*
+
+- **Type.** Right subject, wrong scope. Webb had taken its own first image of such a planet, and the word "its" got lost.
+- **Lesson.** A sentence that needs one small word to be true will be repeated without it.
+- **Fix for a brand.** Not "our first carbon neutral factory" but "[Brand]'s first carbon neutral factory opened in [year]. Other makers had them earlier." The scope survives being cut.
+
+## Hand-offs
+
+- `entity-building` for mix ups and wrong categories.
+- `ai-visibility-baseline` to add the question to the fixed set.
+- `citation-tracking` for monthly rechecks.
+- `brand-mentions` when the right fact lacks independent sources.
