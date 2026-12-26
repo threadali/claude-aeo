@@ -70,7 +70,8 @@ def main(argv):
             line = []
             for o in options:
                 r = cells.get((o, a), {})
-                sure = r.get("status", "").lower() in ("confirmed", "owner said")
+                status = r.get("status", "").lower()
+                sure = status in ("confirmed", "owner said") if o.lower() == own else status == "confirmed" and r.get("source_url")
                 line.append((r.get("value") or "not confirmed") if sure else "not confirmed")
             print(f"| {a} | " + " | ".join(line) + " |")
     return 0
