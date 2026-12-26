@@ -91,7 +91,7 @@ Before you draft anything, find what prints the block. `references/platforms.md`
 
 - **Organization** on the home page with `@id`, name, url, logo, description, `sameAs`. Add `legalName`, `foundingDate`, `founder` and `contactPoint` when public.
 - `logo` is a real image address on the same site, readable by crawlers.
-- `sameAs` holds pages that are about this organisation. Main social profiles, registry entry, Wikidata item if one exists. Not a review page with other firms on it.
+- `sameAs` holds pages that are about this organisation. Main social profiles, registry entry, Wikidata item if one exists. A review profile about this organisation alone is fine, and Google's own guidance allows it. A list with other firms on it is not.
 - **WebSite** with publisher by id.
 - Other pages refer to the Organization by `@id`. They do not repeat it with small differences.
 - **Person** for each real author, on the bio page, with `@id`, `jobTitle`, `worksFor`, `knowsAbout` and `sameAs`. `knowsAbout` lists topics the person has published or worked on, ideally three to six.
@@ -158,7 +158,7 @@ A block that does not parse is ignored, and one with wrong values spreads them. 
 | Complete enough | 15 | The fields that carry meaning are filled |
 | Right type | 10 | Fits the page |
 
-Pass is 85, and "true" must be full. Anything invented scores the template zero.
+Pass is 85 as a starting value you can change, and "true" must be full. Anything invented scores the template zero.
 
 ## Look where a careless pass does not
 
@@ -208,22 +208,22 @@ Pass is 85, and "true" must be full. Anything invented scores the template zero.
 
 ## Illustration
 
-*The LEGO Group, to show how one entity is linked. Addresses are examples and need checking before use.*
+*Quillstone Toys Ltd, an invented company with a brand called Quillstone, to show how one entity is linked.*
 
 ```json
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Organization", "@id": "https://www.lego.com/#organization", "name": "The LEGO Group",
-     "url": "https://www.lego.com/", "description": "<one approved sentence>",
-     "sameAs": ["https://en.wikipedia.org/wiki/The_Lego_Group"]},
-    {"@type": "Article", "@id": "https://www.lego.com/<slug>#article", "headline": "<visible title>",
-     "publisher": {"@id": "https://www.lego.com/#organization"}}
+    {"@type": "Organization", "@id": "https://quillstone.example/#organization", "name": "Quillstone Toys Ltd",
+     "url": "https://quillstone.example/", "description": "<one approved sentence>",
+     "sameAs": ["<official profile url>"]},
+    {"@type": "Article", "@id": "https://quillstone.example/<slug>#article", "headline": "<visible title>",
+     "publisher": {"@id": "https://quillstone.example/#organization"}}
   ]
 }
 ```
 
-- The company is "The LEGO Group". "LEGO" is the brand. Mixing the two is the commonest entity mistake for firms whose product name is better known.
+- The company is "Quillstone Toys Ltd". "Quillstone" is the brand. Mixing the two is a common entity mistake for firms whose product name is better known.
 - The article points at the company by id and does not describe it again.
 - No rating appears, because nothing on this page shows one.
 

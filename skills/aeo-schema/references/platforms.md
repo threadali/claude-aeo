@@ -20,8 +20,9 @@ Names of menus move between versions. Confirm each on the site in front of you.
 | WordPress with Rank Math | One graph, type chosen per post type | Titles and meta for defaults, Schema tab per page, `rank_math/json_ld` filter | A default type of Article on service pages |
 | WooCommerce | Product and Offer | `woocommerce_structured_data_product` filter, or let the SEO plugin take over | Both printing Product |
 | Shopify | Product from the theme, more from review apps | Theme files that hold `ld+json` or the `structured_data` filter | A review app adding a second Product to carry its rating |
-| Webflow | Nothing by itself on most pages | Custom code in the page or collection template, with fields | A quote inside a rich text field breaking the block |
-| Wix and Squarespace | Basic types | The SEO panel, or code injection per page | Defaults that stay on beside yours |
+| Webflow | Whatever sits in the Schema markup field of Page settings, on paid plans | That field first, or custom code in the page or collection template | A quote inside a rich text field breaking the block |
+| Wix | Automatic markup for some page types | The page's advanced SEO settings, up to five blocks a page under 7,000 characters each | Automatic markup that stays on beside yours |
+| Squarespace | Its own markup for blog posts, events, products, the organization, local business and website. It cannot be edited | Code injection per page | The built in block that stays beside yours |
 | Next.js and similar | Only what you write | A script tag in the server rendered component | Escape `<` as `\u003c` in values that come from users |
 | Tag manager | Whatever was pasted once | The tag itself | Nobody remembers it is there. Move it into the page |
 
