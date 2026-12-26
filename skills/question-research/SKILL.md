@@ -25,7 +25,7 @@ The best questions are already in the business. Support tickets, sales calls and
 **Never**
 - Leave a name, email, phone, address or order number in the bank.
 - Present a question you wrote as one a customer asked. Tag it "draft".
-- Drop a question because a keyword tool shows zero volume. Most questions people ask assistants never show volume.
+- Drop a question because a keyword tool shows zero volume. Zero volume questions stay. Long, specific questions seldom show volume, and no tool reports what people type into assistants.
 - Tidy the wording. "Why does my invoice keep bouncing" stays as it is.
 - Copy long passages out of forums. Take the question, note where it was.
 
@@ -49,6 +49,8 @@ The best questions are already in the business. Support tickets, sales calls and
 | Reviews | The business's and its competitors' reviews, mostly the middle ratings | Doubts, trade offs, language | "skipped: no reviews found" |
 | Communities | Forums, Q&A sites, social threads, video comments | Honest comparisons and constraints | "skipped: no active community found" |
 | Search | People also ask, autocomplete, Search Console queries, keyword tools | Breadth and wording variants | "skipped: no search data" |
+
+`references/mining.md` lists what export to ask for, the search terms and filters for each source, and what to remove first. With little or no data, start with `references/no-data.md`.
 
 Work down the list and leave a tier when about ten items in a row bring nothing new. When tiers disagree about what buyers care about, trust the higher one and note the difference.
 
@@ -94,7 +96,7 @@ Write each one narrowly enough that you could pick the person out of a room.
 
 **Search**
 - Search each root question and copy People also ask, autocomplete and related searches.
-- In Search Console, filter queries that begin with a question word, and queries longer than about seven words. Long natural ones look like assistant prompts.
+- In Search Console, filter queries that begin with a question word, and queries longer than about seven words. Long natural ones may resemble what people ask assistants.
 - Ask an assistant what it would need to know before it could recommend something in this category. Its clarifying questions are the constraints buyers will be asked for.
 
 ## Step 3. Log each question
@@ -111,6 +113,8 @@ python "${CLAUDE_SKILL_DIR}/scripts/question_bank.py" --template > questions.csv
 | source_tier | One or more of inside, owned, reviews, communities, search, draft, separated by semicolons |
 | source | Where, in general terms, such as "ticket export March" |
 | times_seen | A count, or empty |
+
+Check each row with lines R1 to R12 in `references/mining.md`. The usual faults are tidied wording (R1), two questions in one row (R2) and a constraint nobody gave (R9).
 
 **Stages**
 
@@ -132,7 +136,7 @@ Take the strongest ten questions and ask what would change the answer.
 - Skill, health, age or access needs.
 - Who it is not for.
 
-Write the constrained version beside the plain one, for example "for a clinic with two therapists". Constrained questions are where AI answers are weakest and where a specific page wins. Keep only constraints a source shows or the owner confirms.
+Write the constrained version beside the plain one, for example "for a clinic with two therapists". Our working view is that AI answers are often weakest on constrained questions, so a specific page has more room there. `answer-gap-grading` tests that per question. Keep only constraints a source shows or the owner confirms.
 
 ## Step 5. Build the language bank
 
@@ -154,6 +158,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/question_bank.py" questions.csv --products "
 - Read each close pair. Same answer means merge, keep the more natural wording and add up the counts. Different answer means keep both.
 - Read every row flagged for personal data, and then a random ten that were not.
 - Rewrite problem questions that hold a product name, or move them to a later stage.
+- Run lines B1 to B7 of `references/mining.md` on the bank as a whole.
 - Fill thin cells by going back to a source. If nothing turns up, write "thin, no source" and do not invent eight questions to fill it.
 
 **Score the bank**
@@ -191,6 +196,7 @@ Pass is 75. With no inside source, 70 is the ceiling, and the bank is called "ou
 - Three personas each have every field filled from a source or marked assumed.
 - Each row has a persona, a stage and a tier.
 - The script was run, and every flag was read and settled.
+- Ten rows were traced back to their source, with the result noted.
 - Questions confirmed in two tiers are listed.
 - Skipped tiers are named with the reason.
 
