@@ -4,6 +4,8 @@ Run on 16 December 2026 with the `aeo-account-lead` agent from this plugin. It r
 
 The prompt asked for crawler access, a page answer score for two or three pages, entity consistency, ten questions with draft waves, the top five fixes and one answer first outline, in under 1,800 words.
 
+One line below says that ChatGPT search draws on Bing. We checked that later. OpenAI says it uses search providers and names Bing for its Enterprise and Edu plans, so read the line as likely and not as settled.
+
 ---
 
 # First AEO review: curl.se (16 Dec 2026)

@@ -16,7 +16,7 @@ Claude AEO skills for Claude Code that work on one thing, getting your brand nam
 - An AI visibility baseline that shows who the engines cite today and how they describe your brand
 - The questions to answer first, graded by how weak the AI answers are right now
 - Answer first articles, FAQ blocks, featured snippet answers and fair comparison pages
-- Schema markup, entity fixes and a plan to earn the brand mentions AI recommendations lean on
+- Schema markup, entity fixes and a plan to earn the brand mentions AI answers may cite
 - A monthly AI visibility report with citations, share of voice and AI referral traffic
 - Scores you can check, because small scripts count the facts and the skill reads the page before it judges
 - No paid AEO tool needed to start, an honest answer on llms.txt, and nothing published without your yes
@@ -85,7 +85,7 @@ flowchart LR
 |---|---|
 | `question-research` | Find the real questions buyers ask, from support, sales and reviews first |
 | `answer-gap-grading` | Rank questions by how weak AI answers are and what proof the business can add |
-| `fan-out-map` | Split one question into the sub questions AI engines search, then plan the headings |
+| `fan-out-map` | Split one question into the sub questions AI engines may search, then plan the headings |
 
 ### Answer first content writing skills
 
@@ -96,7 +96,7 @@ flowchart LR
 | `faq-blocks` | Write short FAQ answers that engines can lift as they are |
 | `featured-snippets` | Win a featured snippet or People Also Ask spot by rewriting one section in the right format |
 | `information-gain` | Turn the business's own records into citable facts and data studies |
-| `comparison-answers` | Build fair versus, alternatives and best for pages that engines trust |
+| `comparison-answers` | Build fair versus, alternatives and best for pages with a source behind every claim |
 
 ### Schema, entity and brand mention skills
 
@@ -104,7 +104,7 @@ flowchart LR
 |---|---|
 | `aeo-schema` | Link brand, author, article and FAQ markup so machines know who said what |
 | `entity-building` | Make the brand one clear, consistent entity everywhere it appears |
-| `brand-mentions` | Earn the reviews, press and community mentions that AI recommendations lean on |
+| `brand-mentions` | Earn the reviews, press and community mentions that AI answers may cite |
 | `ai-answer-correction` | Fix wrong things AI says about the brand at their source |
 
 ### AI citation tracking skills
@@ -168,19 +168,19 @@ Answer engine optimization (AEO) is the work of getting your pages quoted and yo
 
 ### What is the difference between SEO, AEO and GEO?
 
-SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because answer engines mostly quote pages that are already indexed and ranking. For that side use [Page One](https://github.com/threadali/claude-seo-skills).
+SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because Google says a page must be indexed to show in its AI features, and OpenAI and Microsoft say their assistants send queries to search services. For that side use [Page One](https://github.com/threadali/claude-seo-skills).
 
 ### How do I get my brand mentioned by ChatGPT?
 
-Ask "Why does ChatGPT never mention us" and Claude starts with the audit. It checks that OpenAI's search crawler can reach the site, that Bing has indexed it, that your pages answer the question in their first lines, and that other sites describe the brand the way you do. Then it ranks the fixes. No skill can promise a mention, and this one says so.
+Ask "Why does ChatGPT never mention us" and Claude starts with the audit. It checks that OpenAI's search crawler can reach the site, which OpenAI asks for, and that Bing has indexed it, since OpenAI names Bing as a search provider for its business plans. Then it looks at whether your pages answer the question in their first lines and other sites describe the brand the way you do. Last, it ranks the fixes. No skill can promise a mention, and this one says so.
 
 ### How do I show up in Google AI Overviews and AI Mode?
 
-Google's AI features draw on its normal search index. The page has to be indexed, allowed to show a snippet and already competitive for the question. From there `fan-out-map` covers the sub questions Google searches and `answer-block-rewrite` puts a clean answer at the top of each section.
+Google's AI features draw on its normal search index. The page has to be indexed and allowed to show a snippet, and the site must be included under Settings, Search generative AI in Search Console. Included is the default. From there `fan-out-map` covers the sub questions Google may search and `answer-block-rewrite` puts a clean answer at the top of each section.
 
 ### Does llms.txt help AI search?
 
-Not for citations, as far as any engine has confirmed. Google has said its search features do not use the file. The `llms-txt` skill tells you that plainly and still writes a good file when one is useful, which is mostly on documentation sites that coding agents read.
+Not for citations, as far as any engine documents. Google says its Search does not use the file. We found no page from OpenAI, Anthropic, Perplexity or Microsoft that says their answers read it, checked in December 2026. The `llms-txt` skill tells you that plainly and still writes a good file when one is useful, which is mostly on documentation sites that coding agents read.
 
 ### Does schema markup help AI citations?
 
