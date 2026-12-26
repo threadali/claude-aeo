@@ -54,12 +54,14 @@ def main(argv):
         thin = [s for s in STAGES if counts[s] < 8]
         if thin:
             print(f"Under 8 for {persona}: {', '.join(thin)}")
-    tiers = Counter(r.get("source_tier", "").lower() or "(none)" for r in rows)
+    for r in rows:
+        r["tiers"] = [s.strip().lower() for s in re.split(r"[;,]", r.get("source_tier", "")) if s.strip()] or ["(none)"]
+    tiers = Counter(t for r in rows for t in r["tiers"])
     print("\nSource tiers:", ", ".join(f"{t} {tiers[t]}" for t in TIERS + [t for t in tiers if t not in TIERS]))
-    real = len(rows) - tiers["draft"] - tiers["(none)"]
+    real = sum(any(t in TIERS[:-1] for t in r["tiers"]) for r in rows)
     print(f"From a real source: {round(100 * real / len(rows))} percent")
     print(f"With a constraint: {round(100 * sum(bool(r.get('constraint')) for r in rows) / len(rows))} percent")
-    strong = [r for r in rows if len([s for s in re.split(r"[;,]", r.get("source_tier", "") + ";") if s.strip()]) > 1]
+    strong = [r for r in rows if len(set(r["tiers"]) - {"draft"}) > 1]
     print("In two or more tiers: " + (", ".join(r["id"] for r in strong) or "none"))
     for r in rows:
         text = " ".join((r["question"], r.get("notes", ""), r.get("source", "")))
