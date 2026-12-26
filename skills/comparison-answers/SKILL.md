@@ -7,7 +7,7 @@ metadata:
 
 # Comparison answers
 
-Comparison questions are where buyers decide, and assistants answer them with lists and tables. A page that gives a fair verdict for each use case, a clean table and sources gets quoted. A page that says the client wins everything gets ignored.
+Comparison questions are where many buyers decide, and assistants often answer them with lists and tables. We build a page with a fair verdict for each use case, a clean table and sources, because it helps the reader and gives an engine something it can quote. That it will be quoted is something to test, not a promise.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -40,7 +40,7 @@ Comparison questions are where buyers decide, and assistants answer them with li
 | Us against them | Nearly ready | Show the trade off plainly | Two |
 | Type against type | No brands yet | Compare approaches, no brand push | Two to four |
 
-One page per type and use case. "Alternatives to A" and "A or us" serve different readers.
+One page per type and use case. "Alternatives to A" and "A or us" serve different readers. `references/page-plans.md` has the order of sections for each type, the angle when the rival is stronger, and what to do when a rival writes to you.
 
 **Should the page exist?**
 
@@ -100,6 +100,8 @@ One row per option and attribute, with value, source address, type of source, th
 | owner said | The client's own fact |
 | not confirmed | Shown as "not confirmed" or left out |
 
+Check every row with lines F1 to F11 and O1 to O4 in `references/fact-checks.md`. The commonest faults are unequal plan levels (F3) and an absence nobody proved (F4).
+
 - Save a copy or screenshot of each price page. They change without notice.
 - Note country and currency. Prices differ by place.
 - Review themes count only when several recent reviews agree. Write "several reviewers on [site] mention", and link.
@@ -125,7 +127,7 @@ Then one line of disclosure. "[Client] makes [product], so check the sources bel
 - Real HTML table. Options as columns, attributes as rows. On phones it scrolls sideways or stacks, and every cell keeps its label.
 - Most decisive attribute first, not the one the client wins.
 - Short cells with units. "From 20 dollars per user a month, billed yearly".
-- "No" is written as "No". A cross icon has no text for an engine to read.
+- "No" is written as "No". A cross icon with no text beside it says nothing in plain text or to a screen reader.
 - "Not confirmed" where it is not.
 - Under the table, "Checked on [date]", with links to sources.
 
@@ -156,6 +158,8 @@ For "best for" lists, add a short method. How options were found, what was requi
 - **Leaver test.** Would someone who should choose the rival be told so within ten seconds?
 - **Date test.** Does every price show when it was checked?
 - **Alone test.** Is each section right when quoted alone, limit included?
+
+Then run lines T1 to T8 on the table, W1 to W8 on the text and P1 to P6 on the live page.
 
 ## Score the page
 
@@ -191,7 +195,7 @@ Pass is 80, and "sources and dates" must be at least 20. An unsourced negative c
 - The script reports no empty cell, no unsourced competitor fact and no check older than 90 days.
 - The verdict names a case for each option.
 - Two limits of the client's product are on the page.
-- All five fairness tests pass on the final text.
+- All five fairness tests pass on the final text, and each line of `references/fact-checks.md` is marked.
 - A recheck date about three months ahead has an owner.
 
 ## Write up
