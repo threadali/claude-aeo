@@ -1,0 +1,15 @@
+{
+  "skill_name": "llms-txt",
+  "should_trigger": [
+    "create an llms.txt for our site",
+    "do we need an llms.txt file",
+    "our audit tool says llms.txt is missing, is that a problem",
+    "review the llms.txt our developer wrote",
+    "make our documentation easy for AI coding agents to read"
+  ],
+  "should_not_trigger": [
+    {"prompt": "what should robots.txt say about ClaudeBot", "use_instead": "ai-crawler-access"},
+    {"prompt": "write a README for my Python package", "use_instead": "none"},
+    {"prompt": "audit our site for AI search", "use_instead": "aeo-audit"}
+  ]
+}

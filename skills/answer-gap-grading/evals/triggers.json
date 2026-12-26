@@ -1,0 +1,15 @@
+{
+  "skill_name": "answer-gap-grading",
+  "should_trigger": [
+    "which of these questions have weak AI answers",
+    "rank my question list by where AI answers are worst",
+    "which AEO topics should we write first",
+    "build a phased AEO content plan from these questions",
+    "find content gaps in what Perplexity answers about our field"
+  ],
+  "should_not_trigger": [
+    {"prompt": "find the questions our customers ask AI", "use_instead": "question-research"},
+    {"prompt": "grade my students' essays", "use_instead": "none"},
+    {"prompt": "which sub questions belong on this one page", "use_instead": "fan-out-map"}
+  ]
+}

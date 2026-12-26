@@ -1,0 +1,15 @@
+{
+  "skill_name": "ai-visibility-baseline",
+  "should_trigger": [
+    "check if ChatGPT and Perplexity mention our brand today",
+    "which competitors does AI recommend instead of us",
+    "measure our AI share of voice before we start any work",
+    "which prompts should we test to see where we stand in AI answers",
+    "how do AI assistants describe my company right now"
+  ],
+  "should_not_trigger": [
+    {"prompt": "compare this month's AI citations with last month's", "use_instead": "citation-tracking"},
+    {"prompt": "measure our brand awareness with a customer survey", "use_instead": "none"},
+    {"prompt": "audit our site for AI search readiness", "use_instead": "aeo-audit"}
+  ]
+}

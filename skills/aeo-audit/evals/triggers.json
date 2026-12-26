@@ -1,0 +1,15 @@
+{
+  "skill_name": "aeo-audit",
+  "should_trigger": [
+    "audit our whole site for AI search readiness",
+    "score how ready my website is to be quoted by AI assistants",
+    "we need a GEO audit before the board meeting",
+    "where should we start with answer engine optimization",
+    "find everything that holds our site back in AI answers and rank the fixes"
+  ],
+  "should_not_trigger": [
+    {"prompt": "run a Core Web Vitals audit on my homepage", "use_instead": "none"},
+    {"prompt": "is my robots.txt blocking ChatGPT", "use_instead": "ai-crawler-access"},
+    {"prompt": "write our monthly AI citation report", "use_instead": "citation-tracking"}
+  ]
+}

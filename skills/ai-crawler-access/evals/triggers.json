@@ -1,0 +1,15 @@
+{
+  "skill_name": "ai-crawler-access",
+  "should_trigger": [
+    "can ChatGPT and Claude actually read my site",
+    "write robots.txt rules that block AI training but keep us citable",
+    "is our firewall blocking PerplexityBot",
+    "our pages load with JavaScript, do AI bots see the content",
+    "should I allow GPTBot and OAI-SearchBot"
+  ],
+  "should_not_trigger": [
+    {"prompt": "create an llms.txt file for our docs", "use_instead": "llms-txt"},
+    {"prompt": "write a Python scraper for product prices", "use_instead": "none"},
+    {"prompt": "how do I rank in Perplexity", "use_instead": "ai-engine-playbook"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "skill_name": "faq-blocks",
+  "should_trigger": [
+    "write FAQs for our heat pump page",
+    "add an FAQ section that AI can quote",
+    "our FAQ answers are weak, improve them",
+    "how many FAQs should this page have",
+    "how many of our FAQs should mention our brand"
+  ],
+  "should_not_trigger": [
+    {"prompt": "add FAQPage schema to this page", "use_instead": "aeo-schema"},
+    {"prompt": "answer this customer's support ticket", "use_instead": "none"},
+    {"prompt": "win a People Also Ask spot on Google", "use_instead": "featured-snippets"}
+  ]
+}

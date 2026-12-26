@@ -1,0 +1,15 @@
+{
+  "skill_name": "question-research",
+  "should_trigger": [
+    "what do people ask ChatGPT about physiotherapy software",
+    "build a question bank from our support tickets",
+    "do prompt research for our product",
+    "keyword tools show zero volume, what should we answer for AI search",
+    "make a grid of buyer questions by persona and stage"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write interview questions for a sales hire", "use_instead": "none"},
+    {"prompt": "which of these questions should we write about first", "use_instead": "answer-gap-grading"},
+    {"prompt": "break this one question into sub questions", "use_instead": "fan-out-map"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "skill_name": "ai-engine-playbook",
+  "should_trigger": [
+    "how do I show up in Perplexity",
+    "what does Copilot look at when it picks sources",
+    "we appear in Gemini but never in ChatGPT, why",
+    "which AI engine should we work on first",
+    "how do we opt out of Google AI Overviews"
+  ],
+  "should_not_trigger": [
+    {"prompt": "check whether ChatGPT mentions our brand today", "use_instead": "ai-visibility-baseline"},
+    {"prompt": "which AI model is best for writing code", "use_instead": "none"},
+    {"prompt": "our CDN returns 403 to AI crawlers", "use_instead": "ai-crawler-access"}
+  ]
+}

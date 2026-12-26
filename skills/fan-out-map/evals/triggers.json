@@ -1,0 +1,15 @@
+{
+  "skill_name": "fan-out-map",
+  "should_trigger": [
+    "what sub questions will AI search for behind this question",
+    "do a query fan-out for solar battery sizing",
+    "should this topic be one article or several",
+    "what H2s does this AEO article need",
+    "map every sub query AI Mode may run for heat pump costs"
+  ],
+  "should_not_trigger": [
+    {"prompt": "find out what buyers ask ChatGPT about our product", "use_instead": "question-research"},
+    {"prompt": "draw a mind map of my wedding plans", "use_instead": "none"},
+    {"prompt": "rank these questions by how weak the AI answers are", "use_instead": "answer-gap-grading"}
+  ]
+}

@@ -234,7 +234,7 @@ I run an SEO agency, and more of our clients' buyers now ask an assistant before
 
 ## Contributing
 
-Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories. To check the repo before a pull request run `python scripts/validate.py` and `python scripts/test_scripts.py`.
+Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories. To check the repo before a pull request run `python scripts/validate.py` and `python scripts/test_scripts.py`. After a change to a skill description, also run the trigger check in `scripts/trigger_check.py`. It prints a test of 152 phrases for Claude to match to a skill from the descriptions alone, then scores the answers.
 
 ## Credits
 

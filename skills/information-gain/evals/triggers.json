@@ -1,0 +1,15 @@
+{
+  "skill_name": "information-gain",
+  "should_trigger": [
+    "what facts do we have that AI cannot find anywhere else",
+    "turn our client records into citable stats",
+    "how do we make this article say something new",
+    "plan a data study from our own numbers",
+    "build a library of original stats about our trade"
+  ],
+  "should_not_trigger": [
+    {"prompt": "analyse this CSV of sales by region", "use_instead": "none"},
+    {"prompt": "ask press sites to cover our brand", "use_instead": "brand-mentions"},
+    {"prompt": "find questions our buyers ask AI", "use_instead": "question-research"}
+  ]
+}

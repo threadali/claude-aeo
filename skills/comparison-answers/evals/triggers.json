@@ -1,0 +1,15 @@
+{
+  "skill_name": "comparison-answers",
+  "should_trigger": [
+    "write an us vs them page for our main competitor",
+    "make an alternatives to RivalBook page",
+    "write a best accounting tools for freelancers list AI will quote",
+    "how do we win AI answers when people compare products",
+    "build a fair comparison table for two CRMs we compete with"
+  ],
+  "should_not_trigger": [
+    {"prompt": "which is better for me, an iPhone or a Pixel", "use_instead": "none"},
+    {"prompt": "write an article on how invoicing works that ChatGPT will quote", "use_instead": "answer-first-writing"},
+    {"prompt": "why does AI recommend our competitor and not us", "use_instead": "brand-mentions"}
+  ]
+}

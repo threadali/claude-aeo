@@ -1,0 +1,15 @@
+{
+  "skill_name": "aeo-schema",
+  "should_trigger": [
+    "add JSON-LD to our guide so AI can tell who wrote it",
+    "does schema markup help us get cited by AI",
+    "write Organization schema with sameAs links",
+    "which structured data should a product page carry for AI Overviews",
+    "is FAQPage markup still worth adding"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write five FAQs for our pricing page", "use_instead": "faq-blocks"},
+    {"prompt": "design the database schema for my booking app", "use_instead": "none"},
+    {"prompt": "get our company a knowledge panel and a Wikidata entry", "use_instead": "entity-building"}
+  ]
+}

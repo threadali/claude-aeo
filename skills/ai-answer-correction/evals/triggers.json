@@ -1,0 +1,15 @@
+{
+  "skill_name": "ai-answer-correction",
+  "should_trigger": [
+    "ChatGPT says we closed down last year and we did not",
+    "Perplexity shows our old price, how do I get it fixed",
+    "Gemini keeps mixing us up with another company with a similar name",
+    "an AI assistant invented a lawsuit about my business",
+    "Copilot tells people we still sell a product we discontinued"
+  ],
+  "should_not_trigger": [
+    {"prompt": "fix the spelling mistakes in this blog post", "use_instead": "none"},
+    {"prompt": "how does AI describe us compared with our competitors right now", "use_instead": "ai-visibility-baseline"},
+    {"prompt": "our citations dropped this month, explain why", "use_instead": "citation-tracking"}
+  ]
+}

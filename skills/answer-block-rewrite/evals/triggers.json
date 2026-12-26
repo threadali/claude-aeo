@@ -1,0 +1,15 @@
+{
+  "skill_name": "answer-block-rewrite",
+  "should_trigger": [
+    "this page ranks third but AI never cites it, rewrite it",
+    "rework our old guide so AI can lift clean answers from it",
+    "move the answer to the top of each section on this page",
+    "a competitor took our Perplexity citation, refresh the article",
+    "make this existing service page easier for AI to quote"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a new article on boiler servicing that AI will quote", "use_instead": "answer-first-writing"},
+    {"prompt": "rewrite this email so it sounds friendlier", "use_instead": "none"},
+    {"prompt": "win the featured snippet for a query we rank fourth for", "use_instead": "featured-snippets"}
+  ]
+}

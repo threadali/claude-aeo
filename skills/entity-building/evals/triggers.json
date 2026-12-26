@@ -1,0 +1,15 @@
+{
+  "skill_name": "entity-building",
+  "should_trigger": [
+    "help AI understand who our company is",
+    "how do we get a knowledge panel",
+    "set up a Wikidata entry for our brand",
+    "our business details differ between LinkedIn and our site, line them up",
+    "we want to own the definition of a term in our niche"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write the Product JSON-LD for our shop page", "use_instead": "aeo-schema"},
+    {"prompt": "design a new logo for our brand", "use_instead": "none"},
+    {"prompt": "get journalists to quote us so AI recommends us", "use_instead": "brand-mentions"}
+  ]
+}

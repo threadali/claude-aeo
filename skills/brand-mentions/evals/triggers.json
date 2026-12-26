@@ -1,0 +1,15 @@
+{
+  "skill_name": "brand-mentions",
+  "should_trigger": [
+    "how do we get other sites to mention us so AI recommends us",
+    "get us press coverage that helps with AI answers",
+    "use Reddit to build our reputation for GEO",
+    "write a review request we can send to customers to help AI answers",
+    "should we make a few Reddit accounts to recommend our product"
+  ],
+  "should_not_trigger": [
+    {"prompt": "make our name and address match on every profile", "use_instead": "entity-building"},
+    {"prompt": "reply to this angry customer review", "use_instead": "none"},
+    {"prompt": "track how often AI mentions us each month", "use_instead": "citation-tracking"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "skill_name": "citation-tracking",
+  "should_trigger": [
+    "write this month's AI visibility report",
+    "track our ChatGPT citations over time",
+    "how do I see AI referral traffic in GA4",
+    "we lost a citation in Perplexity since last month, why",
+    "build a dashboard for our AI search results"
+  ],
+  "should_not_trigger": [
+    {"prompt": "measure where we stand in AI answers for the first time", "use_instead": "ai-visibility-baseline"},
+    {"prompt": "format the citations in my thesis in APA style", "use_instead": "none"},
+    {"prompt": "Perplexity states the wrong opening hours for us", "use_instead": "ai-answer-correction"}
+  ]
+}

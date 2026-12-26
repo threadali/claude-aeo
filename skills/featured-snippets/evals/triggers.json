@@ -1,0 +1,15 @@
+{
+  "skill_name": "featured-snippets",
+  "should_trigger": [
+    "how do we get position zero for this query",
+    "a competitor holds the answer box, take it back",
+    "get our page into People Also Ask",
+    "should this answer be a list, a table or a paragraph to win the snippet",
+    "write answers that voice assistants can read out"
+  ],
+  "should_not_trigger": [
+    {"prompt": "write a code snippet that sorts a list", "use_instead": "none"},
+    {"prompt": "how do we appear in Google AI Overviews", "use_instead": "ai-engine-playbook"},
+    {"prompt": "write an FAQ section for our service page", "use_instead": "faq-blocks"}
+  ]
+}

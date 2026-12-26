@@ -1,0 +1,15 @@
+{
+  "skill_name": "answer-first-writing",
+  "should_trigger": [
+    "write a blog post that ChatGPT will cite",
+    "draft a new article on roof lifespans for AI search",
+    "turn this fan-out map into a full draft",
+    "write an AEO article about payroll deadlines",
+    "create an answer page for how long a kitchen refit takes"
+  ],
+  "should_not_trigger": [
+    {"prompt": "rewrite our existing page so AI can quote it", "use_instead": "answer-block-rewrite"},
+    {"prompt": "write a poem for my wife's birthday", "use_instead": "none"},
+    {"prompt": "write a page comparing us with our main rival", "use_instead": "comparison-answers"}
+  ]
+}
