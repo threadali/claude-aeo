@@ -186,12 +186,12 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 ## Illustration
 
-*A bicycle shop selling Brompton folding bikes, with made up answers.*
+*A bicycle shop selling Tuckaway folding bikes, an invented brand, with made up answers.*
 
 | Question | Signs seen | Grade | Gap | Fit | Proof | Wave |
 |---|---|---|---|---|---|---|
-| QB. Will a Brompton fit under a train seat in rush hour? | "Folding bikes are compact", no size, no train | Weak | 5 | 4 | 5, staff can measure the fold and photograph it on local trains | First wave |
-| QC. When was Brompton founded? | None | Strong | 1 | 2 | 1 | Waits |
+| QB. Will a Tuckaway fit under a train seat in rush hour? | "Folding bikes are compact", no size, no train | Weak | 5 | 4 | 5, staff can measure the fold and photograph it on local trains | First wave |
+| QC. When was Tuckaway founded? | None | Strong | 1 | 2 | 1 | Waits |
 | QA. Is a folding bike safe on wet hills? | Two engines disagree about brakes | Mixed | 3 | 4 | 3, test rides, nothing recorded | Next |
 
 - QB wins because the shop can create the missing fact in an afternoon.

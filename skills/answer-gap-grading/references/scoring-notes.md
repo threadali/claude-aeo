@@ -1,6 +1,6 @@
 # Notes for steady scores
 
-The scale is in `SKILL.md` and does not change here. These notes settle the cases where two people would score differently.
+The scale is in `SKILL.md` and does not change here. These notes settle the cases where two people would score differently. The scores here are starting values. Change one when your case calls for it, and then use it for the whole list.
 
 ## Gap
 

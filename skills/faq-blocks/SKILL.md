@@ -187,13 +187,13 @@ Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same 
 
 ## Illustration
 
-*Kindle, using common knowledge.*
+*Pagewell, an invented e-reader.*
 
 Weak. "Can I read in the bath and does it have games?" "It depends! Our amazing device has a glare free screen, weeks of battery, thousands of titles, adjustable light and more. Shop now!"
 
 - Two questions, a dodge, a feature list and a pitch. Score 0 for tone, mechanism and limit.
 
-Better. "Can I use a Kindle in the bath?" "Yes, if the model is rated waterproof. The rating covers a short drop in fresh water, not regular soaking. Older and cheaper models may have no rating at all, so check the exact model before you risk it."
+Better. "Can I use a Pagewell in the bath?" "Yes, if the model is rated waterproof. The rating covers a short drop in fresh water, not regular soaking. Older and cheaper models may have no rating at all, so check the exact model before you risk it."
 
 - 2 alone, 2 reusable, 2 neutral, 1 why, 2 limit. Total 9.
 - To check before publishing, the rating of each current model on the maker's page.

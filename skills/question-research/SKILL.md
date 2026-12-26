@@ -172,7 +172,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/question_bank.py" questions.csv --products "
 | Clean | 10 | No personal data, no duplicates |
 | Confirmed twice | 10 | Ten or more questions found in two tiers |
 
-Pass is 75. With no inside source, 70 is the ceiling, and the bank is called "outside view only".
+Pass is 75 as a starting value you can change. With no inside source, 70 is the ceiling, and the bank is called "outside view only".
 
 ## Look where a careless pass does not
 
@@ -224,7 +224,7 @@ Pass is 75. With no inside source, 70 is the ceiling, and the bank is called "ou
 
 ## Illustration
 
-*Peloton. The questions are drafts written to show the tags, and no customer data was used.*
+*Cadence Home, an invented exercise bike brand. The questions are drafts written to show the tags, and no customer data was used.*
 
 | Question | Persona | Stage | Constraint | Tier |
 |---|---|---|---|---|

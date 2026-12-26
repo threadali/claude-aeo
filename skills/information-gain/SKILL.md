@@ -9,7 +9,7 @@ metadata:
 
 General advice is on a thousand pages, so nobody needs yours for it. A fact found nowhere else gives a reader, a journalist or an engine a reason to name you. Whether an engine acts on that reason has to be tested. A business sits on such facts in its jobs, tickets, quotes and results. This skill digs them out and makes each one easy to quote and hard to doubt.
 
-There is early research behind this. Aggarwal and colleagues (Generative Engine Optimization, a KDD 2024 paper) tested page changes in their own benchmark, and adding statistics, quotations and cited sources were among the changes that raised visibility most, while keyword stuffing did little. It was one test setup, so treat it as a direction and not a forecast.
+There is early research behind this. Aggarwal and colleagues ([Generative Engine Optimization](https://arxiv.org/abs/2311.09735), a KDD 2024 paper) tested page changes in their own benchmark, and adding statistics, quotations and cited sources were among the changes that raised visibility most, while keyword stuffing scored below the unchanged page on their main measure. It was one test setup, so treat it as a direction and not a forecast.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -215,15 +215,15 @@ Use facts at 70 or more, with nothing at zero. Under 70, name the missing part a
 
 ## Illustration
 
-*A repair shop that works on KitchenAid mixers. Every number is illustrative.*
+*A repair shop that works on Dovecote stand mixers, an invented brand. Every number is illustrative.*
 
 - **Record.** Job sheets, all mixer repairs in one full year.
 - **Question.** "Is it worth repairing an old stand mixer".
 - **Rule.** A repair counts as "worn gear" when the worm gear was replaced and nothing else.
 - **Count.** 58 of 140 repairs (illustrative). The script gives 41 percent, likely range 34 to 50 percent.
-- **Quote.** "Of 140 KitchenAid mixers we repaired in 2025, 58 needed only a new worm gear." (illustrative)
+- **Quote.** "Of 140 Dovecote mixers we repaired in 2025, 58 needed only a new worm gear." (illustrative)
 - **Next sentence.** "These are mixers that came in for repair, so this does not tell you how many mixers fail."
-- **Not allowed.** "41 percent of KitchenAid mixers have gear problems". The shop only sees broken ones.
+- **Not allowed.** "41 percent of Dovecote mixers have gear problems". The shop only sees broken ones.
 
 ## Hand-offs
 

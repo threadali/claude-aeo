@@ -165,7 +165,7 @@ After that, do the four reading passes.
 | Limits | 10 | Says who should do something else |
 | Language | 10 | Buyer's words, no filler, no sales phrases |
 
-Pass is 80, with original information above zero. A draft without it can pass on craft and still not be worth citing, so report that plainly. Also give the ten point page score from `aeo-audit`, because later audits use it.
+Pass is 80 as a starting value you can change, with original information above zero. A draft without it can pass on craft and still not be worth citing, so report that plainly. Also give the ten point page score from `aeo-audit`, because later audits use it.
 
 ## Look where a careless pass does not
 
@@ -207,15 +207,15 @@ Pass is 80, with original information above zero. A draft without it can pass on
 
 ## Illustration
 
-*Airbnb, as an example of style only. Figures are left as slots.*
+*Staylark, an invented home rental platform. Figures are left as slots.*
 
-Heading. "Who pays for damage in an Airbnb?"
+Heading. "Who pays for damage in a Staylark home?"
 
 Weak. "At the end of the day, peace of mind matters. As we saw above, it offers protection that varies. Hosts should always check the details."
 
 - Opens with a phrase that fits any article, points to another section, and answers nothing.
 
-Better. "The guest who caused the damage is expected to pay, and Airbnb asks them first. If the guest does not pay, the host can claim under Airbnb's host damage protection, up to [limit, from Airbnb's current terms, with date]. Ordinary wear is not covered."
+Better. "The guest who caused the damage is expected to pay, and Staylark asks them first. If the guest does not pay, the host can claim under Staylark's damage cover, up to [limit, from the current terms, with date]. Ordinary wear is not covered."
 
 - Names the subject, gives the order of events, carries the limit, and leaves the figure as a slot with its source and not a guess.
 - Before it goes live, each statement is checked against the current terms, because platform rules change.

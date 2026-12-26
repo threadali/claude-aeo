@@ -202,7 +202,7 @@ Five before and after pairs, one of them a section to leave alone, are at the en
 | New information the cited pages lack | 10 |
 | Facts current and consistent | 10 |
 
-Score each category by the share of sections that pass. Pass is 80, and no category may fall below its old score. Show both columns.
+Score each category by the share of sections that pass. Pass is 80 as a starting value you can change, and no category may fall below its old score. Show both columns.
 
 ## Step 7. Recheck
 
@@ -257,7 +257,7 @@ The checks for the person who applies the draft (Z1 to Z12), the change log and 
 
 ## Illustration
 
-*IKEA, as a made up help page to show the moves.*
+*Birch and Beam, an invented furniture shop, with a made up help page to show the moves.*
 
 Before. H2 "Good to know". "We love helping you create a home. As described earlier, it is important to secure furniture. Fixings may vary."
 

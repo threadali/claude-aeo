@@ -167,7 +167,7 @@ A voice assistant usually reads one answer aloud, so we write a paragraph for it
 | Facts as good as or better than the holder's | 20 |
 | In the raw HTML, no blocking control | 10 |
 
-Pass is 80. With the live result not checked, "right shape" earns 15 at most.
+Pass is 80 as a starting value you can change. With the live result not checked, "right shape" earns 15 at most.
 
 ## Look where a careless pass does not
 
@@ -219,7 +219,7 @@ Pass is 80. With the live result not checked, "right shape" earns 15 at most.
 
 ## Illustration
 
-*Query "how to clean a cast iron skillet", with the Lodge brand in mind. The live result was not checked.*
+*Query "how to clean a cast iron skillet", for an invented cookware shop. The live result was not checked.*
 
 Our text now. "Cast iron is wonderful to cook with. Over the years we have learned many tricks, and drying is something people forget, along with a little oil."
 
@@ -234,7 +234,7 @@ Heading. "How do you clean a cast iron skillet?" Answer block.
 5. Wipe off the extra oil and let it cool.
 
 - Five steps because there are five actions. Shape chosen from the query type, so the score for shape stops at 15 until someone reads the live result.
-- "Never use soap" is a common claim that makers such as Lodge do not support. Check the maker's care page before publishing.
+- "Never use soap" is a common claim, and the steps above go against it. Check the maker's care page before publishing.
 
 ## Hand-offs
 

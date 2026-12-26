@@ -172,7 +172,7 @@ Then run lines T1 to T8 on the table, W1 to W8 on the text and P1 to P6 on the l
 | Balance | 15 | Same depth and tone per option |
 | Format | 10 | Real table, disclosure, question headings |
 
-Pass is 80, and "sources and dates" must be at least 20. An unsourced negative claim fails the page whatever the total.
+Pass is 80 as a starting value you can change, and "sources and dates" must be at least 20. An unsourced negative claim fails the page whatever the total.
 
 ## Look where a careless pass does not
 
@@ -212,13 +212,13 @@ Pass is 80, and "sources and dates" must be at least 20. An unsourced negative c
 
 ## Illustration
 
-*Slack and Microsoft Teams, using common knowledge. Prices are left as slots.*
+*Deskline and Perchat, two invented chat tools. Deskline comes with an office suite. Prices are left as slots.*
 
-- **Verdict.** "Choose Teams if your company already pays for Microsoft 365, because chat and meetings sit beside the files you use. Choose Slack if you work with many outside tools and want channels that are easy to organise and search."
+- **Verdict.** "Choose Deskline if your company already pays for its office suite, because chat and meetings sit beside the files you use. Choose Perchat if you work with many outside tools and want channels that are easy to organise and search."
 - **Attributes.** Comes with a suite you may already own. Price for 20 people if bought alone. Connects to your other tools. Works with people outside the company.
-- **Row.** Starting price. Slack, [price from its price page, date]. Teams, [price from its price page, date, and whether included in Microsoft 365 in your country].
-- **Left out.** "Teams is slow." An opinion with no dated test behind it. It could return as "several recent reviewers mention speed on older laptops", with links, if that is what the reviews say.
-- **Limit for each.** Slack is an extra bill for a company that already has Microsoft 365. Teams has less to offer a team that does not use Microsoft's files.
+- **Row.** Starting price. Perchat, [price from its price page, date]. Deskline, [price from its price page, date, and whether the suite includes it in your country].
+- **Left out.** "Deskline is slow." An opinion with no dated test behind it. It could return as "several recent reviewers mention speed on older laptops", with links, if that is what the reviews say.
+- **Limit for each.** Perchat is an extra bill for a company that already has the suite. Deskline has less to offer a team that does not keep its files there.
 
 ## Hand-offs
 
