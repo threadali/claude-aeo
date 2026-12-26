@@ -7,7 +7,7 @@ metadata:
 
 # AEO schema
 
-Structured data tells machines who wrote a page, which organisation stands behind it and which text answers which question. Google says its AI features do not need special markup, and other engines read it in different ways. So treat it as clarity for every engine, plus rich result eligibility on Google for the types that still have one, and never as the reason a page gets cited. The answer in the text does that.
+Structured data tells machines who wrote a page, which organisation stands behind it and which text answers which question. Google says its AI features do not need special markup. How far other assistants use it when they write an answer has not been confirmed in public. So treat it as clarity about facts, plus rich result eligibility on Google for the types that still have one, and never as the reason a page gets cited. Our working view, to be tested on your own pages, is that the answer in the text matters far more.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -81,7 +81,11 @@ Use one page per template, saved after scripts ran, and the raw version of one o
 | `sameAs` | Dead, unofficial, or a share link | Official profile addresses only |
 | Addresses | Staging domain, `http`, relative | Full live addresses |
 | Doubles | Plugin and theme both print Article or FAQPage | Turn one off |
-| Printed by script only | Missing from raw HTML | Print it on the server. Many AI fetchers do not run scripts |
+| Printed by script only | Missing from raw HTML | Print it on the server. Google can read it either way, other fetchers may not |
+
+This table is the quick pass. The full one is `references/checks.md`, with 75 numbered lines in nine groups. Run G and V on every template, I on the home page, and the group that matches the page (P and A for articles, F for questions, O for products, L for services and places, D for data, video and software). Quote the line number in each finding.
+
+Before you draft anything, find what prints the block. `references/platforms.md` says where each common platform keeps it, how to choose between two printers, and how to roll a change out and back.
 
 ## Step 2. Build identity once
 
@@ -133,8 +137,9 @@ Ids are stable addresses, not titles. They stay the same when the page is edited
 3. Google's Rich Results Test, only for types it still supports. "No items detected" for FAQ is expected.
 4. View source on the live page, to see that no plugin added a second copy.
 5. Read each value against the visible page once more.
+6. Fetch three live pages per template while logged out, after the cache was purged.
 
-A page with broken markup is worse off than one with none. If you could not validate, write "not validated".
+A block that does not parse is ignored, and one with wrong values spreads them. If you could not validate, write "not validated".
 
 ## Fix order
 
@@ -173,6 +178,8 @@ Pass is 85, and "true" must be full. Anything invented scores the template zero.
 
 ## Done when
 
+- Every line in the groups that apply has a mark, and "not checked" lines are listed with the reason.
+- One system prints each type, and you can name it.
 - Each template has one clean graph, validated, or marked "not validated".
 - One Organization id appears across all pages tested.
 - Every FAQ entry matches the page word for word.
