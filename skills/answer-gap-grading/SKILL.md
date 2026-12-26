@@ -7,7 +7,7 @@ metadata:
 
 # Answer gap grading
 
-An engine that already gives a strong, well sourced answer is hard to break into. An engine that hedges, changes the question or cites thin sources is waiting for a better source. Grade the answers, then write for the weak ones you can fix.
+Where an engine already gives a strong, well sourced answer, a new page has little to add. Where it hedges, changes the question or cites thin sources, a better source has room. That is the idea this order rests on. It is a working view, so compare it with results after the first wave. Grade the answers, then write for the weak ones you can fix.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -35,7 +35,7 @@ An engine that already gives a strong, well sourced answer is hard to break into
 | The person supplies notes from their own checks | Grade from the notes, quote them, and list what the notes do not show |
 | A log from `ai-visibility-baseline` exists | Use it and skip step 1 |
 | No engine access and no notes | Hand over prompts. Score fit and proof now, leave gap empty |
-| Local business | Answers for a named place are usually weaker than national ones. Run the question with the place |
+| Local business | Answers for a named place are often weaker than national ones in our experience. Run the question with the place and see |
 | Health, money, law or safety | A cautious answer can be right. "See a professional" is weak only when useful safe detail was left out |
 | New site with little authority | Prefer narrow, constrained questions, even when a broad one scores the same |
 
@@ -70,6 +70,8 @@ Two engines or more, two or three runs each, logged out or in a clean account, n
 
 Quote the words that show each sign. A sign with no quote is not logged.
 
+Go through lines A1 to D6 in `references/reading-answers.md` for each answer. They check whether the run can be graded, whether it answers, whether it is right and who is behind it. Confident wrong answers are caught by C1 to C7 and by nothing else.
+
 ## Step 3. Grade
 
 | Grade | Condition |
@@ -93,6 +95,7 @@ If one engine is strong and another weak, grade the question mixed and name the 
 - A strong grade means a gap of 1 or 2. A weak grade means 4 or 5. Mixed usually means 3.
 - Proof of 4 or 5 needs the fact written down, for example "price range from our 2026 quotes". No fact named, no 4.
 - Fit falls to 1 when the business does not offer the thing, however good the question is.
+- For unclear cases, such as records nobody has counted or a user who is not the payer, use the lines in `references/scoring-notes.md`.
 
 ## Step 5. Sort into waves by the weakest score
 
@@ -125,9 +128,9 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 - Group first wave questions that one page would answer well. Meaning decides, not shared words. Check each group with `fan-out-map`.
 - Check whether a page exists. If so it is a rewrite, usually quicker than a new page.
-- Set the pace by how many pages the team can finish to standard. A rushed page with no original fact will not be cited, so speed does not help.
+- Set the pace by how many pages the team can finish to standard. A rushed page with no original fact adds nothing to what engines already have, so speed alone is no help.
 - Recheck only after the engines have fetched the new pages, seen in server logs or in referrers.
-- Read the first wave's result before starting the next. Use no fixed date.
+- Read the first wave's result before starting the next, with the table at the end of `references/scoring-notes.md`. Use no fixed date.
 - Regrade the whole list every quarter. Gaps close as others publish.
 
 | Page | Questions it answers | New or rewrite | Fact it needs | Owner | Effort |
@@ -157,6 +160,7 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 ## Done when
 
 - Every question has a grade with quoted signs, or "not graded" with the prompt to run.
+- One fact in each answer was checked against an official source.
 - Every score of 4 or 5 for proof names the fact.
 - The script reports no mismatches between grade and gap.
 - The person's own labels appear unchanged.
