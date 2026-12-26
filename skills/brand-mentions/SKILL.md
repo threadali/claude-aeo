@@ -7,7 +7,7 @@ metadata:
 
 # Brand mentions
 
-When an assistant recommends brands, it leans mostly on what other people say, not on the brand's own site. Press, reviews, community threads, videos and lists all shape the picture. A link helps but is not required. What matters is that the brand is named, described correctly, and named in many independent places.
+Ask an assistant to recommend a brand and open its sources. In our experience many of them are other people's pages, such as press, reviews, threads, videos and lists, and fewer are the brand's own. How engines weigh them is not published, so check it in your category in step 2 before you spend. The aim holds either way. The brand is named, described correctly, and named in many independent places.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -28,7 +28,7 @@ When an assistant recommends brands, it leans mostly on what other people say, n
 - Offer a reward for a positive review, or ask only happy customers.
 - Invent a statistic, a quote or an expert.
 
-**When someone plans fake accounts or seeded reviews.** Say it once. Fake reviews and sock puppet accounts break platform rules, can get the brand's name banned from a community, and are illegal in several places, for example under the United States FTC rule on fake reviews in force since October 2024. Engines and moderators also keep getting better at spotting them. Say the decision is theirs. Then give the real plan below.
+**When someone plans fake accounts or seeded reviews.** Say it once. Fake reviews and sock puppet accounts break platform rules, can get the brand's name banned from a community, and are illegal in several places, for example under the United States FTC rule on fake reviews in force since October 2024. Moderators look for them. Say the decision is theirs. Then give the real plan below.
 
 ## Know the case first
 
@@ -53,7 +53,7 @@ When an assistant recommends brands, it leans mostly on what other people say, n
 | Customer list with consent | Helps | Reviews | "skipped: no contactable customers" |
 | Owner's relationships | Helps | Quick wins | Ask for partners, suppliers, clients with blogs |
 
-Only log a mention you opened and read. A snippet can be about another firm with the same name.
+Only log a mention you opened and read. A snippet can be about another firm with the same name. Lines M1 to M9 in `references/source-checks.md` say what counts, and what to do with copies, paid pieces and undated pages.
 
 ## Step 1. Audit mentions of the brand
 
@@ -99,6 +99,8 @@ For each of the top ten, read how the page chose who to include. That sentence i
 | 5 | Our own data can earn it | A small study with outreach |
 | 6 | Slow and uncertain | Awards, conferences, books |
 
+Before a place goes on the plan, run its group in `references/source-checks.md`. There are separate lines for review sites, roundups, communities, press, video, and partners.
+
 **Leave out** lists that sell places without a label, link farms, sites with no real readers, and any page you would not show a customer.
 
 ## Step 4. Make each mention carry the right words
@@ -120,7 +122,7 @@ For each of the top ten, read how the page chose who to include. That sentence i
 | Reply | To all, within a few days. Short, specific, no template |
 | Negative ones | Thank, say what happened, say what changed, move details to private |
 
-Specific reviews describe a use case, and an engine can match that to a question. Star counts cannot do that.
+A specific review describes a use case, which a reader can match to their own question. Star counts cannot do that. Whether engines do the same is a fair guess, not a known fact.
 
 ## Step 6. Communities
 
@@ -130,7 +132,7 @@ Specific reviews describe a use case, and an engine can match that to a question
 - Correct wrong facts about the brand politely, once, with a source.
 - Ideally nine helpful answers for each one that names the brand.
 - Do not start a thread asking what people think of your own brand while hiding who you are.
-- Old threads that engines still cite are worth a late, honest answer when the thread is open.
+- Old threads found among an engine's sources are worth a late, honest answer when the thread is open.
 
 ## Step 7. Press, podcasts and video
 
@@ -145,7 +147,7 @@ Draft shapes are in `references/monthly-plan.md`.
 
 ## Step 8. Keep the rhythm
 
-At least one new independent source a month. Steady beats bursts. One busy month followed by silence reads as nothing. The four week plan is in `references/monthly-plan.md`.
+At least one new independent source a month. We plan for steady work, because a burst followed by silence leaves only old pages to find. The four week plan is in `references/monthly-plan.md`.
 
 ## Score the footprint
 
@@ -169,7 +171,7 @@ Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70
 - Podcasts whose transcript misspells the name.
 - Supplier and customer sites, the easiest yes there is.
 - Threads where someone asked for exactly this, and nobody from the firm answered.
-- Third party pages with an old price, which engines repeat.
+- Third party pages with an old price, which an engine may repeat.
 - Mentions in other languages.
 
 ## Ask only when it changes the work
@@ -181,6 +183,7 @@ Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70
 ## Done when
 
 - Mentions of the brand and at least one recommended competitor are logged from opened pages.
+- Every logged mention passed lines M1 to M9, and copies are counted once.
 - The gap list is ordered, and the top ten have an entry condition each.
 - Each action has an owner and a date.
 - At least one outreach draft and one review request are ready, marked for approval.
@@ -190,7 +193,7 @@ Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70
 
 Give every part on a first answer, even with no data yet. Use placeholders and say what to fill in.
 
-1. **Why this works (one line).** Engines recommend the brands other sources name, not the ones that praise themselves.
+1. **Why this is worth doing (one line).** When engines recommend brands, much of what they cite seems to be other people's pages, more than the brand's own. Say it is an observation, and give the count from step 2 when there is one.
 2. **Mention audit (table)**
 
    | Brand | Mentions | Sites | Main types | Usually described as |
