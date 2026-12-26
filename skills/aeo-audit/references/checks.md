@@ -21,7 +21,7 @@ Run `ai-crawler-access` and copy its gate table, which gives the 20 points. The 
 
 ## 2. Organic floor
 
-Engines mostly draw on pages that are already indexed and competitive. Google states that a page must be indexed and allowed to show a snippet to appear in its AI features.
+[Google states](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) that a page must be indexed and allowed to show a snippet to appear in its AI features, and that ordinary search work is what counts there. Since August 2026 the site must also be included under Settings, Search generative AI in Search Console, which is the default. For other engines the link between ranking and citation is something to test.
 
 | No. | Check | Scope | Counts toward | Fault | Fix |
 |---|---|---|---|---|---|
@@ -119,8 +119,8 @@ Score each page with the ten point list in `checklist.md`. Then run these lines,
 | B6 | The about page names real people and says how to reach them | Details, 4 | No names, a form and no address | Add names, roles and one direct contact |
 | B7 | Named and described on several sites the brand does not control, some within the last year | Mentions, 6 | Only its own pages and paid listings | `brand-mentions` |
 | B8 | Those descriptions match what the business does today | Mentions, 6 | Directories list a closed branch, an old service or a former owner | Correct the largest first |
-| B9 | Recent reviews on a platform that checks them, answered by the business | Mentions, 6 | None, very old, or copied to the site with no source | Ask real customers |
-| B10 | The review text mentions what the business wants to be known for | Mentions, 6 | "Great service" forty times | When asking for a review, ask what the job was. Never supply the wording |
+| B9 | Recent reviews on a platform that checks them, answered by the business | Mentions, 6 | None, very old, or copied to the site with no source | Ask real customers, within the platform's rules |
+| B10 | The review text mentions what the business wants to be known for | Mentions, 6 | "Great service" forty times | Reply to reviews by naming the job that was done. Do not ask for particular content where the platform forbids it, as Google does. Never supply the wording |
 | B11 | A search for the name shows this business | Mentions, 6 | Another firm, a person or a common word | Add the category to the name everywhere, then `entity-building` |
 
 Search for the brand name with its category, with "reviews" and with "alternatives". Read the first page of each. Copy the sentence each result uses to describe the brand, because the differences between those sentences are the finding.

@@ -52,7 +52,7 @@ Write one line on what the business is before checking anything. It decides whic
 | Five to twenty buyer questions | Yes | What the audit is measured against | Draft from the menu, prices and FAQ, and say it is a draft |
 | Page source of the sampled pages | Yes | Measured facts | Ask for saved pages. Without them write "skipped: no page source" |
 | Search Console | Helps | Real queries, positions, indexing | "skipped: no Search Console" and use live searches |
-| Bing Webmaster Tools | Helps | The index several assistants read | "skipped: no Bing access" |
+| Bing Webmaster Tools | Helps | The index Copilot searches, and citation counts in its AI performance report | "skipped: no Bing access" |
 | Analytics | Helps | AI referral visits and what they do | "skipped: no analytics" |
 | An answer log from `ai-visibility-baseline` | Helps | What engines say today | "skipped: no baseline", and area six cannot pass |
 
@@ -99,6 +99,8 @@ The script gives titles, headings, first sentences, section lengths, dates, auth
 
 ## Step 3. Score the six areas
 
+The 100 points, their split, the caps and the pass at 70 are our starting values. No engine publishes such a scale. Change them when a client's case calls for it, write the change down, and keep it the same for the next audit so that the two can be compared.
+
 Work in this order. The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. Run every line there and mark it pass, fault, not applicable or not checked. The page score is in `references/checklist.md`. Then run the block for the kind of business in `references/site-types.md`.
 
 **The order to work in.** Access lines first, on all five pages. If a page fails A1 or A2, note it and still read the page, because the owner will want the whole list in one go. Then read each page once from top to bottom before you mark any structure line. Marking while reading for the first time makes you miss how the page contradicts itself.
@@ -140,14 +142,14 @@ Work in this order. The line by line checks for each area, with the fault and th
 | 50 to 69 | Not ready | Fix the weakest area before writing anything new |
 | Under 50 | Blocked | Access, indexing or honesty first. Pause content |
 
-The pass line is 70 with no cap in force. The weakest area is reported first, because it holds the rest back. When an area was not checked, score out of the points that were, and print both numbers, such as "52 of 90, measurement not checked".
+The pass line starts at 70 with no cap in force. The weakest area is reported first, because it holds the rest back. When an area was not checked, score out of the points that were, and print both numbers, such as "52 of 90, measurement not checked".
 
 ## Step 4. Look where a careless pass does not
 
 - Accordions, tabs and "read more" blocks. The best answer on the page is often folded away.
 - Meta descriptions, schema descriptions and image alt text, which keep old facts long after the page is fixed.
 - Old press releases, PDF brochures and `/old` or dated pages that still load.
-- Help centre, status page and community on another subdomain. Assistants read these, and marketing rarely does.
+- Help centre, status page and community on another subdomain. They are as open to a crawler as the main site, and marketing rarely reads them.
 - App store and marketplace descriptions written at launch and never touched.
 - Author pages that lead to a 404 or to "admin".
 - Text inside images, such as price lists and comparison charts.
@@ -249,7 +251,7 @@ Write the expected effect as what becomes possible, such as "PerplexityBot can r
 
 ## Illustration
 
-*Dyson, used only because everyone knows the products. The findings are invented to show the format. They are not observations about Dyson's site.*
+*Hallam Vacuums, an invented brand. The findings are made up to show the format.*
 
 - **Case.** Shop and brand. **Question.** "Is a cordless vacuum strong enough for a house with two dogs".
 - **Finding, answer structure.** "Engineered to go further" sits under the H2 "Performance" on the product page. The heading is a label and the sentence answers nothing. Fix. Heading "Can a cordless vacuum pick up dog hair from carpet?", then a two sentence answer naming the head to use and the run time on that setting. Skill `answer-block-rewrite`.
