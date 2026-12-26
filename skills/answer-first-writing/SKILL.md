@@ -40,6 +40,8 @@ Engines lift passages, not pages. Every section has to answer its own question i
 | Health, money, law or safety | Qualified reviewer named, primary sources, when to get help in person near the top |
 | Page exists already | Stop. Use `answer-block-rewrite` and keep the address |
 
+The order of the page for each type, what its first sentence must hold and the mistakes that belong to it are in `references/page-types.md`. When a page is two types at once, plan it by the question in the title and borrow single sections from the other.
+
 ## Inputs and where facts come from
 
 | Input | Needed | What it adds | When missing |
@@ -60,8 +62,9 @@ Engines lift passages, not pages. Every section has to answer its own question i
 1. Write the one sentence answer. If it needs "and also", you have two pages.
 2. Write one line under each heading saying what the reader will know after it.
 3. Put a fact next to each heading, with its source. Headings with no fact get "[fact needed]" now, not after drafting.
-4. Decide where the original information goes. It belongs in the section that asks its question, in the first half of the page.
-5. Choose the shape of each section.
+4. Fill the fact table before the text. One row per claim with source, date read, exact figure and what it measured. Writing from the table is quicker than hunting for sources afterwards, and it stops a remembered number from slipping in.
+5. Decide where the original information goes. It belongs in the section that asks its question, in the first half of the page.
+6. Choose the shape of each section.
 
 | The heading asks | Shape |
 |---|---|
@@ -70,6 +73,16 @@ Engines lift passages, not pages. Every section has to answer its own question i
 | Which kinds, what to bring | Bulleted list |
 | This or that, sizes, prices | Table with units in the header |
 | How much | The range first, then what moves it, then a table if there are cases |
+
+**When a fact is missing**
+
+| Situation | Do |
+|---|---|
+| The owner would know | "[fact needed, from whom]" in the draft and in the list at the end |
+| A public body would know and you can look | Look, then cite the original |
+| Sources give different figures | Say both and what each measured, or leave the figure out |
+| Nobody can know | Say it is not known, and give what is known instead |
+| The section has no point without it | Hold the section back. Do not fill it with general advice |
 
 ## Step 2. Write in page order
 
@@ -131,7 +144,9 @@ About every second section is plenty, and none is fine. The pattern is "[Brand]'
 python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" draft.md
 ```
 
-Fix every flag or say why it stays. Then do the four reading passes.
+Fix every flag or say why it stays. Then go through lines W1 to W57 in `references/edit-checks.md`, truth first, words later. A page can lose a paragraph in the truth checks, and it is wasted effort to polish that paragraph before.
+
+After that, do the four reading passes.
 
 1. **Alone.** Cover everything above a section and read it. If it needs the hidden part, rewrite it.
 2. **Sceptic.** Ask "says who" at each claim. Add the source, soften to what you know, or cut.
@@ -173,6 +188,7 @@ Pass is 80, with original information above zero. A draft without it can pass on
 - The first sentence after the title and summary answers the core question.
 - Every kept row of the map is a section or an FAQ, or its absence is explained.
 - No unsourced figure is left without a "[source needed]" or "[fact needed]" mark.
+- Lines W1 to W57 are marked, and W1 to W10 have no open fault. A page with an unproven figure is not finished, however well it reads.
 - The script's flags are fixed or explained, and all four reading passes were done on the final text.
 - The draft scores 80 or more, or the missing points are listed with what is needed to earn them.
 
