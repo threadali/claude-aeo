@@ -65,20 +65,32 @@ python "${CLAUDE_SKILL_DIR}/scripts/robots_check.py" robots.txt https://<domain>
 
 Then read the file yourself, line by line, and tick each check.
 
-| Check | Good | Fault | Fix |
-|---|---|---|---|
-| File loads | Status 200, plain text | HTML, a challenge page or a login page comes back | Serve a real text file at the root |
-| Server errors | None | A 5xx on robots.txt. Crawlers may treat the whole site as blocked (RFC 9309) | Fix the server error before anything else |
-| One file per host | Each subdomain has its own | Rules on `www` assumed to cover `docs` or `blog` | Check every host that holds answers |
-| Search and user agents | Allowed on every key page | Named and blocked, or caught by `*` | Give them their own allowed group |
-| Groups that name an agent | Repeat the private paths | The agent's own group forgets `/admin/`, because a named group replaces `*` | Repeat every private path in that group |
-| Training agents | A deliberate choice, written down | Nobody knows why they are blocked or allowed | Ask, then record the reason |
-| Assets | CSS, JavaScript and images fetchable | Theme or asset folder blocked | Allow the folder |
-| Wildcards | Cover only junk addresses | `/*?`, `/*.html` or a short prefix such as `/p` that also catches real pages | Lengthen the pattern and test it |
-| Blocked and noindexed together | Never both | A crawler that may not fetch the page never sees its noindex | Pick one |
-| Sitemap line | Absolute address that returns 200 | Missing, relative or 404 | Add it |
-| Size | Under 500 KiB | Longer. Crawlers may ignore the rest | Trim it |
-| Vendor names | Match the vendor pages today | Only retired names are listed, such as Anthropic-AI or Claude-Web | Update from `references/agents.md` |
+| No. | Check | Good | Fault | Fix |
+|---|---|---|---|---|
+| R1 | File loads | Status 200, plain text | HTML, a challenge page or a login page comes back | Serve a real text file at the root |
+| R2 | Server errors | None | A 5xx on robots.txt. Crawlers may treat the whole site as blocked (RFC 9309) | Fix the server error before anything else |
+| R3 | One file per host | Each subdomain has its own | Rules on `www` assumed to cover `docs` or `blog` | Check every host that holds answers |
+| R4 | Search and user agents | Allowed on every key page | Named and blocked, or caught by `*` | Give them their own allowed group |
+| R5 | Groups that name an agent | Repeat the private paths | The agent's own group forgets `/admin/`, because a named group replaces `*` | Repeat every private path in that group |
+| R6 | Training agents | A deliberate choice, written down | Nobody knows why they are blocked or allowed | Ask, then record the reason |
+| R7 | Assets | CSS, JavaScript and images fetchable | Theme or asset folder blocked | Allow the folder |
+| R8 | Wildcards | Cover only junk addresses | `/*?`, `/*.html` or a short prefix such as `/p` that also catches real pages | Lengthen the pattern and test it |
+| R9 | Blocked and noindexed together | Never both | A crawler that may not fetch the page never sees its noindex | Pick one |
+| R10 | Sitemap line | Absolute address that returns 200 | Missing, relative or 404 | Add it |
+| R11 | Size | Under 500 KiB | Longer. Crawlers may ignore the rest | Trim it |
+| R12 | Vendor names | Match the vendor pages today | Only retired names are listed, such as Anthropic-AI or Claude-Web | Update from `references/agents.md` |
+
+Lines R13 to R23 in `references/deep-checks.md` cover what the file alone does not show, such as a different file for different visitors. Run them when the site has a CDN, a security plugin, several languages or several hosts.
+
+**When two rules seem to clash**
+
+| Situation | What a crawler that follows RFC 9309 does |
+|---|---|
+| The agent has its own group and there is a `*` group | It reads only its own group |
+| Two groups name the same agent | It joins them |
+| `Allow` and `Disallow` both match | The longer path wins. On a tie, Allow wins |
+| No rule matches | The page is allowed |
+| The file returns 404 | Everything is allowed |
 
 ## Step 2. Sort the agents and set the policy
 
@@ -123,6 +135,10 @@ Run it on two or three key pages. The page's own answer sentence goes in `--must
 
 **The IP caveat.** Your request copies the agent's name, not its address. A careful firewall refuses a fake GPTBot and admits the real one. So a fail means "confirm in the log", not "blocked". Vendors publish IP lists or support reverse DNS, listed in `references/agents.md`.
 
+**When it fails, find the door.** A request passes the CDN, the host firewall, the security plugin and the web server, and each can refuse. Lines D1 to D12 in `references/deep-checks.md` take them one at a time. Do not stop at the first one you find, because two layers often hold the same block.
+
+**When it passes, test the odd cases.** One page in a second language, one PDF, one page on the help centre host and one address with a parameter that opens a real product.
+
 If you cannot send requests, give the person the command, and write "not checked".
 
 ## Step 4. Check what the agent receives
@@ -133,12 +149,16 @@ Most AI fetchers read the HTML the server sends and do not run scripts. Save the
 python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" raw.html rendered.html --against
 ```
 
-- The title, H1 and opening answer are in the raw HTML. If not, this is a critical fault.
-- Every H2 and the text under it are in the raw HTML. The script lists the ones that are not.
-- Prices, spec tables and FAQ answers are in the raw HTML. These are the parts most often loaded later.
-- Links to other pages are real `<a href>` links, not click handlers.
-- The main content comes early. A page with thousands of lines of menu before the answer risks being cut off by a fetcher with a size limit.
-- Raw text share is ideally above 90 percent of the rendered text. Between 50 and 90 percent, read what is missing. Below 50 percent, treat the page as invisible to most AI fetchers.
+| No. | Check in the raw HTML | Fault | Fix |
+|---|---|---|---|
+| H1 | Title, H1 and opening answer are there | Missing. This is critical | Print them in the template |
+| H2 | Every H2 and the text under it are there. The script lists the ones that are not | Sections load later | Render them on the server |
+| H3 | Prices, spec tables and FAQ answers are there. These are the parts most often loaded later | Widget or app adds them | Move the data into the page |
+| H4 | Links to other pages are real `<a href>` links | Click handlers | Use links |
+| H5 | The main content comes early | Thousands of lines of menu before the answer, so a fetcher with a size limit may cut it off | Move the menu markup after the content, or trim it |
+| H6 | Raw text share is ideally above 90 percent of the rendered text | Between 50 and 90, read what is missing. Below 50, treat the page as invisible to most AI fetchers | Start with the part that holds the answer |
+
+Lines H7 to H16 in `references/deep-checks.md` go through the usual fault for each way of building a site. Run the ones that fit.
 
 **Fixes, quickest first.** Turn on the prerender or static export option the framework already has. Print the main answer in the template and let scripts add only the extras. Move FAQ and price data from a widget into the page. Move the key pages to server rendering.
 
@@ -146,25 +166,29 @@ python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" raw.html rendere
 
 Look in the HTML head, the HTTP headers and the element attributes. Headers are the place most people miss.
 
-| Control | Where | Effect | Verdict on a page meant to be cited |
-|---|---|---|---|
-| `noindex` | Meta robots or `X-Robots-Tag` | Out of the index and the AI features built on it | Critical fault |
-| `nosnippet` | Same | Google may not show or quote the text, in AI Overviews and AI Mode too | Critical fault |
-| `max-snippet:0` | Same | Same as `nosnippet` | Critical fault |
-| `max-snippet` with a small number | Same | Caps the text that can be used | Remove, or raise it |
-| `data-nosnippet` | On an element | That element cannot be quoted | Fault when it wraps the answer |
-| `noarchive` or `nocache` | Meta robots, read by Bing | Bing said in September 2023 that these limit how Copilot may use a page | Remove unless chosen on purpose |
-| Canonical to another page | Head | Credit goes to the other address | Fault when the target lacks the answer |
-| Login, paywall or age gate | Page | The fetcher sees the gate | Put a complete short answer outside it |
-| Consent wall that replaces content | Page | Same | Overlay the page, never replace it |
+| No. | Control | Where | Effect | Verdict on a page meant to be cited |
+|---|---|---|---|---|
+| Q1 | `noindex` | Meta robots or `X-Robots-Tag` | Out of the index and the AI features built on it | Critical fault |
+| Q2 | `nosnippet` | Same | Google may not show or quote the text, in AI Overviews and AI Mode too | Critical fault |
+| Q3 | `max-snippet:0` | Same | Same as `nosnippet` | Critical fault |
+| Q4 | `max-snippet` with a small number | Same | Caps the text that can be used | Remove, or raise it |
+| Q5 | `data-nosnippet` | On an element | That element cannot be quoted | Fault when it wraps the answer |
+| Q6 | `noarchive` or `nocache` | Meta robots, read by Bing | Bing said in September 2023 that these limit how Copilot may use a page | Remove unless chosen on purpose |
+| Q7 | Canonical to another page | Head | Credit goes to the other address | Fault when the target lacks the answer |
+| Q8 | Login, paywall or age gate | Page | The fetcher sees the gate | Put a complete short answer outside it |
+| Q9 | Consent wall that replaces content | Page | Same | Overlay the page, never replace it |
 
 ## Step 6. Check the indexes
 
-- **Google.** Inspect each key page in Search Console. Looked for "URL is on Google" and the right canonical. A page Google crawled and left out has a quality or duplication problem, not an access one.
-- **Bing.** Verify the site in Bing Webmaster Tools, submit the sitemap and inspect the same pages. Several assistants build on Bing, and many owners have never opened it.
-- **No access.** Search `site:<domain> <title words>` in both. Seeing the page is good evidence. Not seeing it proves little, so write "unclear".
-- **Sitemap.** Lists every page meant to be cited, only 200 and canonical addresses, with a `lastmod` that changes only when the content does.
-- **New pages.** Bing accepts instant notices through IndexNow. Google does not use it for normal pages, so use the sitemap and inspection there.
+- **I1. Google.** Inspect each key page in Search Console. Look for "URL is on Google" and the right canonical. A page Google crawled and left out has a quality or duplication problem, not an access one.
+- **I2. Bing.** Verify the site in Bing Webmaster Tools, submit the sitemap and inspect the same pages. Several assistants build on Bing, and many owners have never opened it.
+- **I3. No access.** Search `site:<domain> <title words>` in both. Seeing the page is good evidence. Not seeing it proves little, so write "unclear".
+- **I4. Sitemap.** Lists every page meant to be cited, only 200 and canonical addresses, with a `lastmod` that changes only when the content does.
+- **I5. New pages.** Bing accepts instant notices through IndexNow. Google does not use it for normal pages, so use the sitemap and inspection there.
+
+What each index status means and what to do about it is in the last section of `references/deep-checks.md`, with lines I6 to I10.
+
+Where a control comes from matters as much as finding it. Lines Q10 to Q17 in `references/deep-checks.md` name the usual sources, so the fix goes in at the source and stays fixed.
 
 ## Step 7. Look in the hidden places
 
@@ -193,7 +217,20 @@ One gate per link in the chain. A gate that was not tested is "not checked", nev
 
 The total out of 20 is the access score in `aeo-audit`. Half points are allowed for a gate that passes on some key pages only. Any critical result makes the verdict "blocked" whatever the total says. An unchecked gate scores nothing and is left out of the maximum, so report "11 of 14, edge not checked".
 
+**From the gates to a sentence the owner understands**
+
+| Result | Say |
+|---|---|
+| Robots fails | "Your own rules tell these assistants to stay away" |
+| Edge fails | "Your rules invite them and your firewall turns them back" |
+| Raw HTML fails | "They get in and find an empty page" |
+| Quoting fails | "They can read the page and are told not to repeat it" |
+| Indexes fail | "Nothing blocks them, and the page is not in the list they choose from" |
+| All pass | "Access is not the reason. Look at the answers and at the brand" |
+
 ## Fix order
+
+The commands, the message to the firewall administrator and the way back for each change are in `references/fix-recipes.md`.
 
 1. **Minutes.** Correct robots.txt, turn off a CDN switch, add the sitemap line, remove a stray meta tag.
 2. **Hours.** Firewall allow entry for verified agents, header clean up, Bing verification, sitemap repair.
