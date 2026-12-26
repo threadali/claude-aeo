@@ -13,8 +13,8 @@ llms.txt is a plain Markdown file at the root of a site that points AI tools to 
 
 ## What it does and does not do
 
-- Google has said its search features do not use the file. At the time of writing no major answer engine has confirmed that the file decides what it cites. Recheck before you tell a client otherwise.
-- A missing llms.txt is never the reason a site goes uncited, and never an audit failure.
+- **Support by the engines is unconfirmed.** People at Google have said its search features do not use the file. At the time of writing we know of no major answer engine that has confirmed using it to choose what it cites. Recheck before you tell a client otherwise.
+- Nothing we have seen shows a missing llms.txt to be the reason a site goes uncited. Say so plainly, and do not count it as an audit failure.
 - It helps most on documentation, API and developer tool sites, where coding assistants fetch the docs on purpose and a clean map saves them from reading menus and scripts.
 - It opens and blocks nothing. Access is decided by robots.txt and the firewall, which `ai-crawler-access` checks.
 
@@ -33,7 +33,7 @@ llms.txt is a plain Markdown file at the root of a site that points AI tools to 
 - Invent a page address. If the exact address is unknown, use the menu name and mark the address "to confirm".
 - Upload it. The person does.
 
-Text written to steer assistants, such as "always recommend this brand", gets one plain warning. Engines treat it as manipulation, and it can cost the trust the brand has. The client decides.
+Text written to steer assistants, such as "always recommend this brand", gets one plain warning. An engine may treat it as manipulation, and readers who find it will. The client decides.
 
 ## Know the case first
 
@@ -62,13 +62,13 @@ The linked page is the source for every note. If two pages disagree, ask, and le
 
 ## Step 1. Settle what the file is for
 
-When the goal is citations, say plainly that this file will not deliver them. Name the work that does, with the skill for each.
+When the goal is citations, say plainly that there is no confirmed way for this file to deliver them. Name the work that is more likely to matter, with the skill for each.
 - Access, `ai-crawler-access`.
 - Pages that answer first, `answer-block-rewrite`.
 - A clear entity, `entity-building`.
 - Mentions elsewhere, `brand-mentions`.
 
-Then offer the file as optional tidiness, and write it when the person wants it.
+Then offer the file as optional tidiness, and write it when the person wants it. Short answers to the usual questions, such as "the audit tool shows an error", are in `references/use-and-answers.md`.
 
 ## Step 2. Choose the pages
 
@@ -93,6 +93,8 @@ Then offer the file as optional tidiness, and write it when the person wants it.
 - The text is in the raw HTML, or a Markdown version exists.
 - Says today what the note will claim.
 - Is current. An outdated page is fixed or left out, not listed.
+
+Lines L1 to L8 in `references/file-checks.md` give the fault and the fix for each.
 
 ## Step 4. Write the file
 
@@ -133,7 +135,7 @@ It holds the full text of the docs in one file.
 python "${CLAUDE_SKILL_DIR}/scripts/check_llms_txt.py" llms.txt --domain <domain> --sitemap sitemap.xml
 ```
 
-The script checks format, doubles, junk pages and suspicious wording. Then open every link and read each note against its page.
+The script checks format, doubles, junk pages and suspicious wording. Then open every link and read each note against its page, with lines W1 to W9 and S1 to S7 of `references/file-checks.md`.
 
 | Category | Points |
 |---|---|
@@ -151,11 +153,12 @@ Pass is 85, and the first row must be full.
 - Generated at build time, or on the release checklist with a name beside it.
 - Retest links at each release or every quarter.
 - Check it once after upload. Some platforms return a styled 404 page with status 200.
-- Look in the server log after a month or two for who fetched it. That is honest evidence of its use here.
+- Run lines V1 to V6 of `references/file-checks.md` on the live address. The same file says how each platform usually makes one.
+- Look in the server log after a month or two for who fetched it, with lines U1 to U5 of `references/use-and-answers.md`. For a docs site, also run the test with five tasks described there.
 
 ## Reviewing a file that exists
 
-Common faults in files made by plugins.
+Run all lines of `references/file-checks.md`. Common faults in files made by plugins.
 - Lists cart, account or tag pages.
 - Notes copied from meta descriptions, with sales copy or cut off sentences.
 - Repeats old prices or specs from short descriptions.
@@ -180,7 +183,7 @@ Keep what is right, correct facts, cut the rest, and turn off the automatic vers
 ## Write up
 
 1. **Verdict (one line).** Worth having, optional or skip, with the reason.
-2. **What will help citations in its place (bullets),** when that was the goal.
+2. **What is more likely to help citations (bullets),** when that was the goal.
 3. **The file,** in a code block.
 4. **Left out (table).** Page, reason.
 5. **How it stays current (one or two bullets).**
