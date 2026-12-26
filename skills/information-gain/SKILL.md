@@ -7,7 +7,7 @@ metadata:
 
 # Information gain
 
-An engine has already read the general advice. It cites a source when the source adds something it lacks. A business sits on those facts in its jobs, tickets, quotes and results. This skill digs them out and makes each one easy to quote and hard to doubt.
+General advice is on a thousand pages, so nobody needs yours for it. A fact found nowhere else gives a reader, a journalist or an engine a reason to name you. Whether an engine acts on that reason has to be tested. A business sits on such facts in its jobs, tickets, quotes and results. This skill digs them out and makes each one easy to quote and hard to doubt.
 
 There is early research behind this. Aggarwal and colleagues (Generative Engine Optimization, a KDD 2024 paper) tested page changes in their own benchmark, and adding statistics, quotations and cited sources were among the changes that raised visibility most, while keyword stuffing did little. It was one test setup, so treat it as a direction and not a forecast.
 
@@ -79,6 +79,8 @@ When a record and a person's memory disagree, count the record and ask what expl
 
 Follow each answer with "how do you know", "how often" and "when is that not true". The third gives the limit you need later.
 
+When the owner says "we have no data", show the first table in `references/dig-checks.md`. It lists 15 facts by kind of business, where each one is, and how long it takes. The same file has more questions for the person who does the work.
+
 ## Step 3. Choose which facts to chase
 
 | Test | Yes means |
@@ -99,6 +101,8 @@ Write the rule before you count, so the result cannot shape it.
 - **Left out.** How many records were dropped, and why.
 - **Doubles.** Repeat visits and test accounts removed.
 - **Who counted, and when.**
+
+Run lines C1 to C7 of `references/dig-checks.md` before, D1 to D5 during and E1 to E8 after the count. F1 to F5 are for figures taken from other people.
 
 | Sample | How to say it |
 |---|---|
@@ -186,6 +190,7 @@ Use facts at 70 or more, with nothing at zero. Under 70, name the missing part a
 
 - Every fact has count, sample, dates, rule and attribution, or is labelled an observation.
 - The script finds no mismatch between quote and numbers.
+- Lines C1 to G4 that apply are marked, and the fact was searched for to see whether it is new.
 - No person or customer can be identified without written consent.
 - Each of the top three facts has a page and a position on it.
 - The owner approved the exact wording.
