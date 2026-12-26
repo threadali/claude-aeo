@@ -7,7 +7,7 @@ metadata:
 
 # AI answer correction
 
-An assistant repeats what its sources say, or what it learned in training. You cannot edit the answer. You can fix the sources it reads, add enough agreeing sources that the right fact wins, and use the feedback routes each engine offers.
+An assistant repeats what its sources say, or what it learned in training. You cannot edit the answer. You can fix the sources it may be reading, add independent sources that state the right fact, and use the feedback routes each engine offers. Whether an answer then changes is for the recheck to show.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -57,7 +57,7 @@ The owner confirms the fact. The proof is a price page, a register, a contract t
 
 ## Step 1. Capture
 
-One row per error, engine and question.
+One row per error, engine and question. Lines Q1 to Q8 in `references/error-types.md` tell you whether it is an error at all, and whether it is one or two.
 
 | Column | Fill in |
 |---|---|
@@ -89,7 +89,7 @@ Ask the same question two or three times in new chats, then one differently word
 
 ## Step 3. Trace the source
 
-Go through all of these. There is often more than one copy.
+Go through all of these. There is often more than one copy. Then run the lines for this type of error in `references/error-types.md`, which has separate lists for prices, ended products, places, mix ups, invented details and the urgent cases.
 
 **Our own surfaces**
 
@@ -128,7 +128,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/find_claim.py" <site folder> "<wrong figure>
 6. Update every profile we control.
 7. Ask Google and Bing to recrawl the changed addresses.
 
-**Write the right fact so it can be lifted.** "[Brand]'s Starter plan costs [price] a month as of [month year]." Do not write "it is no longer $29", because an engine may keep the figure and lose the "no longer". Put old figures only where history needs them.
+**Write the right fact so it can be lifted.** "[Brand]'s Starter plan costs [price] a month as of [month year]." Do not write "it is no longer $29", because an engine may keep the figure and lose the "no longer". Put old figures only where history needs them. `references/wording.md` has a sentence for each common situation.
 
 ## Step 5. Fix other people's sources
 
@@ -155,11 +155,11 @@ Could you update it? Thank you either way.
 [Name, role]
 ```
 
-One follow up after about two weeks, then move on to corroboration.
+One follow up after about two weeks, then move on to corroboration. Versions for review sites, rivals, forums, vendors and Wikipedia are in `references/wording.md`.
 
 ## Step 6. Add corroboration
 
-Several independent pages that agree outweigh one old page. Choose two or three that people would really use.
+Our working view is that several independent pages that agree make it easier for the right fact to be found than one page does. It is not proven for any engine. Choose two or three that people would really use.
 - Pricing or facts page with a date.
 - A change notice, "What changed in March".
 - An FAQ answer.
@@ -220,6 +220,7 @@ Pass is 80. An error is not closed by score, only by the recheck.
 
 - Each error has a row with date, engine, exact claim and right fact.
 - Searching the site for the wrong claim returns only dated history.
+- Every line for this type of error is marked hit, clear or not checked, and lines Z1 to Z7 passed for each closed row.
 - Requests are drafted for each outside source.
 - Recheck dates are set, and each row says open or closed.
 
