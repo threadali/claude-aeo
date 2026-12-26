@@ -2,7 +2,7 @@
 name: brand-mentions
 description: Earn the third party mentions, reviews, press quotes and community answers that AI engines rely on when deciding which brands to recommend, with a mention audit against cited competitors, a monthly plan, outreach drafts and review prompts that bring out specific language. Use when asked how to get mentioned by ChatGPT or Perplexity, build AI search authority off site, get more brand mentions, earn press for AI visibility, use Reddit or YouTube for GEO, get reviews that help AI answers, or why competitors are recommended by AI and we are not. Also use when someone plans fake or extra Reddit accounts, seeded reviews or other planted mentions, so they get one warning and a real plan instead.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Brand mentions
@@ -11,19 +11,218 @@ When an assistant recommends brands, it leans mostly on what other people say, n
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## The method
-1. **Audit mentions.** Search the brand name outside its own site. Log each mention with source, type (press, review, community, list, video, partner), how the brand is described, sentiment, date and whether it links.
-2. **Audit the competitor that gets recommended.** Take the pages the engines cite in `ai-visibility-baseline` and list where that competitor is mentioned and you are not. That list is the gap.
-3. **Prioritise by gap and effort.** First, places where competitors appear and you do not and entry is easy, such as review sites, roundup lists and directories. Then expert quotes in press and podcasts. Then original research with outreach. Awards and speaking come last.
-4. **Make each mention carry the positioning.** Give every partner, journalist and host the one sentence description from `entity-building` and one citable stat from `information-gain`. "According to <Brand>'s analysis of <sample>" beats "tools like <Brand>".
-5. **Prompt for specific reviews.** Ask customers two to three weeks after the outcome, and ask about the result, the use case and the place, not just stars. Reply to every review.
-6. **Show up in communities as a person.** Answer real questions in full where the personas gather. Mention the brand only when it truly answers the question, and disclose the connection.
-7. **Run the monthly rhythm** in `references/monthly-plan.md`. At least one new independent source a month keeps the picture current.
+## Ground rules
 
-## Output format
-Open with one line on why this works, engines recommend the brands other sources name, not the brands that praise themselves. Then the mention audit table, the competitor gap list, the prioritised action plan with owners and dates, the monthly rhythm with at least one new independent source a month, and at least one outreach or review request draft marked for approval. Give all of these even on a first answer with no data yet, using placeholders and saying what to fill in.
+**Go ahead without asking**
+- Search for mentions, log them and compare with competitors.
+- Draft requests, replies, quotes and pitches, marked for approval.
 
-## Rules that matter
-- Nothing is posted, pitched or sent for the person. Draft everything for approval.
-- Fake reviews, paid posts passed off as opinion and sock puppet accounts get one plain warning. They break platform rules and engines are getting better at spotting planted mentions. Say it once, say the decision is theirs, then move on to the real plan.
-- Consistency beats bursts. One month of activity then silence reads as nothing.
+**Ask first**
+- Anything sent, posted or paid for. The person sends it.
+- Contacting customers. Check they agreed to be contacted.
+- Sponsored lists or paid placements. They must be labelled, and the spend is the owner's call.
+
+**Never**
+- Post, pitch or review on the person's behalf.
+- Write a review for a customer to paste.
+- Offer a reward for a positive review, or ask only happy customers.
+- Invent a statistic, a quote or an expert.
+
+**When someone plans fake accounts or seeded reviews.** Say it once. Fake reviews and sock puppet accounts break platform rules, can get the brand's name banned from a community, and are illegal in several places, for example under the United States FTC rule on fake reviews in force since October 2024. Engines and moderators also keep getting better at spotting them. Say the decision is theirs. Then give the real plan below.
+
+## Know the case first
+
+| Case | Best first moves | Weak moves |
+|---|---|---|
+| Local business | Business profile reviews, local press, trade body, supplier pages | National roundups |
+| SaaS | Review sites, integration directories, comparison lists, user communities | General press releases |
+| Shop or brand | Independent tests, video reviews, gift guides, retailer reviews | Coupon sites |
+| Professional services | Expert quotes, sector publications, podcasts, conference pages | Generic directories |
+| New brand | Launch communities, partners, founder's own network, one good data point | Awards |
+| Sensitive field (health, money, law) | Professional bodies, registers, qualified author pieces | Community threads |
+| Bad reputation today | Fix the cause and answer reviews before asking for more | Any push for volume |
+
+## Inputs and where facts come from
+
+| Input | Needed | What it adds | When missing |
+|---|---|---|---|
+| Brand, category, two or three competitors | Yes | The comparison | Ask, or take those an engine names |
+| Domains that engines cite | Helps most | Which sites decide the answer | "skipped: no baseline". Use page one of the search results for "best [category] for [use]" |
+| Positioning sentence | Yes | Right description | `entity-building`, or a draft marked so |
+| One citable fact | Helps | A reason to quote | `information-gain`, or "[fact needed]" |
+| Customer list with consent | Helps | Reviews | "skipped: no contactable customers" |
+| Owner's relationships | Helps | Quick wins | Ask for partners, suppliers, clients with blogs |
+
+Only log a mention you opened and read. A snippet can be about another firm with the same name.
+
+## Step 1. Audit mentions of the brand
+
+Search for these, and open what you find.
+- The name in quotes, without the own site.
+- Name with "review", "alternatives", "vs", "scam", "reddit".
+- Old names and common misspellings.
+- Video titles and descriptions, podcast notes, community threads.
+- Founder's name with the category.
+
+Log each in `mentions.csv`.
+
+| Column | Fill in |
+|---|---|
+| type | press, review, community, list, video, podcast, partner, directory |
+| described_as | Exact words |
+| sentiment | positive, neutral, negative |
+| date | Of the page, not of your search |
+| links_to_site | yes or no |
+| cited_by_ai | yes when an engine used that page in the baseline |
+| entry_effort | easy, medium or hard to get into |
+
+## Step 2. Audit the competitor who gets recommended
+
+Take the pages engines cite. For each competitor named there, log the same rows. Then run this.
+
+```
+python "${CLAUDE_SKILL_DIR}/scripts/mention_gap.py" mentions.csv --own "<Brand>"
+```
+
+The result is the list of sites that name a competitor and not you, with sites cited by AI first and easy ones before hard ones.
+
+For each of the top ten, read how the page chose who to include. That sentence is the entry condition.
+
+## Step 3. Choose where to spend effort
+
+| Priority | Condition | Typical examples |
+|---|---|---|
+| 1 | Cited by AI, open to entry, competitor present | Review sites, roundups that accept suggestions, integration directories |
+| 2 | Already names us, wrongly or thinly | Correct it. Cheaper than a new one |
+| 3 | Natural relation exists | Supplier, partner, client and association pages |
+| 4 | Editors or hosts who cover the category | Expert quote, podcast, guest explanation |
+| 5 | Our own data can earn it | A small study with outreach |
+| 6 | Slow and uncertain | Awards, conferences, books |
+
+**Leave out** lists that sell places without a label, link farms, sites with no real readers, and any page you would not show a customer.
+
+## Step 4. Make each mention carry the right words
+
+- Give every partner, host and journalist the same one sentence description.
+- Give one fact, with sample and period. "According to [Brand]'s analysis of [sample]" beats "tools like [Brand]".
+- Ask for category and audience to be named beside the brand.
+- Do not dictate praise. Accuracy is a fair request, adjectives are not.
+
+## Step 5. Reviews
+
+| Point | Do |
+|---|---|
+| Who | Every recent customer, not only the happy ones |
+| When | Once they have the result, often two to three weeks after |
+| Where | The one or two platforms engines cite in this category |
+| Ask about | What they needed, what changed, where they are |
+| How often | A steady few each week. Forty in one day looks bought, and may be removed |
+| Reply | To all, within a few days. Short, specific, no template |
+| Negative ones | Thank, say what happened, say what changed, move details to private |
+
+Specific reviews describe a use case, and an engine can match that to a question. Star counts cannot do that.
+
+## Step 6. Communities
+
+- One named person, real account, with the employer in the profile.
+- Read the rules of the group and a month of threads first.
+- Answer fully without the brand. Mention it only when it truly answers the question, and disclose the link.
+- Correct wrong facts about the brand politely, once, with a source.
+- Ideally nine helpful answers for each one that names the brand.
+- Do not start a thread asking what people think of your own brand while hiding who you are.
+- Old threads that engines still cite are worth a late, honest answer when the thread is open.
+
+## Step 7. Press, podcasts and video
+
+- Offer an answer to a question the journalist or host is already covering.
+- Pitch in under about 120 words. Why now, the fact, who can speak, one link.
+- One person at a time, by name, after reading two of their pieces.
+- One follow up after several days, then stop.
+- For video reviewers, send the product with no conditions, and accept the verdict.
+- Transcripts and show notes should hold the name spelled right, since that is what gets read.
+
+Draft shapes are in `references/monthly-plan.md`.
+
+## Step 8. Keep the rhythm
+
+At least one new independent source a month. Steady beats bursts. One busy month followed by silence reads as nothing. The four week plan is in `references/monthly-plan.md`.
+
+## Score the footprint
+
+Compare with the competitor who is recommended most.
+
+| Category | Points | Full marks |
+|---|---|---|
+| Present on the sites AI cites | 30 | On most of the top ten |
+| Independent sources | 20 | As many separate sites as the leading competitor |
+| Described correctly | 20 | Category and audience right nearly everywhere |
+| Reviews | 15 | Recent, specific, answered |
+| Fresh | 15 | New independent mentions in most of the last six months |
+
+Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70 or more, hold the rhythm. The number has no meaning outside this comparison.
+
+## Look where a careless pass does not
+
+- Mentions without a link. Link tools miss them.
+- Pages that use the old name.
+- Lists where the brand appears under "others".
+- Podcasts whose transcript misspells the name.
+- Supplier and customer sites, the easiest yes there is.
+- Threads where someone asked for exactly this, and nobody from the firm answered.
+- Third party pages with an old price, which engines repeat.
+- Mentions in other languages.
+
+## Ask only when it changes the work
+
+- "Who can speak in public for the company?" Recommend the founder or the person doing the work.
+- "Which customers may we contact?" Assume none until told.
+- "Is there a budget for samples or tools?" Assume none. The plan works without.
+
+## Done when
+
+- Mentions of the brand and at least one recommended competitor are logged from opened pages.
+- The gap list is ordered, and the top ten have an entry condition each.
+- Each action has an owner and a date.
+- At least one outreach draft and one review request are ready, marked for approval.
+- Nothing was sent.
+
+## Write up
+
+Give every part on a first answer, even with no data yet. Use placeholders and say what to fill in.
+
+1. **Why this works (one line).** Engines recommend the brands other sources name, not the ones that praise themselves.
+2. **Mention audit (table)**
+
+   | Brand | Mentions | Sites | Main types | Usually described as |
+   |---|---|---|---|---|
+
+3. **Gap list (table)**
+
+   | Site | Cited by AI | Names which competitor | Entry condition | Effort |
+   |---|---|---|---|---|
+
+4. **Action plan (table)**
+
+   | No. | Action | Owner | By | Effort | Expected effect |
+   |---|---|---|---|---|---|
+
+5. **Monthly rhythm (table),** with at least one new independent source.
+6. **Drafts for approval.** One outreach message, one review request.
+7. **Still open (bullets).** Not checked, needs a yes, facts missing.
+
+## Illustration
+
+*Oatly, using common knowledge only. No search was run.*
+
+- **Case.** Consumer brand in a category many people first met in coffee shops.
+- **Lesson to borrow.** Baristas were the independent voice. A café menu that names the brand is a mention on somebody else's surface, seen at the moment of choice.
+- **For a small oat drink maker.** The gap list would hold local café menus, barista forums, recipe blogs and "best milk alternative for coffee" lists.
+- **First three actions.** Ask ten cafés that already pour it to name it on their online menu. Send samples to two home barista channels, with no conditions. Answer one forum question on why some oat drinks split in coffee, as a named person from the company.
+- **Not in the plan.** Twenty accounts asking where to buy it.
+
+## Hand-offs
+
+- `entity-building` for profiles and wrong descriptions on pages you control.
+- `information-gain` for the fact that earns the quote.
+- `ai-answer-correction` for a third party page with wrong facts.
+- `citation-tracking` to see whether new sources show up in answers.
