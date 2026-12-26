@@ -63,6 +63,8 @@ When two sources disagree, report both with their names. The answer log and the 
 - If one condition changed, compare the rest and list the exception.
 - If several changed, stop calling it a comparison. Start a new baseline and say why.
 
+Run lines M1 to M12 in `references/month-checks.md`. They cover the quiet faults, such as added questions that lift the total, memory left on, or a rerun with other wording.
+
 ## Step 2. Compare
 
 ```
@@ -89,7 +91,9 @@ python "${CLAUDE_SKILL_DIR}/../ai-visibility-baseline/scripts/visibility_log.py"
 | Supporting | One of several sources |
 | Mention | Named with no link to the site |
 
-Primary share matters most. A brand can hold its citation count while sliding from first source to fifth.
+Watch primary share as well as the count. A brand can hold its citation count while sliding from first source to fifth.
+
+Then check the count itself with lines C1 to C9 of `references/month-checks.md`. Broken cited addresses (C6) and wrong pages (C7) are fixed the same day, before any diagnosis.
 
 ## Step 3. Separate signal from noise
 
@@ -120,10 +124,11 @@ python "${CLAUDE_SKILL_DIR}/scripts/referral_share.py" this_month.csv --before l
 - In Search Console, AI feature impressions sit inside web search totals. Where a separate view exists in the account, report impressions and say they are not clicks.
 - ChatGPT search adds `utm_source=chatgpt.com` to its links, so check the campaign fields too, and do not count the visit twice.
 - With fewer than about 30 AI sessions, give the count and no rates.
+- Before the figures go into the report, run lines T1 to T10 of `references/month-checks.md`.
 
 ## Step 5. Diagnose every lost citation
 
-Open the passage that replaced yours and yours, side by side. Name one main cause.
+Open the passage that replaced yours and yours, side by side. Work down `references/why-lost.md`, which tests first whether it was lost at all (W1 to W6), then access (W7 to W13), then your page, theirs and everything outside both. Name one main cause and list the lines you ruled out. No engine publishes its reasons, so write "most likely" unless the cause is a fault you can show, such as a 404.
 
 | What the winner has | Cause | Fix | Skill |
 |---|---|---|---|
@@ -138,7 +143,7 @@ Open the passage that replaced yours and yours, side by side. Name one main caus
 
 Quote both passages in the working notes. "They are more authoritative" is not a cause until every row above was ruled out.
 
-Study two gains as well. Find out what earned them, so it can be repeated.
+Study two gains as well with lines W31 to W34. Look for what they may share, and try it on one more page before you call it a rule.
 
 ## Step 6. Set expectations by engine
 
@@ -194,6 +199,7 @@ Pass is 80. Below it, do not send the report. Fix the gap or name it in the limi
 - Every question and engine pair has a mark, or "not checked".
 - Totals in the text match the script output.
 - Every lost question has a cause and a fix, or "watch another month".
+- The report passed lines R1 to R8, and last month's three actions are followed up.
 - The report reads clearly to someone who has never heard the term AEO.
 - The next run date is written in the sheet, not in the report's last line.
 
