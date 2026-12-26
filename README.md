@@ -217,7 +217,7 @@ All sets install the same way and work together. The hub that lists them all is 
 | [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
 | [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
 | [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimisation |
-| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and tracking |
+| [Measured](https://github.com/threadali/claude-tracking-analytics) | Analytics and tracking |
 | [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
 | [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
 | [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
