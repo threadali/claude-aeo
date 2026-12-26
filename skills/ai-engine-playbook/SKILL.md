@@ -7,7 +7,7 @@ metadata:
 
 # AI engine playbook
 
-Most of the work is the same for every engine. The page must be reachable, the answer clean, the proof real and the brand vouched for by others. What differs is where each engine gets its pages. A brand that shows in one engine and not in another usually has a gap in that engine's supply of pages, not in its content.
+Most of the work is the same for every engine. The page must be reachable, the answer clean, the proof real and the brand vouched for by others. What differs is where each engine gets its pages. When a brand shows in one engine and not in another, we look at that engine's supply of pages before the content. That is a working order, not a law, and step 2 tests it.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -62,7 +62,7 @@ Hidden text, planted mentions and similar tricks get one plain warning. The clie
 | Bing Webmaster Tools | For Copilot and ChatGPT search | Indexing, AI report where shown | "skipped: no Bing access" |
 | Analytics | Helps | Visits by assistant | "skipped: no analytics" |
 
-Vendor help pages outrank articles about them. `references/engines.md` is dated. Confirm a line on the vendor's page before a client spends money on it.
+Vendor help pages outrank articles about them. `references/engines.md` and `references/engine-checks.md` are dated. Confirm a line on the vendor's page before a client spends money on it.
 
 ## Step 1. See what the engine does today
 
@@ -89,6 +89,8 @@ Vendor help pages outrank articles about them. `references/engines.md` is dated.
 | Perplexity | PerplexityBot and Perplexity-User allowed at the firewall, then page freshness |
 | Copilot | Indexed in Bing, verified in Bing Webmaster Tools, no `noarchive` or `nocache` |
 | Claude | Claude-SearchBot and Claude-User allowed, answer in raw HTML |
+
+The table is the short form. `references/engine-checks.md` has the numbered lines, seven that every engine shares and then a group for each engine, with the place to look, the fault and the fix. It ends with five questions for an assistant that is not listed.
 
 **Bing in 20 minutes, since many owners never opened it**
 1. Sign in to Bing Webmaster Tools and import the site from Search Console, or verify by DNS.
@@ -119,9 +121,11 @@ Patterns point to a check. They do not prove a cause.
 4. **Outside sources this engine cites.** `brand-mentions`.
 5. **Schema and llms.txt.** Only after the rest, for clarity and tidiness.
 
+For a plan by day, the choice of the first pages, answers to common claims and the points where the work should stop, use `references/first-month.md`.
+
 ## Step 4. Work the engine's own emphasis
 
-What each engine tends to reward is an estimate from practice. Use it to choose between two good options, never to skip a basic.
+What each engine tends to reward is an estimate from practice. Before acting on a row, look at ten of that engine's answers to your own questions and see whether it holds there. Use it to choose between two good options, never to skip a basic.
 
 | Engine | Emphasis | Practical move |
 |---|---|---|
@@ -184,7 +188,7 @@ Pass is 70. With supply under 30, no other work starts. Not checked parts are le
 ## Done when
 
 - The named engine has a verdict with one gap.
-- Each supply check is pass, fail or "not checked".
+- Every shared line and every line in the engine's group is pass, fail or "not checked".
 - Access and index fixes come before content and mention work in the list.
 - The person has the exact prompts for anything not run.
 - Measurement for this engine is set up apart from the rest.

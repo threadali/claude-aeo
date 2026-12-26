@@ -1,6 +1,6 @@
 # Where each engine finds pages
 
-Checked December 2026. Vendors change crawlers, partners and reports often, so confirm on each vendor's own help pages before a client decision. The "tends to cite" column is a practitioner estimate from our own work, not a published rule.
+Written from working knowledge in December 2026, not checked line by line against vendor pages. Vendors change crawlers, partners and reports often, so confirm on each vendor's own help pages before a client decision. The "tends to cite" column is a practitioner estimate from our own work, not a published rule.
 
 | Engine | Where it finds pages | Check first | Tends to cite | Where results show |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Checked December 2026. Vendors change crawlers, partners and reports often, so c
 
 ## Reading the table
 
-- Two engines can share a supply line. A fix in Bing can lift Copilot and ChatGPT search together.
+- Two engines may share a supply line. A fix in Bing may help in both Copilot and ChatGPT search. Log both to find out.
 - A brand that shows in Perplexity and not in ChatGPT search or Copilot should check Bing first.
 - A brand that shows in Google's AI features and nowhere else should check the firewall for blocked AI agents.
 - A brand that shows nowhere should start with `aeo-audit`, not with one engine.
