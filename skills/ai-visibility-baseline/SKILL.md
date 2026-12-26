@@ -70,6 +70,18 @@ Aim for 20 to 50. Fewer than 20 swings too much from run to run. More than 50 is
 - Still valid in a year. Leave out dated events, or the comparison breaks.
 - Has a fixed id that never changes, such as Q01.
 
+Shapes for each group, sorted by kind of business, are in `references/question-sets.md`, with twelve tests (Q1 to Q12) for the finished set. Run all twelve before you ask for approval.
+
+**How to spread the set over several offers**
+
+| The business has | Do |
+|---|---|
+| One main offer | All five groups on that offer |
+| Two or three offers | At least five questions each, decision stage first |
+| Many offers | Choose the three that earn most. Say which are not measured |
+| Several places | The same three decision questions in each place, and the rest once |
+| Several languages | A set of its own for each, written by someone who speaks it. A translated question is often one nobody asks |
+
 Report branded and unbranded results apart. Mixing them makes any brand look visible.
 
 Get the set approved, then freeze it. Later additions get new ids and start their own history.
@@ -100,6 +112,10 @@ Write this once and reuse it every month.
 | Google AI Mode | A separate surface from AI Overviews. Log it as its own engine |
 | Gemini, Copilot, Claude | Sources can sit behind a button. Open it before writing "no sources" |
 
+Before the first question, run lines C1 to C9 in `references/run-checks.md`. Most ruined baselines are ruined there, by a signed in account or a location nobody looked at.
+
+**Work out the size first.** Questions times engines times runs is the number of answers to read. 25 questions in three engines, twice, is 150 answers. If that is more than the person will do, cut engines before questions.
+
 ## Step 3. Run and log
 
 Log at the time, one row per question, engine and run. The full column guide is in `references/log-template.md`.
@@ -117,6 +133,20 @@ For every answer, record these.
 - **Described as.** The exact words about the brand, copied and not summarised.
 - **Proof.** A screenshot or shared link for anything you will quote to a client.
 
+Lines C10 to C29 in `references/run-checks.md` cover what goes wrong while running and logging, such as a usage limit, an answer that asks a question back, or the brand shown only in a shopping card.
+
+**Cases that make people log the same answer in two ways**
+
+| The answer | Cited | Named | Primary |
+|---|---|---|---|
+| Links to your blog, never writes your name | yes | no | yes, if it is the main source |
+| Writes your name, links to a review site | no | yes | yes, if it is the first recommendation |
+| Lists you fourth of six | as shown | yes | no |
+| "Avoid [brand] if you need" | as shown | yes | no, and copy the sentence |
+| Links to your app store or marketplace page | no, note it | as shown | as shown |
+| Names a product of yours, not the company | as shown | yes, if your list of variants holds it | as shown |
+| Uses your name for another company | no | no | no, and send it to corrections |
+
 ## Step 4. Grade each answer
 
 | Grade | Condition |
@@ -126,6 +156,12 @@ For every answer, record these.
 | Weak | Two or more signs of weakness, or no useful answer |
 
 **Signs of weakness.** Hedging with nothing after it. Praise with no names or numbers. An answer to a broader or different question. Sources that do not say what they are cited for. Old prices or closed companies. A different answer on the next run.
+
+**Examples of the three grades,** for "how long does a boiler service take".
+
+- Strong. Gives a time range, says what makes it longer, cites a page that says so, and says the same on the next run.
+- Mixed. Gives a range with no source, or the right range for a different kind of boiler.
+- Weak. "It depends on many factors, so contact a professional."
 
 Open at least one cited source for each decision question and check it says what the answer claims. This is where wrong facts surface.
 
@@ -149,7 +185,11 @@ python "${CLAUDE_SKILL_DIR}/scripts/visibility_log.py" log.csv --domain <domain>
 - Below about 20 questions or with single runs, give counts ("4 of 18") and no percentages.
 - Never compare your share with a figure from a vendor report. The question sets differ.
 
+**A check by hand.** Pick one question and engine, and count its rows yourself. If your result differs from the script, the log has a spelling variant or a blank that means two things. Lines C24, C25 and C29 say how to clean it.
+
 ## Step 6. Read what it means
+
+Run lines C30 to C40 in `references/run-checks.md` on the summary before anyone sees it. Then find the pattern.
 
 | Pattern | Likely reason | Next |
 |---|---|---|
@@ -161,6 +201,18 @@ python "${CLAUDE_SKILL_DIR}/scripts/visibility_log.py" log.csv --domain <domain>
 | Same few domains cited everywhere | Those pages decide the category | Get listed there, `brand-mentions` |
 | Described wrongly | Old or conflicting sources | `ai-answer-correction` |
 | Only weak answers in a group | Open ground | `answer-gap-grading` |
+
+**Which opening to take first**
+
+| Condition | Order |
+|---|---|
+| Decision question, weak answers, and you have the fact it lacks | First |
+| You are cited, and described wrongly | First, as a correction |
+| Decision question, a strong answer, a rival named | Second. Read what the source has and you have not |
+| Options question, weak answers everywhere | Second |
+| Problem question with strong answers from large reference sites | Last, or never |
+
+A table that sorts a wrong or odd answer by its likely cause is in `references/run-checks.md`.
 
 ## Look where a careless pass does not
 
@@ -199,6 +251,7 @@ Pass is 80. Under that, call it a snapshot and not a baseline, and say what is m
 - Every engine not run is listed as "not checked", with the prompts ready to paste.
 - Every description of the brand was compared with the owner's facts and marked right, outdated or wrong.
 - Five random log rows were checked against their screenshots.
+- Lines Q1 to Q12 and C1 to C40 have a mark, and every fault was fixed or is named under the limits.
 - The date of the next run is set.
 
 ## Write up
