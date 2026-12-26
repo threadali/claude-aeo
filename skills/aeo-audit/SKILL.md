@@ -7,7 +7,7 @@ metadata:
 
 # AEO audit
 
-An answer engine cites a passage, not a page. It has to reach the page, find a clean answer, trust the source and recognise the brand. The audit checks those in that order, because a later fix is wasted while an earlier one fails.
+Answers in AI engines usually quote or restate a passage, not a whole page. Our working model is that an engine has to reach the page, find a clean answer, trust the source and recognise the brand. No engine publishes its full method, so treat this as an order of checks and not as a law. The order matters because a later fix is wasted while an earlier one fails.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 

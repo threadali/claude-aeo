@@ -7,7 +7,7 @@ metadata:
 
 # Answer first writing
 
-Engines lift passages, not pages. Every section has to answer its own question in its first lines and make sense when read alone. Then it needs something worth citing, a fact the engine does not already have.
+When you open the sources behind an AI answer, you mostly find one passage used and not the whole page. So our working rule, which `citation-tracking` can test, is that every section has to answer its own question in its first lines and make sense when read alone. Then it needs something worth citing, a fact the engine does not already have.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -111,7 +111,7 @@ Skip a part only when it would be filler. Never skip the direct answer.
 ## Step 4. Write sentences that survive being lifted
 
 - Start the answer with the subject's name. "A heat pump works at..." and not "It works at...".
-- Put the condition in the same sentence as the claim. Engines cut the next sentence off.
+- Put the condition in the same sentence as the claim. A quote may stop before the next one.
 - Give units, currency, place and year with every figure.
 - Prefer "between 8 and 12 weeks in most cases" to "usually quick".
 - Name the source inside the sentence. "The UK's HSE says…" travels with the quote. A footnote does not.
