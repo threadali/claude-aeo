@@ -1,6 +1,6 @@
 # Checks for each engine
 
-Run the shared lines first, then only the group for the engine asked about. Mark each line pass, fault or not checked, with the proof. Agent names, partners and report names are from working knowledge dated December 2026. Open the vendor's help page for any line a decision rests on, and write the date you looked.
+Run the shared lines first, then only the group for the engine asked about. Mark each line pass, fault or not checked, with the proof. Agent names, partners and report names were checked on 26 December 2026 against the pages listed in `engines.md`. Open the vendor's page again for any line a decision rests on, and write the date you looked.
 
 What an engine picks once it can see a page is not published in detail. Lines about emphasis are worded as things to try.
 
@@ -21,13 +21,13 @@ What an engine picks once it can see a page is not published in detail. Lines ab
 | No. | Check | Where | Fault | Fix |
 |---|---|---|---|---|
 | G1 | The exact address is indexed, and Google chose the same canonical | URL inspection | "Crawled, currently not indexed", or another canonical | Fix the reason first |
-| G2 | Snippets are allowed | Robots tag, header, `data-nosnippet` in the HTML | `nosnippet`, `max-snippet:0`, or the answer sits inside a closed off element | Remove, or move the answer out |
+| G2 | Snippets are allowed, and the site is included | Robots tag, header, `data-nosnippet` in the HTML, and Search Console under Settings, Search generative AI | `nosnippet`, `max-snippet:0`, the answer sits inside a closed off element, or the site is set to exclude | Remove, move the answer out, or ask the owner about the setting |
 | G3 | The page has a position for the question or a close one | Search Console, filter by page | No impressions | Ordinary search work before anything else |
 | G4 | An overview shows for this query in this country | Search it, logged out, on a phone and a desktop | None shows | Log "no overview". There is nothing to win today |
 | G5 | The cited passages are read, not only the domains | Open each source | List of domains with no notes | Copy the sentence each one gave |
 | G6 | The sub questions behind the answer are covered | Compare the answer's parts with your headings | The answer has five parts, your page covers two | Add the parts that fit the page, link the rest |
 | G7 | AI Mode was tested apart from AI Overviews | Two logs | One result reported for both | Run it again in the other |
-| G8 | Clicks are read with care | Search Console, by page and query | "AI Overviews cost us 30 percent" with no other cause checked | Compare position, impressions and season first |
+| G8 | Clicks are read with care | The generative AI report in Search Console, by page and date. It has no queries | "AI Overviews cost us 30 percent" with no other cause checked | Compare position, impressions and season first |
 
 ## Gemini app
 
@@ -44,7 +44,7 @@ What an engine picks once it can see a page is not published in detail. Lines ab
 |---|---|---|---|---|
 | O1 | OAI-SearchBot is allowed by name or by the general group | robots.txt | Blocked together with GPTBot | Separate groups, one decision each |
 | O2 | The firewall lets OAI-SearchBot and ChatGPT-User through | Security log | Challenge pages, 403 | Allow by the vendor's published addresses, not by name alone |
-| O3 | Key pages are in Bing's index | Bing Webmaster Tools | Missing or an old copy | Submit, fix the reason. OpenAI does not publish how much weight Bing has, so treat this as a check, not a cause |
+| O3 | Key pages are in Bing's index | Bing Webmaster Tools | Missing or an old copy | Submit, fix the reason. OpenAI says it uses search providers and names Bing for Enterprise and Edu. It does not publish how much weight Bing has, so treat this as a check, not a cause |
 | O4 | Logs show visits from those agents | Server log | None in 30 days | Go back to O1 and O2 |
 | O5 | The brand is described alike on its own site and main profiles | Five largest profiles | Different category or audience | `entity-building` |
 | O6 | A shopping or local style answer is noted as its own format | The answer itself | Compared with a text answer | Log it apart |
@@ -67,7 +67,7 @@ What an engine picks once it can see a page is not published in detail. Lines ab
 |---|---|---|---|
 | C1 | Site verified in Bing Webmaster Tools, sitemap read without errors | Never opened | The 20 minute routine in `SKILL.md` |
 | C2 | Key pages indexed, with the current title | Old address after a move | Redirects, then submit |
-| C3 | No `noarchive` or `nocache` left from an old template | Either present | Check Bing's current statement on both, then decide |
+| C3 | No grounding limit nobody chose. Look for `noarchive`, `nocache` and `ai-grounding` | One is present | Decide with the owner. The old two stop counting after 1 March 2027 and the new preferences take over |
 | C4 | Which Copilot was tested is written down | "Copilot", with no more | The public one, the one in the browser and the one inside work accounts can answer from different sources |
 | C5 | The AI performance report was read, where shown | Skipped | Pages cited and grounding queries, copied with the period |
 | C6 | IndexNow pings are sent on change | Not set up | Turn on the platform's switch. It tells Bing about a change, it does not promise anything |
@@ -77,7 +77,7 @@ What an engine picks once it can see a page is not published in detail. Lines ab
 | No. | Check | Fault | Fix |
 |---|---|---|---|
 | A1 | Claude-SearchBot and Claude-User allowed | Blocked with ClaudeBot in one group | Separate decisions |
-| A2 | Web search was on in the test | Off, so the answer is from memory | Turn it on, run again |
+| A2 | Claude searched in the test | No sources, so the answer is from memory. Claude decides for itself when to search | Ask it to search the web, run again, and log both |
 | A3 | The page reads well as plain text | Tables built from boxes lose their order | Real headings, lists and tables |
 | A4 | The claim, its limit and its source stand together | Source at the foot of the page | Put them in one passage |
 

@@ -1,6 +1,6 @@
 ---
 name: ai-engine-playbook
-description: Work out what is different about getting cited in one named AI engine, covering where ChatGPT search, Perplexity, Google AI Overviews, Google AI Mode, Gemini, Microsoft Copilot and Claude each find their pages, which crawler and index to check first, what each engine tends to cite and how to measure it. Use when asked how to rank in ChatGPT, how to show up in Perplexity, how to appear in Google AI Overviews or AI Mode, how to get into Copilot, Gemini or Claude answers, why a brand shows in one AI engine and not in another, how to opt out of AI Overviews, or which AI engine to work on first.
+description: Work out what is different about getting cited in one named AI engine, covering where ChatGPT search, Perplexity, Google AI Overviews, Google AI Mode, Gemini, Microsoft Copilot and Claude each find their pages, which crawler and index to check first, what to test about its habits and how to measure it. Use when asked how to rank in ChatGPT, how to show up in Perplexity, how to appear in Google AI Overviews or AI Mode, how to get into Copilot, Gemini or Claude answers, why a brand shows in one AI engine and not in another, how to opt out of AI Overviews, or which AI engine to work on first.
 metadata:
   version: 2.0.0
 ---
@@ -59,10 +59,10 @@ Hidden text, planted mentions and similar tricks get one plain warning. The clie
 | What the engine shows today | Helps most | The real gap | "not checked", and hand over prompts |
 | robots.txt and firewall state | Yes | Access | Read robots.txt, mark the firewall "not checked" |
 | Search Console | For Google | Indexing, queries | "skipped: no Search Console" |
-| Bing Webmaster Tools | For Copilot and ChatGPT search | Indexing, AI report where shown | "skipped: no Bing access" |
+| Bing Webmaster Tools | For Copilot, and useful for ChatGPT search | Indexing, AI performance report | "skipped: no Bing access" |
 | Analytics | Helps | Visits by assistant | "skipped: no analytics" |
 
-Vendor help pages outrank articles about them. `references/engines.md` and `references/engine-checks.md` are dated. Confirm a line on the vendor's page before a client spends money on it.
+Vendor help pages outrank articles about them. `references/engines.md` names the vendor page behind each line and the day it was read. Confirm a line on the vendor's page before a client spends money on it.
 
 ## Step 1. See what the engine does today
 
@@ -83,11 +83,11 @@ Vendor help pages outrank articles about them. `references/engines.md` and `refe
 
 | Engine | Check in this order |
 |---|---|
-| Google AI Overviews and AI Mode | Indexed in Google, snippet allowed, ranks for the question or a sub question |
-| Gemini app | Same, plus whether Google-Extended is blocked |
+| Google AI Overviews and AI Mode | Indexed in Google, snippet allowed, site not excluded under Settings, Search generative AI in Search Console, then its position for the question or a sub question |
+| Gemini app | Indexed in Google, then whether Google-Extended is blocked |
 | ChatGPT search | OAI-SearchBot allowed in robots.txt and at the firewall, then indexed in Bing, then ChatGPT-User not refused |
 | Perplexity | PerplexityBot and Perplexity-User allowed at the firewall, then page freshness |
-| Copilot | Indexed in Bing, verified in Bing Webmaster Tools, no `noarchive` or `nocache` |
+| Copilot | Indexed in Bing, verified in Bing Webmaster Tools, no `noarchive`, `nocache` or `ai-grounding` limit nobody chose |
 | Claude | Claude-SearchBot and Claude-User allowed, answer in raw HTML |
 
 The table is the short form. `references/engine-checks.md` has the numbered lines, seven that every engine shares and then a group for each engine, with the place to look, the fault and the fix. It ends with five questions for an assistant that is not listed.
@@ -104,7 +104,7 @@ The table is the short form. `references/engine-checks.md` has the numbered line
 
 | Pattern | Likely reason |
 |---|---|
-| In Perplexity, not in ChatGPT search or Copilot | Bing does not have the pages, or OpenAI's agents are blocked |
+| In Perplexity, not in ChatGPT search or Copilot | OpenAI's agents are blocked, or Bing does not have the pages |
 | In Google's AI features, nowhere else | A firewall refuses other AI agents |
 | In Copilot, not in ChatGPT search | OAI-SearchBot is blocked, or ChatGPT answered without searching |
 | In ChatGPT, not in Google's AI features | Weak Google ranking, or a snippet control |
@@ -125,24 +125,24 @@ For a plan by day, the choice of the first pages, answers to common claims and t
 
 ## Step 4. Work the engine's own emphasis
 
-What each engine tends to reward is an estimate from practice. Before acting on a row, look at ten of that engine's answers to your own questions and see whether it holds there. Use it to choose between two good options, never to skip a basic.
+What each engine tends to reward is not documented, apart from the few lines quoted in `references/engines.md`. The rows below are ideas to test. Before acting on a row, look at ten of that engine's answers to your own questions and see whether it holds there. Use it to choose between two good options, never to skip a basic.
 
-| Engine | Emphasis | Practical move |
+| Engine | What to test | Practical move |
 |---|---|---|
-| Google AI Overviews | Pages that already rank, with a clear passage | Improve pages in the top results first |
-| Google AI Mode | Wider spread of sub questions | Cover the map in depth, link related answers |
-| Gemini app | Close to Google's results | Same as above |
-| ChatGPT search | Brand facts that agree in several places | Align profiles and reviews with the site |
-| Perplexity | Fresh, specific, well sourced pages, community threads | Date the page honestly, name sources in the text |
-| Copilot | What ranks in Bing | Exact titles, clean structure, Bing index health |
-| Claude | A direct answer and named sources | State the limit and the source beside the claim |
+| Google AI Overviews | Whether pages that already rank, with a clear passage, are the ones cited | Improve pages in the top results first |
+| Google AI Mode | Whether it draws on a wider spread of sub questions | Cover the map in depth, link related answers |
+| Gemini app | Whether it stays close to Google's results | Same as above |
+| ChatGPT search | A close match to the question and recent facts, which OpenAI does name. Whether brand facts that agree in several places help | Answer the exact question, keep facts current, align profiles with the site |
+| Perplexity | Whether fresh, specific, well sourced pages and community threads are cited | Date the page honestly, name sources in the text |
+| Copilot | Whether it cites what ranks in Bing | Exact titles, clean structure, Bing index health |
+| Claude | Whether a direct answer with named sources is cited | State the limit and the source beside the claim |
 
 ## Step 5. Measure in that engine only
 
 - Same questions, same conditions, month to month, with `citation-tracking`.
 - Record the engine's model or mode name each time.
 - A gain in one engine says nothing about another.
-- For Google's AI features, use Search Console totals and ranked queries. Clicks are inside organic traffic.
+- For Google's AI features, use the generative AI report in Search Console. It shows clicks and impressions by page, country, date and device. It has no queries and leaves out the Gemini app. In analytics these clicks are inside organic traffic.
 - For the others, use the referrer hosts, and remember many visits carry none.
 
 ## Leaving Google's AI features
@@ -151,13 +151,14 @@ Ask what the owner wants to protect, then show what each control costs.
 
 | Goal | Control | Also removes |
 |---|---|---|
+| Keep the whole site out and stay in Search | The Search generative AI setting in Search Console, set to exclude | AI Overviews, AI Mode and the generative features in Discover. Google says it does not change ranking in the rest of Search |
 | Keep one paragraph out | `data-nosnippet` on that element | That part of the normal snippet |
 | Keep a page's text out | `nosnippet` | The page's whole snippet, and the featured snippet |
 | Limit how much is shown | `max-snippet` with a number | Longer normal snippets |
 | Leave Search as well | `noindex` | All Google search traffic to the page |
 | Stay in Search, out of Gemini training and grounding | Google-Extended in robots.txt | Nothing in Search or AI Overviews |
 
-Recommend testing on a few pages, with clicks noted before and after. Google may add or change controls, so read its page on AI features first.
+The site setting reached every property on 31 August 2026 and takes one to two days to act. When only some pages matter, test a page level control on a few of them first, with clicks noted before and after. Read Google's page on these controls before acting.
 
 ## Score one engine
 
@@ -169,7 +170,7 @@ Recommend testing on a few pages, with clicks noted before and after. Google may
 | Identity | 10 | Described correctly by this engine |
 | Measured | 5 | Fixed questions, monthly |
 
-Pass is 70. With supply under 30, no other work starts. Not checked parts are left out of the total and named.
+The points, the pass at 70 and the supply line at 30 are starting values, so change them to fit the client. With supply under 30, no other work starts. Not checked parts are left out of the total and named.
 
 ## Look where a careless pass does not
 
@@ -218,10 +219,10 @@ Pass is 70. With supply under 30, no other work starts. Not checked parts are le
 
 ## Illustration
 
-*Wikipedia and Reddit, two sites everyone knows, to show why page types matter.*
+*An invented heating installer, to show why page types matter.*
 
-- Asked "what is a heat pump", an engine can lean on a reference page. A small installer will rarely replace it. The better target is "will a heat pump work with my old radiators".
-- Asked "is [brand] worth it", an engine often turns to threads and reviews. No edit of the brand's own page fills that gap. Honest presence where people talk does.
+- Asked "what is a heat pump", an engine may cite an encyclopedia page. A small installer will rarely replace it. The better target is "will a heat pump work with my old radiators".
+- Asked "is [brand] worth it", an engine may cite forum threads and reviews. Open the sources to see. No edit of the brand's own page fills that gap. Honest presence where people talk does.
 - Same site, two questions, two different jobs. That is why step 1 sorts cited pages by type before anyone writes.
 
 ## Hand-offs

@@ -31,15 +31,15 @@ A plan for the common order "get us into [engine]". Move on only when the exit l
 
 | Claim | Answer |
 |---|---|
-| "Submit your site to ChatGPT" | There is no form that puts a page into answers. Access and an index are what can be checked |
+| "Submit your site to ChatGPT" | We know of no form that puts a page into answers. Access and an index are what can be checked |
 | "Write a version for AI" | Two versions drift apart. One clear page is easier to keep true |
 | "Engine X loves lists" | Look at ten of its answers to your questions. Follow what you see there |
-| "You need 1,500 words" | No vendor states a length. Answer the question and its real follow ups |
-| "Add llms.txt to get cited" | No major engine has confirmed that it uses the file for answers. See `llms-txt` |
+| "You need 1,500 words" | No vendor page we read states a length. Answer the question and its real follow ups |
+| "Add llms.txt to get cited" | Google says its Search does not use it. We found no page from OpenAI, Anthropic, Perplexity or Microsoft that says their answers do. See `llms-txt` |
 | "Block the AI bots, they only take" | That is the owner's decision. Show which agents fetch for answers and which for training, since the effects differ |
 | "Guaranteed first place in AI answers" | Answers differ from run to run. Nobody outside the engine can guarantee one |
 
-**Stop conditions**
+**Stop conditions.** Starting values, so change the counts and the wait to fit the client.
 
 - The engine never cites businesses for these questions in any run. Change the questions, or work on the places it cites.
 - Two reruns, a month apart, show no change with every supply line passed. Move the effort to the next engine and keep the log going.
