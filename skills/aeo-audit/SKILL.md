@@ -65,6 +65,17 @@ Facts about the business come from the owner first, then the owner's documents, 
 3. Pick five pages to score in full. Take the pages behind the most valuable questions, and never five from one template.
 4. Read the header, footer, about page, contact page and one author page as well. They carry the entity facts.
 5. Save raw HTML for each page, and the HTML after scripts for at least one page per template.
+6. Copy the five main facts into a small sheet before you read. What the business is, who it serves, price or price range, places served, founding year. Add a row each time a page, profile or markup block says something different.
+
+**How to choose the five**
+
+| Situation | Choose |
+|---|---|
+| Up to about ten pages | Read all of them. Score the five nearest to a sale |
+| One strong template and many thin ones | One strong page, two from the thin template, the price page, the about page |
+| No price page | The page a buyer would open to find the price. The absence is a finding |
+| Help centre carries the answers | At least one help page |
+| Several languages | Four pages in the main language and the price page in the second |
 
 ## Step 2. Measure
 
@@ -73,11 +84,24 @@ python "${CLAUDE_SKILL_DIR}/scripts/page_facts.py" page.html
 python "${CLAUDE_SKILL_DIR}/scripts/page_facts.py" raw.html rendered.html --against
 ```
 
+Run the first line on every sampled page and keep the output with the audit. Run the second on one page per template.
+
+| Output | What it points at | What you still have to read |
+|---|---|---|
+| First sentence list | Sections that may not open with the answer | Whether the sentence answers the heading above it |
+| "label heading" | Headings that are not questions | Whether a buyer would still say it that way. "Prices" on a price page is fine |
+| "no number" | Sections with nothing specific | Whether a condition or a named rule does the same job |
+| Dates and authors in the markup | Facts the visitor may not see | Whether the page shows the same ones |
+| Images without alt text | Facts locked in pictures | The pictures themselves |
+| Collapsed or hidden elements | Folded answers | Every one, opened |
+
 The script gives titles, headings, first sentences, section lengths, dates, authors, markup types and suspect phrases. It cannot tell whether an answer is right, clear or useful. Read every first sentence against its heading yourself, then every section it flags, then at least one section it did not flag.
 
 ## Step 3. Score the six areas
 
-Work in this order. The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. The page score is in `references/checklist.md`.
+Work in this order. The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. Run every line there and mark it pass, fault, not applicable or not checked. The page score is in `references/checklist.md`. Then run the block for the kind of business in `references/site-types.md`.
+
+**The order to work in.** Access lines first, on all five pages. If a page fails A1 or A2, note it and still read the page, because the owner will want the whole list in one go. Then read each page once from top to bottom before you mark any structure line. Marking while reading for the first time makes you miss how the page contradicts itself.
 
 | Area | Points | Where the points come from |
 |---|---|---|
@@ -131,9 +155,19 @@ The pass line is 70 with no cap in force. The weakest area is reported first, be
 - The footer. It repeats on every page, so one wrong line there is the most repeated claim on the site.
 - The 404 page and thank you pages, when they are indexed.
 
+Lines H1 to H14 in `references/checks.md` turn this into a list to tick. When a place does not exist on this site, write "none" and not a blank.
+
 ## Step 5. Turn findings into fixes
 
 Every finding needs five things. The exact text or header, its address, why an engine would stumble on it, the fix, and the skill that does it.
+
+**Write a finding like this**
+
+> **S9, answer structure.** "Plans start from just 49" on `/pricing/`, first line. No currency and no period, so a quote of this line is wrong or useless. Fix. "Plans start at [price and currency] a month, billed yearly, as of [month year]." Minutes, writer, `answer-block-rewrite`.
+
+- One fault, one finding. Ten pages with the same fault are one finding with ten addresses.
+- If the cause is a template, say so, and count the pages it covers.
+- If you are not sure that it is a fault, put it under "Still open" with the question that would settle it.
 
 **Rank by impact over effort**
 
@@ -144,6 +178,18 @@ Every finding needs five things. The exact text or header, its address, why an e
 | **Low impact.** Tidies, no page depends on it | Batch | Later | Drop, and say so |
 
 Impact is high when the fix lifts a cap, touches a question close to a sale, or repairs a fact that is wrong in AI answers. It is low when nobody asks the question or the page already passes.
+
+The method for each common fix, with how to prove it worked, is in `references/fixes.md`.
+
+**When two fixes compete**
+
+| Choose between | Take first | Because |
+|---|---|---|
+| A wrong fact and a badly placed one | The wrong fact | Moving it up would spread it |
+| A template fault and a page fault | The template | One change, many pages |
+| An old page that ranks and a new page | The old page | It has already passed the organic floor |
+| More mentions and a clear description | The description | New mentions would repeat the confusion |
+| Two pages of equal value | The one nearer to a sale | Its citation is worth more |
 
 **Usual order, quickest first**
 1. Minutes. robots.txt line, stray `nosnippet`, wrong fact in the footer, missing author name, updated date shown.
@@ -165,7 +211,9 @@ Ask once, together, with a recommended answer first.
 
 - All six areas have a score or a "not checked" with a reason.
 - Five pages were read in full, and each has a checklist score with failing lines quoted.
+- Every line in `references/checks.md` and in the block for this kind of business has a mark.
 - Every finding carries an exact quote and an address, and appears once.
+- The fact sheet from step 1 lists every version of every main fact, and none was chosen without asking.
 - Every fix names an owner type (developer, writer, marketer or owner), an effort and a skill.
 - The three highest impact findings were opened again and still hold.
 - After fixes go live, steps 2 and 3 are run again on the same five pages, and both scores are shown side by side.
@@ -183,6 +231,8 @@ Ask once, together, with a recommended answer first.
 
 | Page | Question it should answer | Score out of 10 | Failing checks | First fix |
 |---|---|---|---|---|
+
+Under the score sheet, one line of counts. "Lines 98, passed 58, faults 26, not applicable 6, not checked 8" (illustrative).
 
 **4. Findings (short bullets, grouped by area, worst first).** Exact quote, address, why it matters, fix. No table, no repeats. Refer back instead of restating.
 
