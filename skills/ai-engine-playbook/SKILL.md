@@ -2,7 +2,7 @@
 name: ai-engine-playbook
 description: Work out what is different about getting cited in one named AI engine, covering where ChatGPT search, Perplexity, Google AI Overviews, Google AI Mode, Gemini, Microsoft Copilot and Claude each find their pages, which crawler and index to check first, what each engine tends to cite and how to measure it. Use when asked how to rank in ChatGPT, how to show up in Perplexity, how to appear in Google AI Overviews or AI Mode, how to get into Copilot, Gemini or Claude answers, why a brand shows in one AI engine and not in another, how to opt out of AI Overviews, or which AI engine to work on first.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # AI engine playbook
@@ -11,20 +11,217 @@ Most of the work is the same for every engine. The page must be reachable, the a
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## The method
-1. **Name the engine and the questions.** Which engine, which questions, and what the person sees there today. If nobody has looked, run `ai-visibility-baseline` for that engine first.
-2. **Choose the engine to start with** when the person asks. Use their own numbers, which means the AI referral segment from `citation-tracking` and where their buyers say they ask. With no numbers, start with Google's AI features when the site already ranks in Google, because that work builds on what the site has.
-3. **Check that engine's supply line.** Each engine draws on its own crawler, a search index, or both. The table in `references/engines.md` lists them. Confirm the site is allowed, fetched and indexed there before any content work. A site that Bing has not indexed is a common reason a brand is missing from the assistants that build on Bing.
-4. **Read what the engine cites now.** Run the questions in that engine and list the cited pages by type, such as brand sites, review sites, forums, videos, news and reference sites. The mix shows whether the gap is on the site or off it. If you cannot run the engine, hand over the exact prompts and mark the step "not checked".
-5. **Fix the gap in this order.** Supply first, with `ai-crawler-access`. Then the answer on the page, with `answer-block-rewrite` or `answer-first-writing`. Then identity, with `entity-building`. Then the third party sources this engine cites, with `brand-mentions`.
-6. **Measure in that engine only.** Same questions, same conditions, compared month to month with `citation-tracking`. A gain in one engine says nothing about another.
+## Ground rules
 
-## Output format
-A one line verdict that names the gap for that engine. Then the supply line table with the columns check, result and fix. Then what the engine cites now for the person's questions, or "not checked". Then the fix list in order with the skill for each. Then how the result will be measured.
+**Go ahead without asking**
+- Check public access, index presence and cited pages for the named engine.
+- Draft fixes and hand over prompts.
 
-## Rules that matter
-- Engine habits change. Every line in the reference is dated, and what an engine tends to cite is a practitioner estimate. The engine's own answers to the person's questions outrank the reference.
-- Never promise placement in any engine.
-- One good page serves every engine. Do not build a separate page or an AI only version for each one. Google says its AI features need no special markup or rewriting.
-- Leaving Google's AI features is done with snippet controls, never by blocking Googlebot. Say what else the control removes before the person applies it.
-- Hidden text, planted mentions and other engine specific tricks get one plain warning. The client decides.
+**Ask first**
+- Any opt out. It removes more than most people expect.
+- Verifying the site in a webmaster tool, which needs the owner's account.
+
+**Never**
+- Promise placement in any engine.
+- Build a separate page, or an AI only version, for each engine. One good page serves all.
+- Suggest blocking Googlebot to leave AI Overviews.
+- State a habit of an engine as fact when it is an estimate. The engine's own answers to the person's questions outrank any table.
+- Say an answer was checked when it was not.
+
+Hidden text, planted mentions and similar tricks get one plain warning. The client decides.
+
+## Know the case first
+
+| Question asked | Path |
+|---|---|
+| "How do we get into [engine]?" | Steps 1 to 6 for that engine |
+| "Why this one and not that one?" | Compare the supply of both, step 2 first |
+| "Which engine first?" | The choice table below |
+| "How do we get out of AI Overviews?" | The opt out section |
+| "Absent everywhere" | Stop. Run `aeo-audit` |
+
+**Which engine first**
+
+| Condition | Start with |
+|---|---|
+| Analytics shows AI visits | The engine that already sends the most, if those visits do something useful |
+| Customers name an assistant | That one |
+| Site ranks well in Google, no other data | Google's AI features, because the work builds on what exists |
+| Buyers work inside Microsoft 365 | Copilot, through Bing |
+| Researchers, developers or heavy comparers | Perplexity, ChatGPT search or Claude |
+| Site has little ranking anywhere | None yet. Search basics first, with narrow questions |
+
+## Inputs and where facts come from
+
+| Input | Needed | What it adds | When missing |
+|---|---|---|---|
+| Engine and 5 to 20 questions | Yes | Scope | Draft from the offer |
+| What the engine shows today | Helps most | The real gap | "not checked", and hand over prompts |
+| robots.txt and firewall state | Yes | Access | Read robots.txt, mark the firewall "not checked" |
+| Search Console | For Google | Indexing, queries | "skipped: no Search Console" |
+| Bing Webmaster Tools | For Copilot and ChatGPT search | Indexing, AI report where shown | "skipped: no Bing access" |
+| Analytics | Helps | Visits by assistant | "skipped: no analytics" |
+
+Vendor help pages outrank articles about them. `references/engines.md` is dated. Confirm a line on the vendor's page before a client spends money on it.
+
+## Step 1. See what the engine does today
+
+- Ask each question in a new chat, logged out or in a clean account, two or three times.
+- Note whether it searched, which pages it cited, whether the brand is named, and how.
+- Sort cited pages by type.
+
+| Type most cited | The gap is | Skill |
+|---|---|---|
+| Brand sites like ours | On our page, or our access | `answer-block-rewrite` |
+| Review sites and lists | Off site | `brand-mentions` |
+| Forums and video | Off site, people's own words | `brand-mentions` |
+| News | A story or data | `information-gain` |
+| Reference and official pages | Hard to replace. Aim at a narrower question | `fan-out-map` |
+| Same page for most questions | Get included there | `brand-mentions` |
+
+## Step 2. Check that engine's supply line
+
+| Engine | Check in this order |
+|---|---|
+| Google AI Overviews and AI Mode | Indexed in Google, snippet allowed, ranks for the question or a sub question |
+| Gemini app | Same, plus whether Google-Extended is blocked |
+| ChatGPT search | OAI-SearchBot allowed in robots.txt and at the firewall, then indexed in Bing, then ChatGPT-User not refused |
+| Perplexity | PerplexityBot and Perplexity-User allowed at the firewall, then page freshness |
+| Copilot | Indexed in Bing, verified in Bing Webmaster Tools, no `noarchive` or `nocache` |
+| Claude | Claude-SearchBot and Claude-User allowed, answer in raw HTML |
+
+**Bing in 20 minutes, since many owners never opened it**
+1. Sign in to Bing Webmaster Tools and import the site from Search Console, or verify by DNS.
+2. Submit the sitemap.
+3. Inspect five key pages. Note indexed or not, and the reason.
+4. Read the crawl errors and the robots tester.
+5. Open the AI performance report, if the account shows it. Note pages cited and grounding queries.
+6. Turn on IndexNow if the site's platform has a switch for it.
+
+**Read the result**
+
+| Pattern | Likely reason |
+|---|---|
+| In Perplexity, not in ChatGPT search or Copilot | Bing does not have the pages, or OpenAI's agents are blocked |
+| In Google's AI features, nowhere else | A firewall refuses other AI agents |
+| In Copilot, not in ChatGPT search | OAI-SearchBot is blocked, or ChatGPT answered without searching |
+| In ChatGPT, not in Google's AI features | Weak Google ranking, or a snippet control |
+| Named without any source | The model knows the brand. Citations are a separate job |
+| Right on desktop, absent on the phone | Different result sets. Test the one customers use |
+
+Patterns point to a check. They do not prove a cause.
+
+## Step 3. Fix in this order
+
+1. **Supply.** `ai-crawler-access`. Nothing below matters until this passes.
+2. **Answer on the page.** `answer-block-rewrite` or `answer-first-writing`.
+3. **Identity.** `entity-building`.
+4. **Outside sources this engine cites.** `brand-mentions`.
+5. **Schema and llms.txt.** Only after the rest, for clarity and tidiness.
+
+## Step 4. Work the engine's own emphasis
+
+What each engine tends to reward is an estimate from practice. Use it to choose between two good options, never to skip a basic.
+
+| Engine | Emphasis | Practical move |
+|---|---|---|
+| Google AI Overviews | Pages that already rank, with a clear passage | Improve pages in the top results first |
+| Google AI Mode | Wider spread of sub questions | Cover the map in depth, link related answers |
+| Gemini app | Close to Google's results | Same as above |
+| ChatGPT search | Brand facts that agree in several places | Align profiles and reviews with the site |
+| Perplexity | Fresh, specific, well sourced pages, community threads | Date the page honestly, name sources in the text |
+| Copilot | What ranks in Bing | Exact titles, clean structure, Bing index health |
+| Claude | A direct answer and named sources | State the limit and the source beside the claim |
+
+## Step 5. Measure in that engine only
+
+- Same questions, same conditions, month to month, with `citation-tracking`.
+- Record the engine's model or mode name each time.
+- A gain in one engine says nothing about another.
+- For Google's AI features, use Search Console totals and ranked queries. Clicks are inside organic traffic.
+- For the others, use the referrer hosts, and remember many visits carry none.
+
+## Leaving Google's AI features
+
+Ask what the owner wants to protect, then show what each control costs.
+
+| Goal | Control | Also removes |
+|---|---|---|
+| Keep one paragraph out | `data-nosnippet` on that element | That part of the normal snippet |
+| Keep a page's text out | `nosnippet` | The page's whole snippet, and the featured snippet |
+| Limit how much is shown | `max-snippet` with a number | Longer normal snippets |
+| Leave Search as well | `noindex` | All Google search traffic to the page |
+| Stay in Search, out of Gemini training and grounding | Google-Extended in robots.txt | Nothing in Search or AI Overviews |
+
+Recommend testing on a few pages, with clicks noted before and after. Google may add or change controls, so read its page on AI features first.
+
+## Score one engine
+
+| Category | Points | Full marks |
+|---|---|---|
+| Supply | 40 | Allowed, fetched and indexed where this engine looks |
+| Page answers | 25 | Target pages score 8 or more on the `aeo-audit` checklist |
+| Outside sources | 20 | Present on most pages this engine cites |
+| Identity | 10 | Described correctly by this engine |
+| Measured | 5 | Fixed questions, monthly |
+
+Pass is 70. With supply under 30, no other work starts. Not checked parts are left out of the total and named.
+
+## Look where a careless pass does not
+
+- A security plugin's own list of "bad bots".
+- A robots.txt group for one OpenAI agent that people assume covers all three.
+- Bing holding an old version of the site after a move.
+- The engine answering from memory while everybody debates sources.
+- Testing from the office, signed in, with memory on.
+- Country versions of the site, with the wrong one indexed.
+
+## Ask only when it changes the work
+
+- "Which assistant do your customers mention?" Recommend asking the last ten. Assume Google first.
+- "Who can open Bing Webmaster Tools and the firewall?" Only when the supply check points there.
+
+## Done when
+
+- The named engine has a verdict with one gap.
+- Each supply check is pass, fail or "not checked".
+- Access and index fixes come before content and mention work in the list.
+- The person has the exact prompts for anything not run.
+- Measurement for this engine is set up apart from the rest.
+
+## Write up
+
+**Verdict (one line).** The gap for this engine.
+
+**Supply line (table)**
+
+| Check | Result | Proof | Fix |
+|---|---|---|---|
+
+**What the engine cites now (table),** or "not checked" with the prompts.
+
+| Question | Cited pages | Type | Are we there |
+|---|---|---|---|
+
+**Fix list (table)**
+
+| No. | Fix | Skill | Effort | Expected effect |
+|---|---|---|---|---|
+
+**How it will be measured (one or two bullets).**
+
+**Still open (bullets).**
+
+## Illustration
+
+*Wikipedia and Reddit, two sites everyone knows, to show why page types matter.*
+
+- Asked "what is a heat pump", an engine can lean on a reference page. A small installer will rarely replace it. The better target is "will a heat pump work with my old radiators".
+- Asked "is [brand] worth it", an engine often turns to threads and reviews. No edit of the brand's own page fills that gap. Honest presence where people talk does.
+- Same site, two questions, two different jobs. That is why step 1 sorts cited pages by type before anyone writes.
+
+## Hand-offs
+
+- `ai-crawler-access` with the failed checks.
+- `ai-visibility-baseline` when no answers have been logged.
+- `citation-tracking` with the engine's question ids.
