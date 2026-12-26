@@ -27,7 +27,7 @@ Without the `(^|\.)` parts, a short name such as `you.com` also matches unrelate
 
 1. Admin, Data display, Channel groups. Copy the default group instead of editing it.
 2. First check whether your property already shows a channel for AI assistants. If it does, compare its rule with the list above before adding a second one.
-3. Add a channel named "AI assistants". Condition, source matches regex, with the rule above.
+3. Add a channel named "AI assistants". Condition, source matches regex, with the rule above. When the operator needs a full match, put `.*` before and after each host, or choose the partial match option.
 4. Drag it above Referral. The first matching channel wins, so below Referral it catches nothing.
 5. Open Traffic acquisition, choose the new group, and check that at least one known source landed in it.
 6. A custom channel group also applies to past data in reports, so last month is available at once.
