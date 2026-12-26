@@ -7,7 +7,7 @@ metadata:
 
 # Entity building
 
-Engines answer about things, not strings. When a brand is described the same way on its site, its profiles and other people's pages, engines have one clear story to repeat. When descriptions disagree, the brand gets skipped or described wrongly.
+When a brand is described the same way on its site, its profiles and other people's pages, there is one clear story to repeat, for people and for software. When descriptions disagree, wrong answers become easier to find. How much agreement moves an AI answer has not been measured in public, so step 9 checks it on your own brand.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -87,7 +87,9 @@ No "leading", "innovative" or "solutions". They fit everyone, so they identify n
 | Others' pages | Partners, investors, event speaker pages, press, podcasts |
 | People | LinkedIn pages of founders and authors |
 
-Search the name, each old name, the phone number in quotes and the old address in quotes. Leftovers turn up under numbers more often than names.
+Search the name, each old name, the phone number in quotes and the old address in quotes. In our work, leftovers turn up under numbers more often than names.
+
+For what to read on each surface, use `references/surface-checks.md`. It has 43 numbered lines for the sentence, the site, maps, profiles, people and shared data, each with the fault and the fix.
 
 ## Step 3. Find every mismatch
 
@@ -100,7 +102,7 @@ Put the owner's facts in the row named "approved", then one row per surface as i
 
 | Difference | Priority |
 |---|---|
-| Wrong category or audience on a large profile | First. It shapes the answers |
+| Wrong category or audience on a large profile | First. Assistants often quote or repeat such pages |
 | Old name still live as the main name | First |
 | Wrong phone or address | First for local business |
 | Old description on a small directory | Later, in one batch |
@@ -109,7 +111,7 @@ Put the owner's facts in the row named "approved", then one row per surface as i
 
 ## Step 4. Build the about page
 
-The page an engine should be able to rely on for facts. In this order.
+The page anyone should be able to rely on for facts. In this order.
 
 1. The positioning sentence, word for word, as the first line.
 2. What it does, in three to five plain lines.
@@ -163,6 +165,10 @@ Choose three to five terms where the brand says something others do not.
 
 One page owns each definition, two sentences first and an example after. Other pages use the same core claim in varied wording, and link to it.
 
+## Step 9. See whether it worked
+
+Log lines W1 to W5 of `references/hard-cases.md` before the first change and again a month or more later. The same file covers a new name, a shared name, facts in conflict and the five questions to answer before anyone adds a Wikidata item.
+
 ## Score the entity
 
 | Category | Points | Full marks |
@@ -197,7 +203,8 @@ Pass is 75, with an approved sentence. Without approval the job is a proposal, w
 ## Done when
 
 - The sentence was approved in words, not by silence.
-- Every surface found has a row, with who can change it.
+- Every surface found has a row, with who can change it, and its lines in `references/surface-checks.md` are marked.
+- The before state of lines W1 to W5 is saved.
 - Every difference has a fix, and the ones the person applied were opened again and read.
 - Profiles still waiting are listed with the holder of the login.
 
