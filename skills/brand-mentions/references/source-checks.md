@@ -23,9 +23,9 @@ Use the first group on every mention you log. Use the other groups when you deci
 | R1 | The profile is claimed, by a company account | Claimed by a person who left | Recover it through the site |
 | R2 | It sits in the category engines cite | A side category with no readers | Ask for a change, with reasons |
 | R3 | The newest review is recent, ideally within three months | Last one two years ago | Ask every recent customer |
-| R4 | The site's rules on asking are known | The same request goes to all sites | Some sites do not want reviews to be asked for at all. Read the rules first |
-| R5 | No reward depends on what is said | "A gift card for five stars" | Stop it. Where a site allows a thank you, it must be the same for every review and disclosed |
-| R6 | All customers are asked | Unhappy ones are sent to a private form first | Stop. This is called review gating, and major platforms forbid it |
+| R4 | The site's rules on asking are known | The same request goes to all sites | Some sites, Yelp among them, do not want reviews to be asked for at all. Read the rules first |
+| R5 | No reward depends on what is said | "A gift card for five stars" | Stop it. Google allows no reward at all. Where another site allows a thank you, it must not depend on what is said, and it is disclosed |
+| R6 | All customers are asked | Unhappy ones are sent to a private form first | Stop. This is called review gating, and Google's policy forbids it |
 | R7 | Replies answer the point that was made | "Thanks for your feedback" 30 times | Write to the case |
 | R8 | A false review is reported by the site's own route | A public quarrel | Report with proof, reply once, calmly |
 

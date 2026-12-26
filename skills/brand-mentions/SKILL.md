@@ -1,6 +1,6 @@
 ---
 name: brand-mentions
-description: Earn the third party mentions, reviews, press quotes and community answers that AI engines rely on when deciding which brands to recommend, with a mention audit against cited competitors, a monthly plan, outreach drafts and review prompts that bring out specific language. Use when asked how to get mentioned by ChatGPT or Perplexity, build AI search authority off site, get more brand mentions, earn press for AI visibility, use Reddit or YouTube for GEO, get reviews that help AI answers, or why competitors are recommended by AI and we are not. Also use when someone plans fake or extra Reddit accounts, seeded reviews or other planted mentions, so they get one warning and a real plan instead.
+description: Earn the third party mentions, reviews, press quotes and community answers that AI engines may cite when they recommend brands, with a mention audit against cited competitors, a monthly plan, outreach drafts and honest review requests. Use when asked how to get mentioned by ChatGPT or Perplexity, build AI search authority off site, get more brand mentions, earn press for AI visibility, use Reddit or YouTube for GEO, get reviews that help AI answers, or why competitors are recommended by AI and we are not. Also use when someone plans fake or extra Reddit accounts, seeded reviews or other planted mentions, so they get one warning and a real plan instead.
 metadata:
   version: 2.0.0
 ---
@@ -25,10 +25,10 @@ Ask an assistant to recommend a brand and open its sources. In our experience ma
 **Never**
 - Post, pitch or review on the person's behalf.
 - Write a review for a customer to paste.
-- Offer a reward for a positive review, or ask only happy customers.
+- Offer a reward for a review where the platform bans it, as Google does. Never tie a reward to what is said, and never ask only happy customers.
 - Invent a statistic, a quote or an expert.
 
-**When someone plans fake accounts or seeded reviews.** Say it once. Fake reviews and sock puppet accounts break platform rules, can get the brand's name banned from a community, and are illegal in several places, for example under the United States FTC rule on fake reviews in force since October 2024. Moderators look for them. Say the decision is theirs. Then give the real plan below.
+**When someone plans fake accounts or seeded reviews.** Say it once. Fake reviews and sock puppet accounts break platform rules, can get the brand's name banned from a community, and can break the law. In the United States the FTC has a rule on fake reviews, explained in [its questions and answers](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers). This is not legal advice, so other countries and hard cases go to a lawyer. Moderators look for them. Say the decision is theirs. Then give the real plan below.
 
 ## Know the case first
 
@@ -117,12 +117,15 @@ Before a place goes on the plan, run its group in `references/source-checks.md`.
 | Who | Every recent customer, not only the happy ones |
 | When | Once they have the result, often two to three weeks after |
 | Where | The one or two platforms engines cite in this category |
-| Ask about | What they needed, what changed, where they are |
+| Ask for | An honest review and nothing more. [Google's policy](https://support.google.com/contributionpolicy/answer/7400114) does not allow a request for particular content |
+| Platform rules | Read them first. Google allows no reward of any kind and no picking of happy customers. [Yelp](https://www.yelp-support.com/article/Don-t-Ask-for-Reviews?l=en_US) asks firms not to request reviews at all. Both read on 26 December 2026 |
 | How often | A steady few each week. Forty in one day looks bought, and may be removed |
 | Reply | To all, within a few days. Short, specific, no template |
 | Negative ones | Thank, say what happened, say what changed, move details to private |
 
-A specific review describes a use case, which a reader can match to their own question. Star counts cannot do that. Whether engines do the same is a fair guess, not a known fact.
+A specific review describes a use case, which a reader can match to their own question. Star counts cannot do that. Whether engines do the same is a fair guess, not a known fact. The honest way to more specific words is in your own reply, which can name the job that was done.
+
+Google's guide to AI features says that chasing inauthentic mentions is not as helpful as it might seem. That is one more reason to earn them.
 
 ## Step 6. Communities
 
@@ -215,11 +218,11 @@ Give every part on a first answer, even with no data yet. Use placeholders and s
 
 ## Illustration
 
-*Oatly, using common knowledge only. No search was run.*
+*Millfield Oat, an invented oat drink maker. No search was run.*
 
-- **Case.** Consumer brand in a category many people first met in coffee shops.
-- **Lesson to borrow.** Baristas were the independent voice. A café menu that names the brand is a mention on somebody else's surface, seen at the moment of choice.
-- **For a small oat drink maker.** The gap list would hold local café menus, barista forums, recipe blogs and "best milk alternative for coffee" lists.
+- **Case.** Consumer brand in a category that many people first meet in coffee shops.
+- **Where the independent voice is.** Baristas. A café menu that names the brand is a mention on somebody else's surface, seen at the moment of choice.
+- **Gap list.** It would hold local café menus, barista forums, recipe blogs and "best milk alternative for coffee" lists.
 - **First three actions.** Ask ten cafés that already pour it to name it on their online menu. Send samples to two home barista channels, with no conditions. Answer one forum question on why some oat drinks split in coffee, as a named person from the company.
 - **Not in the plan.** Twenty accounts asking where to buy it.
 

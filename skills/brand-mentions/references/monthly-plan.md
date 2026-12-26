@@ -4,7 +4,7 @@
 |---|---|---|
 | 1 | Publish one or two answer pages that repeat the positioning sentence and a core stat | Pages live, author bio and FAQ use the same wording |
 | 1 | Pick the three sites to win this month from the gap list | Entry condition written for each |
-| 2 | Ask recent customers for reviews about the result and use case, reply to all new reviews | Requests sent by the person, every review answered |
+| 2 | Ask all recent customers for an honest review where the platform allows asking, reply to all new reviews | Requests sent by the person, every review answered |
 | 2 | Correct one page that describes the brand wrongly | Request sent, date noted |
 | 3 | Answer two or three real community questions in full, as a named person | Answers posted by the person, connection disclosed |
 | 3 | Offer one expert answer to a journalist, host or newsletter | Pitch sent, follow up date set |
@@ -72,7 +72,9 @@ Two honest partners listing each other is normal. A network of pages made only t
 
 ### Review request
 
-"Thanks for working with us on [project]. If you have two minutes, a review would help others like you, whatever you thought of it. It is most useful if you mention what you needed, where you are, and what changed afterwards. [link]"
+"Thanks for working with us on [project]. If you have two minutes, an honest review would help others like you, whatever you thought of it. [link]"
+
+Keep it this plain for Google, which does not allow a request for particular content. Do not send it for Yelp.
 
 ### Reply to a negative review
 

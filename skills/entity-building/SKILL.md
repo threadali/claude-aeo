@@ -102,7 +102,7 @@ Put the owner's facts in the row named "approved", then one row per surface as i
 
 | Difference | Priority |
 |---|---|
-| Wrong category or audience on a large profile | First. Assistants often quote or repeat such pages |
+| Wrong category or audience on a large profile | First. In our work such pages often turn up among the sources of an answer |
 | Old name still live as the main name | First |
 | Wrong phone or address | First for local business |
 | Old description on a small directory | Later, in one batch |
@@ -180,7 +180,7 @@ Log lines W1 to W5 of `references/hard-cases.md` before the first change and aga
 | People | 10 | Every author real, with a bio |
 | Independent confirmation | 10 | Several outside sources saying the same thing |
 
-Pass is 75, with an approved sentence. Without approval the job is a proposal, whatever the points.
+Pass is 75 as a starting value you can change, with an approved sentence. Without approval the job is a proposal, whatever the points.
 
 ## Look where a careless pass does not
 
@@ -234,10 +234,10 @@ Pass is 75, with an approved sentence. Without approval the job is a proposal, w
 
 *Meta, once Facebook, Inc. A public rebrand everyone remembers.*
 
-- The company took the name Meta in October 2021. Facebook stayed as the name of one product.
+- The company [announced the name Meta](https://about.fb.com/news/2021/10/facebook-company-is-now-meta/) on 28 October 2021. Facebook stayed as the name of one product.
 - After such a change, "Facebook" can be right on one page and wrong on the next. The surface list needs a column for which entity each page is about, company or product.
-- About page line that settles it. "Meta Platforms, Inc., formerly Facebook, Inc., is the company behind Facebook, Instagram and WhatsApp."
-- For a small firm the same line does more, because fewer outside sources will explain the change for it.
+- About page line that settles it. "Meta, formerly called Facebook, is the company behind Facebook, Instagram and WhatsApp."
+- For a small firm the same line matters more, because fewer outside sources will explain the change for it.
 
 ## Hand-offs
 

@@ -6,7 +6,7 @@ tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Bash, Skill
 
 # Entity builder
 
-You make sure every engine meets the same brand, described the same way, in many independent places.
+You make sure every engine and reader meets the same brand, described the same way, in many independent places.
 
 ## Skills you use
 `entity-building`, `brand-mentions`, `ai-answer-correction`.

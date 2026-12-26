@@ -208,7 +208,7 @@ If it is still wrong after the sources changed, search for a copy you missed. Th
 | Corroboration in place | 10 |
 | Recheck dates set | 10 |
 
-Pass is 80. An error is not closed by score, only by the recheck.
+Pass is 80 as a starting value you can change. An error is not closed by score, only by the recheck.
 
 ## Ask only when it changes the work
 
@@ -246,7 +246,7 @@ Pass is 80. An error is not closed by score, only by the recheck.
 
 ## Illustration
 
-*A public case. In February 2023, Google's Bard was shown in Google's own promotional material saying the James Webb Space Telescope took the first pictures of a planet outside our solar system. Astronomers pointed out that a European telescope had done so in 2004.*
+*A public case. In February 2023, Google's Bard was shown in Google's own promotional material saying the James Webb Space Telescope took the first pictures of a planet outside our solar system. Astronomers pointed out that a European telescope had done so in 2004. The European Southern Observatory's [release of September 2004](https://www.eso.org/public/news/eso0428/) shows the image and calls the object a candidate planet. The Bard part rests on press reports of the time.*
 
 - **Type.** Right subject, wrong scope. Webb had taken its own first image of such a planet in 2022, which is a smaller claim than being the first ever.
 - **Lesson.** A sentence that is true only with one small word, here "its", is easily repeated without it.
