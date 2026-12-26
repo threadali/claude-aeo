@@ -247,8 +247,8 @@ Pass is 80. An error is not closed by score, only by the recheck.
 
 *A public case. In February 2023, Google's Bard was shown in Google's own promotional material saying the James Webb Space Telescope took the first pictures of a planet outside our solar system. Astronomers pointed out that a European telescope had done so in 2004.*
 
-- **Type.** Right subject, wrong scope. Webb had taken its own first image of such a planet, and the word "its" got lost.
-- **Lesson.** A sentence that needs one small word to be true will be repeated without it.
+- **Type.** Right subject, wrong scope. Webb had taken its own first image of such a planet in 2022, which is a smaller claim than being the first ever.
+- **Lesson.** A sentence that is true only with one small word, here "its", is easily repeated without it.
 - **Fix for a brand.** Not "our first carbon neutral factory" but "[Brand]'s first carbon neutral factory opened in [year]. Other makers had them earlier." The scope survives being cut.
 
 ## Hand-offs
