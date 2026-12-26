@@ -7,7 +7,7 @@ metadata:
 
 # Featured snippets
 
-The featured snippet is the oldest answer box, and the habits that win it are the habits that get a passage quoted by AI engines. Google lifts one short passage from a page that already ranks well. So this is format work on one section, never a rewrite of the page.
+A featured snippet is a short passage that Google shows above the normal results, taken from a page it already ranks. A clear block written for it may also be easier for AI engines to quote, which is a fair guess and not a proven link. So this is format work on one section, never a rewrite of the page.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -77,9 +77,11 @@ Write down each line. "Not checked" is a valid entry.
 - Whether the image comes from the same page.
 - People also ask lines below it. Open two, since more load.
 - Whether an AI Overview, shopping box or map sits above, and whether it cites us.
-- Repeat on another day. Snippets rotate.
+- Repeat on another day. Snippets can change hands.
 
-Then open the holder's page and find why it won.
+Lines R1 to R9 in `references/shape-checks.md` catch the usual reading mistakes, such as taking a panel for a snippet or editing a page that is not the one that ranks.
+
+Then open the holder's page and look for what may explain it.
 
 | Look at | Notes |
 |---|---|
@@ -97,7 +99,7 @@ Then open the holder's page and find why it won.
 | One thing against another, prices, sizes | Small table | Real HTML table, header row, two to four columns, short cells |
 | How much, how long | Paragraph with the range first, then a table when there are cases | Unit, place and date |
 
-A live snippet is the best guide. Google has already shown what it accepts for that query, so stay close to its shape and length.
+A live snippet is the best guide we have. It shows what Google accepts for that query today, so stay close to its shape and length. Then run the lines for that shape in `references/shape-checks.md`, P for a paragraph, S for steps, L for a list and T for a table.
 
 ## Step 4. Find the gap on our page
 
@@ -141,7 +143,7 @@ A live snippet is the best guide. Google has already shown what it accepts for t
 
 ## Step 7. Spoken answers
 
-A voice assistant reads one answer aloud, so the paragraph is the shape that matters.
+A voice assistant usually reads one answer aloud, so we write a paragraph for it. Where that answer comes from differs by assistant and is not always shown.
 - Sayable in one breath, ideally under about 30 words for the first sentence.
 - No brackets, symbols or lists inside it.
 - Units written the way people say them.
@@ -153,7 +155,7 @@ A voice assistant reads one answer aloud, so the paragraph is the shape that mat
 - Mark the section "do not edit without checking" in the page notes.
 - When facts change, change the figure only, and keep the shape and length.
 - Keep the heading and its `id`.
-- When it is lost, compare with the new holder first. Restore only if our own edit came just before the loss.
+- When it is lost, work through lines V1 to V7 in `references/shape-checks.md`. Restore only if our own edit came just before the loss.
 
 ## Score the block
 
@@ -186,7 +188,7 @@ Pass is 80. With the live result not checked, "right shape" earns 15 at most.
 - The live result is recorded with date and place, or marked not checked.
 - One section changed, and the rest of the page is identical.
 - The block passes the checks and scores 80 or more.
-- The old section is saved for a rollback.
+- Lines Z1 to Z6 of `references/shape-checks.md` passed, with the old section saved for a rollback.
 - Recheck days are set.
 
 ## Recheck
