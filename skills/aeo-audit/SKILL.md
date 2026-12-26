@@ -2,34 +2,222 @@
 name: aeo-audit
 description: Audit a whole site for answer engine optimization and AI search readiness, scoring access, answer structure, evidence, entity clarity, off site reputation and measurement, then rank every fix by impact and effort. Use when asked for an AEO audit, GEO audit, AI SEO audit, LLM SEO audit, AI search audit or AI visibility audit, why a brand is not cited by ChatGPT, Perplexity, Claude, Gemini or Google AI Overviews, how ready a site is for AI answers, or where to start with answer engine optimization.
 metadata:
-  version: 1.0.1
+  version: 2.0.0
 ---
 
 # AEO audit
 
-An answer engine cites a passage, not a page. It needs to reach the page, find a clean answer, trust the source and recognise the brand. The audit checks those four things in that order, because a later fix is wasted while an earlier one fails.
+An answer engine cites a passage, not a page. It has to reach the page, find a clean answer, trust the source and recognise the brand. The audit checks those in that order, because a later fix is wasted while an earlier one fails.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## Inputs
-The domain, the business in one line, and five to twenty questions a buyer would ask an assistant. Search Console and analytics access help. With no question list, draft one from the home page and services pages and say it is a draft.
+## Ground rules
 
-## Six areas, in order
-1. **Access.** Run `ai-crawler-access`. Any search agent blocked or any key page served only by JavaScript is a critical finding.
-2. **Organic floor.** Answer engines mostly pull from pages that already rank or are at least indexed. Pages for the target questions that are not indexed, or rank nowhere, need SEO work before AEO work.
-3. **Answer structure.** Sample the five pages that should answer the target questions. Check that the first sentence answers, headings are questions in the buyer's words, each section stands alone, and there is an FAQ block. Score each page with the checklist in `references/checklist.md`.
-4. **Evidence.** Count the specific claims, original numbers, named sources, dates and named authors on those pages. A page made of general advice has nothing to cite.
-5. **Entity and reputation.** Is the brand described the same way on the site, its profiles and third party pages? Does it have consistent organisation details, `sameAs` links and real reviews? Hand depth to `entity-building` and `brand-mentions`.
-6. **Measurement.** Is there a baseline of answers across engines and an AI referral segment in analytics? If not, set one up with `ai-visibility-baseline`.
+**Go ahead without asking**
+- Read every public page, header, robots.txt, sitemap and profile of the brand.
+- Search the brand and the questions on the open web.
+- Draft rewrites, markup and requests as part of the fix list.
 
-## Scoring
-Each area scores 0 to 5 with the reason. The weakest area caps the result, so report it first. Each finding gets impact (high, medium, low), effort (hours, days, weeks) and an owner type (developer, writer, marketer).
+**Ask first**
+- Changing anything on the site, a profile or a listing.
+- Contacting a customer, a publisher or a directory.
+- Deleting or merging pages. Prefer an update or a redirect, and name what would be lost.
 
-## Output format
-A one paragraph verdict with the weakest area named. Then the score table. Then the fix list sorted by impact over effort, with the skill that handles each fix. End with what was not checked.
+**Never**
+- Promise citations or a share of answers. Engines change their answers run to run.
+- Invent an AI answer, a review, a statistic, an award or a year in business.
+- Report from a word count or a heading alone. Read the passage, then quote it with its address.
+- Blend "not checked" into a score. An area nobody could check has no score.
 
-## Rules that matter
-- Never promise citations or a share of answers. Engines change their answers run to run.
-- Evidence beats opinion. Quote the robots.txt line, the heading, the missing claim.
-- A finding is specific and checkable. "Improve content" is not a finding.
-- Risky tactics such as fake reviews or planted forum posts get one plain warning. The client decides.
+Risky tactics such as fake reviews or planted forum posts get one plain warning. The client decides.
+
+## Know the case first
+
+Write one line on what the business is before checking anything. It decides which pages, proof and profiles count.
+
+| Case | Pages to sample | Proof that counts | Profiles that count |
+|---|---|---|---|
+| Local or service area business | Main service, prices, area page, one problem page, about | Jobs done, local prices, response times, licences the public can look up | Google Business Profile, Bing Places, Apple Maps, trade registers |
+| SaaS or software | Pricing, main use case, one comparison, one integration, one help page | Product limits, benchmarks with a method, changelog dates | Review sites, app marketplaces, documentation, LinkedIn |
+| Shop or brand | Top category, two products, one buying guide, returns policy | Measured specs, test results, return reasons | Marketplaces, review sites, retailer pages |
+| Publisher | Two evergreen guides, one news page, one author page, about | Named authors, methods, original reporting | Author profiles, press databases |
+| Regulated advice (health, money, law) | Two advice pages, one author page, about, complaints or licence page | Qualified reviewer, primary sources, review dates | Regulator registers |
+| Marketplace or multi brand group | One page per brand plus the group page | Who owns what, stated plainly | Each brand's own set, never mixed |
+
+## Inputs and where facts come from
+
+| Input | Needed | What it adds | When missing |
+|---|---|---|---|
+| Domain and the business in one line | Yes | Scope | Draft the line from the home page and mark it a draft |
+| Five to twenty buyer questions | Yes | What the audit is measured against | Draft from the menu, prices and FAQ, and say it is a draft |
+| Page source of the sampled pages | Yes | Measured facts | Ask for saved pages. Without them write "skipped: no page source" |
+| Search Console | Helps | Real queries, positions, indexing | "skipped: no Search Console" and use live searches |
+| Bing Webmaster Tools | Helps | The index several assistants read | "skipped: no Bing access" |
+| Analytics | Helps | AI referral visits and what they do | "skipped: no analytics" |
+| An answer log from `ai-visibility-baseline` | Helps | What engines say today | "skipped: no baseline", and area six cannot pass |
+
+Facts about the business come from the owner first, then the owner's documents, then the site, then official registers, then third party pages. When two disagree, for example two founding years, list both with their addresses and ask. Never pick one.
+
+## Step 1. Set the scope
+
+1. List the target questions and tag each as problem, options, comparison or decision.
+2. Match each question to the one page that should answer it. "No page" is a finding, not a blank.
+3. Pick five pages to score in full. Take the pages behind the most valuable questions, and never five from one template.
+4. Read the header, footer, about page, contact page and one author page as well. They carry the entity facts.
+5. Save raw HTML for each page, and the HTML after scripts for at least one page per template.
+
+## Step 2. Measure
+
+```
+python "${CLAUDE_SKILL_DIR}/scripts/page_facts.py" page.html
+python "${CLAUDE_SKILL_DIR}/scripts/page_facts.py" raw.html rendered.html --against
+```
+
+The script gives titles, headings, first sentences, section lengths, dates, authors, markup types and suspect phrases. It cannot tell whether an answer is right, clear or useful. Read every first sentence against its heading yourself, then every section it flags, then at least one section it did not flag.
+
+## Step 3. Score the six areas
+
+Work in this order. The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. The page score is in `references/checklist.md`.
+
+| Area | Points | Where the points come from |
+|---|---|---|
+| 1. Access | 20 | The five gates of `ai-crawler-access` |
+| 2. Organic floor | 10 | Target pages indexed 4, ranking anywhere for their question 4, no two pages fighting for one question 2 |
+| 3. Answer structure | 25 | Average page checklist score out of 10, times 2.5 |
+| 4. Evidence | 20 | Specific claims 6, original information 6, sources and dates 4, named people 4 |
+| 5. Entity and reputation | 15 | One description everywhere 5, details and profiles linked 4, independent mentions and real reviews 6 |
+| 6. Measurement | 10 | Baseline across engines 5, AI referral segment 3, a repeat date in the diary 2 |
+
+**What each share of an area's points means**
+
+| Share | Means |
+|---|---|
+| 90 to 100 percent | Every check passes, with evidence |
+| 70 to 89 percent | Small faults that do not stop a citation |
+| 40 to 69 percent | Works on some pages or some profiles only |
+| 1 to 39 percent | Mostly failing |
+| 0 | Failing everywhere, or a critical fault |
+
+**Gates that cap the total**
+
+| Condition | The total cannot pass |
+|---|---|
+| A search agent is blocked on key pages, or key answers need JavaScript | 40 |
+| Most target pages are not indexed | 50 |
+| Any invented review, author, credential or statistic is live on the site | 50 |
+| AI answers describe the brand wrongly and the site itself is the source | 65 |
+
+**Reading the total**
+
+| Total | Verdict | What to do next |
+|---|---|---|
+| 85 to 100 | Ready | Spend on mentions, original data and tracking |
+| 70 to 84 | Pass, with gaps | Fix the listed sections, then track |
+| 50 to 69 | Not ready | Fix the weakest area before writing anything new |
+| Under 50 | Blocked | Access, indexing or honesty first. Pause content |
+
+The pass line is 70 with no cap in force. The weakest area is reported first, because it holds the rest back. When an area was not checked, score out of the points that were, and print both numbers, such as "52 of 90, measurement not checked".
+
+## Step 4. Look where a careless pass does not
+
+- Accordions, tabs and "read more" blocks. The best answer on the page is often folded away.
+- Meta descriptions, schema descriptions and image alt text, which keep old facts long after the page is fixed.
+- Old press releases, PDF brochures and `/old` or dated pages that still load.
+- Help centre, status page and community on another subdomain. Assistants read these, and marketing rarely does.
+- App store and marketplace descriptions written at launch and never touched.
+- Author pages that lead to a 404 or to "admin".
+- Text inside images, such as price lists and comparison charts.
+- Translated pages that carry last year's price.
+- The footer. It repeats on every page, so one wrong line there is the most repeated claim on the site.
+- The 404 page and thank you pages, when they are indexed.
+
+## Step 5. Turn findings into fixes
+
+Every finding needs five things. The exact text or header, its address, why an engine would stumble on it, the fix, and the skill that does it.
+
+**Rank by impact over effort**
+
+| | Hours | Days | Weeks |
+|---|---|---|---|
+| **High impact.** Opens a gate, or fixes a decision stage page | Do now | Do now | Plan and start |
+| **Medium impact.** Improves pages that already rank | Do now | Next | Later |
+| **Low impact.** Tidies, no page depends on it | Batch | Later | Drop, and say so |
+
+Impact is high when the fix lifts a cap, touches a question close to a sale, or repairs a fact that is wrong in AI answers. It is low when nobody asks the question or the page already passes.
+
+**Usual order, quickest first**
+1. Minutes. robots.txt line, stray `nosnippet`, wrong fact in the footer, missing author name, updated date shown.
+2. Hours. Opening answers on the five pages, label headings turned into questions, profile descriptions aligned, AI referral segment.
+3. Days. Section rewrites, comparison page, FAQ blocks, linked markup, correction requests.
+4. Weeks. Server rendering, a data study, reviews and mentions.
+5. Needs approval. Deleting or merging pages, naming customers, changing the brand description, contact with third parties.
+
+## Ask only when it changes the work
+
+Ask once, together, with a recommended answer first.
+
+- "Which description of the company is right?" Only when pages disagree. Recommend the newest one the owner wrote.
+- "Which questions bring in the best customers?" Recommend the decision stage ones. Assume that if there is no reply.
+- "Can we publish numbers from your own records?" Recommend yes, with names removed.
+- "Is AI training on your content acceptable?" Recommend leaving today's setting.
+
+## Done when
+
+- All six areas have a score or a "not checked" with a reason.
+- Five pages were read in full, and each has a checklist score with failing lines quoted.
+- Every finding carries an exact quote and an address, and appears once.
+- Every fix names an owner type (developer, writer, marketer or owner), an effort and a skill.
+- The three highest impact findings were opened again and still hold.
+- After fixes go live, steps 2 and 3 are run again on the same five pages, and both scores are shown side by side.
+
+## Write up
+
+**1. Verdict (one paragraph).** The weakest area, what it stops, and the first fix.
+
+**2. Score sheet (table)**
+
+| Area | Score | Out of | Main reason | Cap |
+|---|---|---|---|---|
+
+**3. Page scores (table)**
+
+| Page | Question it should answer | Score out of 10 | Failing checks | First fix |
+|---|---|---|---|---|
+
+**4. Findings (short bullets, grouped by area, worst first).** Exact quote, address, why it matters, fix. No table, no repeats. Refer back instead of restating.
+
+**5. Fix list (table)**
+
+| No. | Fix | Area | Impact | Effort | Owner | Skill | Expected effect |
+|---|---|---|---|---|---|---|---|
+
+Write the expected effect as what becomes possible, such as "PerplexityBot can read the pricing page", never as a promised citation.
+
+**6. Still open (bullets).** What was not checked, why, and what the person needs to do.
+
+**Short version for a client.** Five bullets. Where you stand, the one thing holding you back, what we fix first, what we need from you, when we look again.
+
+## Illustration
+
+*Dyson, used only because everyone knows the products. The findings are invented to show the format. They are not observations about Dyson's site.*
+
+- **Case.** Shop and brand. **Question.** "Is a cordless vacuum strong enough for a house with two dogs".
+- **Finding, answer structure.** "Engineered to go further" sits under the H2 "Performance" on the product page. The heading is a label and the sentence answers nothing. Fix. Heading "Can a cordless vacuum pick up dog hair from carpet?", then a two sentence answer naming the head to use and the run time on that setting. Skill `answer-block-rewrite`.
+- **Finding, evidence.** The run time appears with no test conditions. Fix. State the mode, the head and the floor type beside the number.
+- **Score sheet row.** Answer structure, 12 of 25 (illustrative), label headings on four of five pages, no cap.
+- **Fix list row.** Rewrite three opening answers, high impact, hours, writer, `answer-block-rewrite`. Expected effect, each section can be quoted alone.
+
+## Hand-offs
+
+| Finding | Next skill | Give it |
+|---|---|---|
+| Any access gate fails | `ai-crawler-access` | Domain and key pages |
+| No question list, or a drafted one | `question-research` | The draft list |
+| Questions exist, no order | `answer-gap-grading` | The list and the answer log |
+| Page scores 6 to 8 | `answer-block-rewrite` | The page and its failing checks |
+| Page scores 0 to 5, or no page exists | `fan-out-map`, then `answer-first-writing` | The question, persona and stage |
+| No original information | `information-gain` | The list of records the business keeps |
+| Brand described differently in places | `entity-building` | Every variant with its address |
+| Absent from cited third party pages | `brand-mentions` | The cited domains |
+| AI says something false | `ai-answer-correction` | The exact claim, engine and date |
+| No baseline | `ai-visibility-baseline` | The question list |
