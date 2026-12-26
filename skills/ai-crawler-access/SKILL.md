@@ -7,7 +7,7 @@ metadata:
 
 # AI crawler access
 
-No page gets cited if the engine cannot fetch it. This is gate zero, so it runs before any content work and its result goes first in every report. The check follows one request from the crawler to the quote. Is the agent allowed, does the edge let it in, does the HTML hold the answer, may the text be quoted, and is the page in the index the engine reads.
+An engine that searches cannot link to a page it may not fetch or index. OpenAI, Anthropic and Google each say so on their own help pages, listed in `references/agents.md`. This is gate zero, so it runs before any content work and its result goes first in every report. The check follows one request from the crawler to the quote. Is the agent allowed, does the edge let it in, does the HTML hold the answer, may the text be quoted, and is the page in the index the engine reads.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -68,7 +68,7 @@ Then read the file yourself, line by line, and tick each check.
 | No. | Check | Good | Fault | Fix |
 |---|---|---|---|---|
 | R1 | File loads | Status 200, plain text | HTML, a challenge page or a login page comes back | Serve a real text file at the root |
-| R2 | Server errors | None | A 5xx on robots.txt. Crawlers may treat the whole site as blocked (RFC 9309) | Fix the server error before anything else |
+| R2 | Server errors | None | A 5xx on robots.txt. RFC 9309 tells crawlers to treat the whole site as blocked. Google stops crawling for the first 12 hours, then works from its last good copy for up to 30 days | Fix the server error before anything else |
 | R3 | One file per host | Each subdomain has its own | Rules on `www` assumed to cover `docs` or `blog` | Check every host that holds answers |
 | R4 | Search and user agents | Allowed on every key page | Named and blocked, or caught by `*` | Give them their own allowed group |
 | R5 | Groups that name an agent | Repeat the private paths | The agent's own group forgets `/admin/`, because a named group replaces `*` | Repeat every private path in that group |
@@ -78,7 +78,7 @@ Then read the file yourself, line by line, and tick each check.
 | R9 | Blocked and noindexed together | Never both | A crawler that may not fetch the page never sees its noindex | Pick one |
 | R10 | Sitemap line | Absolute address that returns 200 | Missing, relative or 404 | Add it |
 | R11 | Size | Under 500 KiB | Longer. Crawlers may ignore the rest | Trim it |
-| R12 | Vendor names | Match the vendor pages today | Only retired names are listed, such as Anthropic-AI or Claude-Web | Update from `references/agents.md` |
+| R12 | Vendor names | Match the vendor pages today | Only names the vendor's page no longer lists, such as Anthropic-AI or Claude-Web | Update from `references/agents.md` |
 
 Lines R13 to R23 in `references/deep-checks.md` cover what the file alone does not show, such as a different file for different visitors. Run them when the site has a CDN, a security plugin, several languages or several hosts.
 
@@ -98,21 +98,21 @@ Every agent does one of four jobs. The table of names is in `references/agents.m
 
 | Job | What a block costs | Default on public marketing content |
 |---|---|---|
-| Search index for answers | The engine cannot find or cite the page | Allow |
+| Search index for answers | The vendor says the page will not show, or may show less, in its search answers | Allow |
 | Fetch because a person asked | The assistant cannot open a page its user names | Allow |
-| Model training | The content stays out of future training runs. Live citations are not affected | Owner's choice |
+| Model training | The content stays out of future training runs. OpenAI and Anthropic run separate agents for search, each with its own setting | Owner's choice |
 | Control token (`Google-Extended`, `Applebot-Extended`) | No separate crawler exists. The token limits how content already fetched is used | Owner's choice |
 
 **Decide the training policy**
 
 | Condition | Recommend |
 |---|---|
-| The business sells what it does, and the content is marketing | Allow training. Being known to the model helps when no search runs |
+| The business sells what it does, and the content is marketing | Allow training. A model can only know the brand without a search if it learned about it, though no vendor promises that it will |
 | The content is the product (journalism, courses, paid data) | Block training, allow search, take legal advice on licensing |
 | The owner has no view | Leave it as it is today, record "undecided" and move on |
 | The owner wants out of training but still wants citations | Block the training agents and tokens, allow search and user agents |
 
-Two facts to say out loud. robots.txt is a request, not a lock. Some vendors state that fetches made because a person asked may not follow it, so a real lock needs the firewall or a login.
+Two facts to say out loud. robots.txt is a request, not a lock. OpenAI, Perplexity, Amazon and Meta state that fetches made because a person asked may not follow it, so a real lock needs the firewall or a login.
 
 ## Step 3. Test the edge
 
@@ -127,10 +127,10 @@ Run it on two or three key pages. The page's own answer sentence goes in `--must
 | 200 with the key text for every agent | The user agent rule is open | Pass, with the IP caveat below |
 | 401 or 403 for AI agents only | A bot rule refuses them | Find the rule in the firewall log, then draft an allow entry |
 | 429 on the first request | Rate rule set too tight for bots | Raise the limit for verified agents |
-| 200 with a challenge page | Soft block | Same as 403. Challenge pages never get cited |
+| 200 with a challenge page | Soft block | Same as 403. The agent reads the challenge and not your page |
 | 200 with far less text than the browser got | Different content by agent, or a consent wall | Compare the two bodies and remove the difference |
-| 301 or 302 to a country or language page | Location routing | Crawlers often come from the United States. Make sure that route still reaches the answer |
-| 5xx or a timeout | Server strain or a slow render | Fix speed first. Fetchers acting for a waiting person give up early |
+| 301 or 302 to a country or language page | Location routing | Look up in the log where the crawler's addresses are. Make sure that route still reaches the answer |
+| 5xx or a timeout | Server strain or a slow render | Fix speed first. A fetch made while a person waits has little time, though vendors do not publish the limit |
 | All agents fail, the browser passes | A blanket "block AI bots" switch | Look for it in the CDN dashboard |
 
 **The IP caveat.** Your request copies the agent's name, not its address. A careful firewall refuses a fake GPTBot and admits the real one. So a fail means "confirm in the log", not "blocked". Vendors publish IP lists or support reverse DNS, listed in `references/agents.md`.
@@ -143,7 +143,7 @@ If you cannot send requests, give the person the command, and write "not checked
 
 ## Step 4. Check what the agent receives
 
-Most AI fetchers read the HTML the server sends and do not run scripts. Save the raw response with `curl`, save the page after scripts from the browser's inspector, and compare.
+Do not count on scripts being run. Anthropic says its web fetch tool does not support pages rendered with JavaScript, Google does render pages, Apple says Applebot may, and the other vendors we checked do not say. So the raw HTML is the safe test. Save the raw response with `curl`, save the page after scripts from the browser's inspector, and compare.
 
 ```
 python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" raw.html rendered.html --against
@@ -155,8 +155,8 @@ python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" raw.html rendere
 | H2 | Every H2 and the text under it are there. The script lists the ones that are not | Sections load later | Render them on the server |
 | H3 | Prices, spec tables and FAQ answers are there. These are the parts most often loaded later | Widget or app adds them | Move the data into the page |
 | H4 | Links to other pages are real `<a href>` links | Click handlers | Use links |
-| H5 | The main content comes early | Thousands of lines of menu before the answer, so a fetcher with a size limit may cut it off | Move the menu markup after the content, or trim it |
-| H6 | Raw text share is ideally above 90 percent of the rendered text | Between 50 and 90, read what is missing. Below 50, treat the page as invisible to most AI fetchers | Start with the part that holds the answer |
+| H5 | The main content comes early | Thousands of lines of menu before the answer, so a fetcher with a size limit may cut it off. Googlebot reads the first 2 MB of an HTML file | Move the menu markup after the content, or trim it |
+| H6 | Raw text share is ideally above 90 percent of the rendered text | Between 50 and 90, read what is missing. Below 50, treat the page as unreadable for any fetcher that skips scripts. The two figures are our starting values, so change them to fit | Start with the part that holds the answer |
 
 Lines H7 to H16 in `references/deep-checks.md` go through the usual fault for each way of building a site. Run the ones that fit.
 
@@ -173,18 +173,23 @@ Look in the HTML head, the HTTP headers and the element attributes. Headers are 
 | Q3 | `max-snippet:0` | Same | Same as `nosnippet` | Critical fault |
 | Q4 | `max-snippet` with a small number | Same | Caps the text that can be used | Remove, or raise it |
 | Q5 | `data-nosnippet` | On an element | That element cannot be quoted | Fault when it wraps the answer |
-| Q6 | `noarchive` or `nocache` | Meta robots, read by Bing | Bing said in September 2023 that these limit how Copilot may use a page | Remove unless chosen on purpose |
+| Q6 | `noarchive`, `nocache`, `ai-grounding` or `ai-training` | Meta robots or `X-Robots-Tag`, read by Bing | They limit how Microsoft may use a page in AI answers and training. The first two are being replaced, see below | Remove a limit on grounding unless chosen on purpose |
 | Q7 | Canonical to another page | Head | Credit goes to the other address | Fault when the target lacks the answer |
 | Q8 | Login, paywall or age gate | Page | The fetcher sees the gate | Put a complete short answer outside it |
 | Q9 | Consent wall that replaces content | Page | Same | Overlay the page, never replace it |
 
+**Two controls that changed in 2026**
+
+- **Google.** Search Console has a site setting under Settings, Search generative AI. It includes or excludes the site in AI Overviews, AI Mode and the generative features in Discover, and Google says it is not a ranking signal for the rest of Search. The default is included. Check it on every audit, because one click there removes the whole site from those features.
+- **Microsoft.** Bing announced in October 2026 that separate AI training and AI grounding preferences replace `noarchive` and `nocache`. The new ones are read from 1 February 2027, and the old two stop counting after 1 March 2027. Grounding is set per page, for example `<meta name="Bingbot" content="ai-grounding:disallow">`, and it allows when nothing is set. An owner who relied on the old tags has to act before that date. Sources are in `references/agents.md`.
+
 ## Step 6. Check the indexes
 
 - **I1. Google.** Inspect each key page in Search Console. Look for "URL is on Google" and the right canonical. A page Google crawled and left out has a quality or duplication problem, not an access one.
-- **I2. Bing.** Verify the site in Bing Webmaster Tools, submit the sitemap and inspect the same pages. Several assistants build on Bing, and many owners have never opened it.
+- **I2. Bing.** Verify the site in Bing Webmaster Tools, submit the sitemap and inspect the same pages. Microsoft says Copilot sends its web searches to Bing, and OpenAI says ChatGPT search for Enterprise and Edu may send queries there. Many owners have never opened it.
 - **I3. No access.** Search `site:<domain> <title words>` in both. Seeing the page is good evidence. Not seeing it proves little, so write "unclear".
 - **I4. Sitemap.** Lists every page meant to be cited, only 200 and canonical addresses, with a `lastmod` that changes only when the content does.
-- **I5. New pages.** Bing accepts instant notices through IndexNow. Google does not use it for normal pages, so use the sitemap and inspection there.
+- **I5. New pages.** Bing accepts instant notices through IndexNow. Google is not on the list of engines that take part, so use the sitemap and inspection there.
 
 What each index status means and what to do about it is in the last section of `references/deep-checks.md`, with lines I6 to I10.
 
@@ -194,6 +199,7 @@ Where a control comes from matters as much as finding it. Lines Q10 to Q17 in `r
 
 - The CDN dashboard's AI bot switch, managed robots.txt feature and country rules.
 - Security plugins that add rules nobody remembers choosing.
+- The Search generative AI setting in Search Console, on the property and on its parent.
 - `X-Robots-Tag` set in server config, often left from staging, and often on PDFs.
 - A different robots.txt on `www`, the bare domain, `http` and each subdomain.
 - Hotlink or referrer rules that break a fetch with no referrer.
@@ -225,7 +231,7 @@ The total out of 20 is the access score in `aeo-audit`. Half points are allowed 
 | Edge fails | "Your rules invite them and your firewall turns them back" |
 | Raw HTML fails | "They get in and find an empty page" |
 | Quoting fails | "They can read the page and are told not to repeat it" |
-| Indexes fail | "Nothing blocks them, and the page is not in the list they choose from" |
+| Indexes fail | "Nothing blocks them, and the page is missing from an index that some of them search" |
 | All pass | "Access is not the reason. Look at the answers and at the brand" |
 
 ## Fix order
@@ -273,7 +279,7 @@ The commands, the message to the firewall administrator and the way back for eac
 
 ## Illustration
 
-*A made up situation on a public format, for a shop the size of IKEA. It is not a finding about IKEA.*
+*Birch and Beam, an invented furniture shop with a large catalogue.*
 
 The file says this.
 
@@ -286,7 +292,7 @@ Disallow: /*?
 Disallow: /p
 ```
 
-- GPTBot is out of training. Citations in ChatGPT search are unaffected by that line, because OAI-SearchBot does that job.
+- GPTBot is out of training. That line does not decide whether the shop can show in ChatGPT search, because OpenAI uses OAI-SearchBot for that and says each setting is independent.
 - `Disallow: /p` was meant for `/print/`. It also blocks `/products/` and `/planning/` for every agent without its own group, OAI-SearchBot and PerplexityBot included. That is the critical finding.
 - `Disallow: /*?` keeps filter pages out, which is right, and any product variant that uses a question mark, which may not be.
 - Fix. Change `/p` to `/print/`, name the search agents in their own group, repeat the private paths there, then run the parser again on one product page.
@@ -298,7 +304,7 @@ Disallow: /p
 - An empty `Disallow:` line means allow everything. It is not a mistake.
 - robots.txt paths are case sensitive. Agent names are not.
 - A page can be cited from a search index even when the live fetch fails, so one citation does not prove access is fine.
-- Fetch tools inside assistants cut long pages. An answer near the end of a very long page may never be seen, which is another reason to answer early.
+- Fetch tools can cut long pages. Anthropic documents a length limit that developers can set on its web fetch tool, and most vendors say nothing. An answer near the end of a very long page may never be seen, which is another reason to answer early.
 
 ## Hand-offs
 

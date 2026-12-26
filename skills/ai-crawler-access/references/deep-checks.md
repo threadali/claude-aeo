@@ -8,14 +8,14 @@ The numbering follows on from the tables in `SKILL.md`. Mark each line pass, fau
 |---|---|---|---|
 | R13 | One robots.txt is served whoever asks | A CDN or security plugin adds lines for some agents or some countries | Fetch it with a browser name and an AI agent name, compare the two |
 | R14 | The served file equals the file the owner edits | The plugin writes a virtual file and a real file on disk wins, or the reverse | Find which one is served and delete the other from the process, with a yes |
-| R15 | No byte order mark or hidden character before the first line | The first group is ignored by a strict parser | Save as plain UTF-8 without a mark |
+| R15 | No byte order mark or hidden character before the first line | A strict parser may ignore the first group. Google skips the mark | Save as plain UTF-8 without a mark |
 | R16 | Every group has at least one rule under its agent lines | An agent line with no rule, which a parser may join to the group below it | Add the rule, or remove the group |
 | R17 | Spelling of agent names | "GPT-Bot", "Claudebot-Search" and other names nobody uses | Copy from `agents.md` |
 | R18 | `Allow` lines that rescue pages inside a blocked folder still match real addresses | The folder was renamed and the Allow was not | Update, then test one page |
 | R19 | Rules use the address people and sitemaps use | Rule written for `/Blog/` and the site uses `/blog/` | Match the case |
 | R20 | Encoded and non English addresses are covered as they are served | A rule in plain letters, addresses in percent encoding | Test one such page with the parser |
 | R21 | Language folders follow the same policy | `/de/` and `/fr/` missed when the rule was written | Test one page per language |
-| R22 | Lines such as `Crawl-delay` or `Noindex` are not relied on | The owner believes they work everywhere | Explain that support differs, use a real control |
+| R22 | Lines such as `Crawl-delay` or `Noindex` are not relied on | The owner believes they work everywhere | Explain that support differs. Anthropic reads `Crawl-delay`, Google and Amazon do not. Use a real control |
 | R23 | A temporary block has an end date and an owner | "Blocked during the redesign", two years ago | Ask, then remove |
 
 ## Gate 2. The edge, layer by layer
@@ -69,7 +69,7 @@ Zero means the words are not in the source as you typed them. Check for a typogr
 | Q10 | CMS wide switch that discourages search engines | Site settings | Turn off on a live site |
 | Q11 | SEO plugin defaults per content type | A whole type set to `noindex`, such as posts or products | Change the default, then check pages with their own setting |
 | Q12 | Header sent by the server for a file type | `curl -sI` on one PDF and one page | Remove from the server config |
-| Q13 | Two robots tags on one page | Theme and plugin each print one. The stricter one usually wins | Remove the extra one |
+| Q13 | Two robots tags on one page | Theme and plugin each print one. Google applies the more restrictive rule | Remove the extra one |
 | Q14 | Tag added by a script | Raw and rendered source differ | Print one tag on the server |
 | Q15 | `data-nosnippet` on a wrapper | The whole article sits inside | Move it to the part it was meant for |
 | Q16 | Canonical changed by a script or by a filter | Raw and rendered canonical differ | One canonical, on the server |
