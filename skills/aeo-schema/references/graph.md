@@ -74,6 +74,64 @@ Replace every value in angle brackets. Delete any property you cannot fill truth
 }
 ```
 
+Refer to the author and the organisation by id only when those ids are defined in full on the pages they name. If the site cannot do that yet, define them inside this graph.
+
+## Service page
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://<domain>/<service>/#service",
+  "name": "<Service as named on the page>",
+  "serviceType": "<Plain category>",
+  "description": "<First sentence of the page>",
+  "provider": {"@id": "https://<domain>/#organization"},
+  "areaServed": [{"@type": "City", "name": "<Place really served>"}],
+  "offers": {"@type": "Offer", "price": "<Number shown on the page>", "priceCurrency": "<GBP>"}
+}
+```
+
+Leave `offers` out when the page shows no price.
+
+## Product page
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://<domain>/<product>/#product",
+  "name": "<Product name, not the SEO title>",
+  "brand": {"@type": "Brand", "name": "<Brand>"},
+  "sku": "<SKU>",
+  "gtin": "<Barcode number, only when it exists>",
+  "image": "https://<domain>/<photo>.jpg",
+  "description": "<Visible description>",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://<domain>/<product>/",
+    "price": "<Number>",
+    "priceCurrency": "<USD>",
+    "availability": "https://schema.org/InStock"
+  }
+}
+```
+
+Add `aggregateRating` only when the same rating is visible and comes from real customers.
+
+## Author page as a profile
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://<domain>/about/<name>/",
+  "mainEntity": {"@id": "https://<domain>/about/<name>/#person"}
+}
+```
+
+Place it in one `@graph` with the Person node above.
+
 ## Original research
 
 ```json
@@ -84,6 +142,19 @@ Replace every value in angle brackets. Delete any property you cannot fill truth
   "description": "<What was counted, sample size and period>",
   "creator": {"@id": "https://<domain>/#organization"},
   "temporalCoverage": "<YYYY-MM-DD/YYYY-MM-DD>",
-  "url": "https://<domain>/<study-slug>/"
+  "url": "https://<domain>/<study-slug>/",
+  "license": "<Address of the licence, if you grant one>"
 }
 ```
+
+## Fields people fill wrongly
+
+| Field | Wrong | Right |
+|---|---|---|
+| `name` on Organization | "Best Plumber Leeds, Acme" | "Acme Plumbing" |
+| `url` on Person | The home page | The person's bio page |
+| `sameAs` | A page that only mentions the brand | A page that is about the brand |
+| `price` | "From $20" | "20" |
+| `dateModified` | Today, printed by the template on every load | The day the content last changed |
+| `openingHours` | "9-5" | `Mo-Fr 09:00-17:00` |
+| `acceptedAnswer` | A teaser with a link | The full visible answer |
