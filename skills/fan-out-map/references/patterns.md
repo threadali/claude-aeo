@@ -71,7 +71,7 @@ A constraint that does not change the answer is decoration. Delete it.
 
 ## Follow up chains
 
-Engines carry context into the next question, so the second question is often shorter and depends on the first. Write chains of three to see what the page must still answer.
+In a chat the earlier turns stay in view, so a person's second question is often shorter and depends on the first. Write chains of three to see what the page must still answer.
 
 1. "How often should I service a gas boiler"
 2. "Does it cost more if I skip a year"
@@ -84,7 +84,7 @@ Row three is a rules question that a map built only from the first line would mi
 | Place | What it shows | Limit |
 |---|---|---|
 | Assistants that list their search steps | Actual searches for that run | Changes by run and by account |
-| Gemini API with search grounding | Returns the search queries used, in the grounding data | Needs an API key and may cost money. It is not the same as Google's AI Mode |
-| Bing Webmaster Tools AI performance report | Grounding queries tied to your cited pages | Only where the account shows it, and only for pages already cited |
+| Gemini API with search grounding | Returns the search queries used, in the grounding data | Needs an API key and is priced per query. Queries that led to no citation may be left out. It is not the same as Google's AI Mode |
+| Bing Webmaster Tools AI performance report | Grounding queries tied to your cited pages | A sample, in public preview, and only for pages already cited |
 | People also ask | Questions people ask around the topic | Not proof an engine runs them |
-| Headings in the AI answer | How the engine divided the topic | Indirect, and still very useful |
+| Headings in the AI answer | How the answer was laid out | It may not match the searches behind it. Tag such rows "reasoned" unless a search step shows them |

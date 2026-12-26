@@ -1,13 +1,15 @@
 ---
 name: fan-out-map
-description: Break one target question into the sub questions an AI engine expands it into (definitions, conditions, comparisons, constraints and steps), decide which belong on one page and which need their own page, and turn the result into headings. Use when asked for query fan-out, a fan-out map, sub queries for AI Mode or AI Overviews, how to cover a topic so AI cites it, what H2s an AEO article needs, or whether one question needs one article or several.
+description: Break one target question into the sub questions an AI engine may search for it (definitions, conditions, comparisons, constraints and steps), decide which belong on one page and which need their own page, and turn the result into headings. Use when asked for query fan-out, a fan-out map, sub queries for AI Mode or AI Overviews, how to cover a topic so AI cites it, what H2s an AEO article needs, or whether one question needs one article or several.
 metadata:
   version: 2.0.0
 ---
 
 # Fan-out map
 
-An AI engine rarely searches the question it was given. It splits it into narrower searches, pulls the best passage for each and writes one answer. Google describes this as query fan-out in its own documentation for AI Overviews and AI Mode. A page that answers one of those narrower searches can be cited even when it does not rank for the main question. So map the split before you write.
+Some AI engines do not search only the question they were given. Google describes [query fan-out](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) as a set of related queries the model generates at the same time to request more information. OpenAI says [ChatGPT search](https://help.openai.com/en/articles/9237897) rewrites a question into one or more targeted queries, and Microsoft says Copilot sends Bing a query it generated. Other engines do not describe the step on the pages we read. All were checked on 26 December 2026.
+
+Our working idea is that a page can be cited for one of those narrower searches even when it does not rank for the main question. No engine promises that, and `citation-tracking` can test it. The map is useful either way, because the narrower questions are the ones a buyer has. Google also says that writing in a special way for AI is not needed, so write the sections for the reader.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -23,7 +25,7 @@ An AI engine rarely searches the question it was given. It splits it into narrow
 
 **Never**
 - Present a guessed sub question as one an engine was seen running. Every row says how it is known.
-- Drop a sub question because a keyword tool shows no volume. Most show none and still decide citations.
+- Drop a sub question because a keyword tool shows no volume. Long, specific questions often show none, and buyers ask them all the same.
 - Group sub questions because they share words. Group them because one answer would serve both.
 - Claim the list is the engine's own list. It changes by run, person, place and date.
 - Pad the map to reach a count.
@@ -127,7 +129,7 @@ Read the best page for each sub question, not just its title.
 |---|---|
 | Yes | No page answers it directly, or the answers are generic, outdated, contradictory or for another place |
 | Partial | Answered, without the condition, the number or the constraint this buyer has |
-| No | Answered directly, with proof, by a source the engine already trusts |
+| No | Answered directly, with proof, by a source the engine already cites |
 | Not checked | Nobody looked |
 
 Name the page that answers it, or write "no good answer". A gap you can fill with your own data is worth more than three gaps you can only fill with opinion, so note the fact you would add.
@@ -158,7 +160,7 @@ Decide row by row, then look at the total.
 | One split row has five or more follow ups of its own | It is a root. Give it its own map |
 | Splits would leave pages with one short answer each | Bring them back as sections or FAQ. Thin pages lose |
 
-The word figures are practical guides, not limits. Meaning decides, length only warns.
+The word figures are starting values, not limits. Meaning decides, length only warns.
 
 ## Step 7. Turn rows into headings
 
@@ -192,7 +194,7 @@ Then read the map once against lines V1 to V18 in `references/reading-results.md
 | Page decision | 15 | Reason given in terms of stage, persona or length |
 | Headings | 15 | Every kept row is a question with a one line answer or a named missing fact |
 
-Pass is 75 with nothing at zero. A map built with no live access can reach 65 at most. That is honest, and it is a draft.
+Pass is 75 with nothing at zero. That line and the points are starting values you can change. A map built with no live access can reach 65 at most. That is honest, and it is a draft.
 
 **Coverage of an existing page.** Weighted coverage is ideally 80 percent or more of the kept rows, and every weight 3 row is fully covered. Under 60 percent means rewrite from the map. Between the two, add the missing sections with `answer-block-rewrite`.
 
@@ -250,15 +252,15 @@ Show the person the columns sub question, direction, stage, who answers it now, 
 
 ## Illustration
 
-*Root question about LEGO, using common knowledge only. Gap cells are left unchecked because no live search was run.*
+*Quillstone Bricks, an invented toy brand. Gap cells are left unchecked because no live search was run.*
 
-Root. "Are LEGO sets a good gift for a 6 year old who has never built one". Persona, an aunt buying for a nephew. Stage, decision.
+Root. "Are Quillstone sets a good gift for a 6 year old who has never built one". Persona, an aunt buying for a nephew. Stage, decision.
 
 | Sub question | Direction | Source | Weight | Gap | Decision |
 |---|---|---|---|---|---|
-| What do the age numbers on a LEGO box mean? | Meaning | reasoned | 3 | not checked | keep |
+| What do the age numbers on a Quillstone box mean? | Meaning | reasoned | 3 | not checked | keep |
 | When is a set marked 6+ too hard for a 6 year old? | Conditions | reasoned | 3 | not checked | keep |
-| Are the larger DUPLO bricks better at this age? | Comparison | reasoned | 3 | not checked | keep |
+| Are the larger Quillstone Junior bricks better at this age? | Comparison | reasoned | 3 | not checked | keep |
 | Which is better for a first set, a loose brick box or a themed set? | Comparison | reasoned | 2 | not checked | keep |
 | What can I get for a small gift budget? | Constraints | reasoned | 2 | not checked | keep |
 | Is it safe if a toddler lives in the house? | Constraints | reasoned | 3 | not checked | keep |

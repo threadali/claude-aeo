@@ -13,7 +13,17 @@ llms.txt is a plain Markdown file at the root of a site that points AI tools to 
 
 ## What it does and does not do
 
-- **Support by the engines is unconfirmed.** People at Google have said its search features do not use the file. At the time of writing we know of no major answer engine that has confirmed using it to choose what it cites. Recheck before you tell a client otherwise.
+- **No answer engine we checked documents reading the file for its answers.** Checked on 26 December 2026.
+
+| Engine | What its own documentation says |
+|---|---|
+| Google Search, AI Overviews, AI Mode | [Not used and not needed](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). It neither helps nor harms |
+| ChatGPT | Nothing on the crawler page or the ChatGPT search page |
+| Claude | Nothing on the crawler page |
+| Perplexity | Nothing on the crawler page |
+| Copilot | Nothing in the Bing and Copilot pages we read |
+
+- OpenAI, Anthropic and Perplexity do publish such a file for their own developer docs. That shows a use for coding tools and says nothing about how their engines choose what to cite. Recheck before you tell a client otherwise.
 - Nothing we have seen shows a missing llms.txt to be the reason a site goes uncited. Say so plainly, and do not count it as an audit failure.
 - It helps most on documentation, API and developer tool sites, where coding assistants fetch the docs on purpose and a clean map saves them from reading menus and scripts.
 - It opens and blocks nothing. Access is decided by robots.txt and the firewall, which `ai-crawler-access` checks.
@@ -104,7 +114,7 @@ Order and a template are in `references/template.md`.
 2. **Summary.** One quoted paragraph. What it is, for whom, how it differs. The approved sentence when there is one.
 3. **Notes.** Only what a reader must know. Current version, renamed parts, which docs are old.
 4. **Sections.** `##` headings in plain words. Each line is a link, a colon and one short note.
-5. **Optional.** Last. Pages that can be skipped when space is short.
+5. **Optional.** Last. Our habit for pages a reader can skip.
 
 **Notes that help**
 
@@ -145,7 +155,7 @@ The script checks format, doubles, junk pages and suspicious wording. Then open 
 | All links load, canonical | 15 |
 | Somebody owns keeping it current | 10 |
 
-Pass is 85, and the first row must be full.
+Pass is 85 as a starting value you can change, and the first row must be full.
 
 ## Step 7. Publish and keep it current
 
@@ -191,7 +201,7 @@ Keep what is right, correct facts, cut the rest, and turn off the automatic vers
 
 ## Illustration
 
-*A shape for a developer product such as Stripe. The addresses are placeholders, and Stripe publishes its own docs in its own way.*
+*A shape for an invented payments product for developers. The addresses are placeholders.*
 
 ```
 # <Product name>

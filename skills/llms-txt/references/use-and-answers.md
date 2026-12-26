@@ -33,11 +33,11 @@ Five tasks give a hint. Run more before you make a claim in public.
 | The person says | Answer |
 |---|---|
 | "The audit tool shows a red error" | "It is an optional file. The tool treats a proposal as a rule. I would not count it as a fault." |
-| "Will ChatGPT cite us if we add it?" | "No engine has confirmed that it uses the file to choose what it cites. I would not expect a change." |
+| "Will ChatGPT cite us if we add it?" | "OpenAI's pages on search and crawlers do not mention the file, and Google says its Search does not use it. I would not expect a change." |
 | "Then why do big sites have one?" | "Many are software firms whose users point coding tools at the docs. That is a real use, and a different one." |
 | "Can we use it to keep AI out?" | "No. It gives no permission and takes none away. That is robots.txt and the firewall." |
 | "Can it do harm?" | "A wrong or old file can pass on wrong facts, and it may point to pages you forgot were public. So it needs an owner." |
-| "Is it like a sitemap?" | "A sitemap lists every page for search engines and is supported by them. This is a short reading list, and support is not confirmed." |
+| "Is it like a sitemap?" | "A sitemap lists every page for search engines and is supported by them. This is a short reading list, and no answer engine we checked documents using it." |
 | "Should we block it from search?" | "It is a text file and seldom shows. If it does and bothers you, send an `X-Robots-Tag` header with `noindex` for that path." |
 
 ## When to recheck the position
