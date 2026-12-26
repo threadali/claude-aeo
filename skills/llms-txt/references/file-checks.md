@@ -36,7 +36,7 @@ These lines judge whether the file is true, small and kept up. None of them says
 | S1 | One `#` title, first line | Two, or a blank one | One |
 | S2 | Quoted summary next | Missing | Add |
 | S3 | `##` sections, each a list of links | Paragraphs under a section | Move text above the first section |
-| S4 | Each line is `- [title](address): note` | Bare addresses | Add title and note |
+| S4 | Each line is a dash, the title in square brackets, the address in round ones, a colon and a note | Bare addresses | Add title and note |
 | S5 | Section called "Optional" is last | In the middle | Move. In the proposal this name means "can be skipped" |
 | S6 | Few enough to read in two minutes | 300 links | Cut to the pages that matter |
 | S7 | Most important section first | Company history first | Start with what people come to do |
