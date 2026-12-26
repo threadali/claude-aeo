@@ -15,6 +15,19 @@
         "Ends with three next actions"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Last month we were cited on 8 of 30 questions in Perplexity, this month 6 of 30. We gained 2 questions and lost 4. My boss calls it a collapse. Nothing changed on the site and we did not check any other engine.",
+      "expected_output": "Little change overall, within normal run to run movement, look at the four lost questions one by one, other engines not checked.",
+      "assertions": [
+        "Says the change is small or not yet a trend",
+        "Reports both the 2 gained and the 4 lost questions",
+        "Recommends reading the passage that replaced each lost citation or the most valuable one",
+        "Marks other engines as not checked",
+        "Does not promise that citations will return"
+      ],
+      "files": []
     }
   ]
 }

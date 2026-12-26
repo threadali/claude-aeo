@@ -14,6 +14,19 @@
         "Does not filter sub questions by search volume"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our page 'how long does a wedding cake take to order' already exists. Our notes on the live results say People also ask shows 'how far in advance should I order a wedding cake' and 'can I order a wedding cake 2 weeks before'. We are a bakery in Austin. Make the map and tell me what is evidence and what is your own guess.",
+      "expected_output": "Tags each sub question by source, marks the two reported lines as search evidence and the rest as reasoned, grades unknown gaps as not checked, decides per row and gives headings.",
+      "assertions": [
+        "Labels which sub questions come from the reported live results and which it reasoned out itself",
+        "Marks who answers the reasoned sub questions now as not checked rather than inventing pages",
+        "Includes a sub question on short notice or rush orders",
+        "Treats the two near identical ordering questions as one row or explains why they differ",
+        "Decides for each row whether it is kept, split, moved to FAQ or dropped"
+      ],
+      "files": []
     }
   ]
 }

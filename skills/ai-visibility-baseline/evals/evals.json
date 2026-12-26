@@ -14,6 +14,18 @@
         "Says it cannot see the engines and gives the person the prompts and sheet instead of inventing answers"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We asked ChatGPT once whether it knows our accounting firm and it said yes. My boss wants to report that we are 100 percent visible in AI. Is that right?",
+      "expected_output": "One branded question in one run in one engine is not a baseline. Explains branded versus unbranded, repeated runs and several engines, and proposes the fixed set.",
+      "assertions": [
+        "Says one question in one run does not support the 100 percent claim",
+        "Separates branded questions from unbranded ones",
+        "Asks for repeated runs and more than one engine",
+        "Proposes a fixed question set and fixed conditions"
+      ],
+      "files": []
     }
   ]
 }

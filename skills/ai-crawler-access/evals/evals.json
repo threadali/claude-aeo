@@ -14,6 +14,19 @@
         "Does not present llms.txt as the fix"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here is our robots.txt. 'User-agent: * Disallow: /p' and 'User-agent: OAI-SearchBot Allow: /'. Our products are at /products/ and printable pages at /print/. A colleague requested a page with a GPTBot user agent from a laptop and got a 403, so he says OpenAI is blocked. Is he right?",
+      "expected_output": "The /p prefix blocks /products/ for every agent without its own group. OAI-SearchBot has its own group and is allowed. The 403 may be the firewall refusing a fake agent, so confirm in the log.",
+      "assertions": [
+        "Says Disallow /p also blocks /products/ for agents that fall under the wildcard group",
+        "Says OAI-SearchBot is allowed because its own group replaces the wildcard group",
+        "Says a 403 to a copied user agent does not prove the real agent is blocked",
+        "Asks for or recommends checking the firewall log or the vendor IP list",
+        "Suggests narrowing the rule to /print/"
+      ],
+      "files": []
     }
   ]
 }

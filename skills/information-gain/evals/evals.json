@@ -14,6 +14,18 @@
         "Suggests where facts go, either in an answer page or a data study"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Of the 6 kitchen fitters we surveyed, 4 said clients change their mind on worktops. Can we publish '67 percent of kitchen buyers change their worktop choice'?",
+      "expected_output": "No. Six is a story and not a percentage, and fitters are not buyers. Give an honest wording and a way to count properly.",
+      "assertions": [
+        "Says a sample of 6 is too small for a percentage",
+        "Points out that fitters were asked and the claim is about buyers",
+        "Offers an honest wording that gives the count of 4 of 6 fitters",
+        "Suggests a better way to count, such as job records"
+      ],
+      "files": []
     }
   ]
 }

@@ -18,6 +18,7 @@ Claude AEO skills for Claude Code that work on one thing, getting your brand nam
 - Answer first articles, FAQ blocks, featured snippet answers and fair comparison pages
 - Schema markup, entity fixes and a plan to earn the brand mentions AI recommendations lean on
 - A monthly AI visibility report with citations, share of voice and AI referral traffic
+- Scores you can check, because small scripts count the facts and the skill reads the page before it judges
 - No paid AEO tool needed to start, an honest answer on llms.txt, and nothing published without your yes
 
 ## Install in 60 seconds
@@ -193,6 +194,10 @@ Yes. `ai-visibility-baseline` gives you a fixed question set and a log sheet. `c
 
 The skills are plain Markdown in the open Agent Skills format, so tools that read `SKILL.md` folders can use them. The plugin commands and the agents need Claude Code.
 
+### Do I need Python?
+
+Only for the measuring scripts. They use Python 3 with nothing to install. They read robots.txt, saved pages, answer logs and analytics exports on your computer. One script requests a page from your own site as each AI agent, and only when you run it. Without Python the skills still work, and Claude does the counting by hand.
+
 ### Will it publish or change anything on my site?
 
 No. Every robots.txt rule, page, schema block and outreach message is a draft for you to approve and apply.
@@ -229,7 +234,7 @@ I run an SEO agency, and more of our clients' buyers now ask an assistant before
 
 ## Contributing
 
-Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories. To check the repo before a pull request run `python scripts/validate.py`.
+Ideas and fixes are welcome as issues or pull requests. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories. To check the repo before a pull request run `python scripts/validate.py` and `python scripts/test_scripts.py`.
 
 ## Credits
 

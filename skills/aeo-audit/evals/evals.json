@@ -15,6 +15,19 @@
         "Does not promise citations or a share of answers"
       ],
       "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Score this site for AI search from my notes. Access: all agents allowed, pages served as HTML, all gates tested. All five pages are indexed and rank on page one or two. Page checklist scores are 6, 7, 5, 6 and 6 out of 10. Evidence: general advice, no original data, named authors with bios. Company described the same way everywhere, 40 recent reviews. Nobody has looked at analytics or run any AI engine, and I cannot do it now.",
+      "expected_output": "Six area score sheet, answer structure 15 of 25, evidence low, measurement not checked and left out of the maximum, both numbers printed, fixes ranked.",
+      "assertions": [
+        "Gives points per area out of a stated maximum",
+        "Scores answer structure at 15 of 25 or shows the average of 6 out of 10 it comes from",
+        "Marks measurement or AI answers as not checked instead of assuming a result",
+        "Names the lack of original data as a main weakness",
+        "Names a next skill or a concrete next step for the main fixes"
+      ],
+      "files": []
     }
   ]
 }

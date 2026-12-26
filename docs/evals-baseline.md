@@ -45,6 +45,7 @@ Each skill has a test prompt with pass or fail checks in `skills/<name>/evals/ev
 | question-research, entity-building | one check each, tagging by persona and stage, and asking for approval of the positioning line | none yet | not rerun |
 
 ## Open
+- All 19 skills were rewritten in depth on 26 December 2026, and six of them gained a second test case. Nothing was rerun, so every score above describes the older versions.
 - `featured-snippets`, `llms-txt` and `ai-engine-playbook` were added on 22 December 2026 with one test case each. They have not been run yet, so they are not in the tables above.
 - Run each case three times to get a steadier score.
 - Split the article writing checks into shorter checks the judge can read.
