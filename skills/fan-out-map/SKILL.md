@@ -84,6 +84,8 @@ Go through all five in order. The full list of patterns, with a prompt for each,
 | Constraints | Budget, place, size, time, tools they own, rules, who it is not for | No row would change for a different buyer |
 | Steps | What to do, in what order, how long, how to check it worked | The reader would know the answer and not the next move |
 
+Then open `references/case-maps.md` and find the block for this kind of question. It lists the rows such a buyer nearly always needs, K1 to K47. Compare it with your map and add what is missing. Do this second, because a map that starts from the list comes out the same for every subject.
+
 Then add two passes that most maps miss.
 
 - **The next turn.** After reading your one sentence answer, what does the person ask next? Write the two likeliest follow ups.
@@ -101,6 +103,8 @@ For one page, a map ideally holds 8 to 15 sub questions. Under 8 usually means a
 - Add what you missed, and retag rows that moved from "reasoned" to "seen" or "search".
 - Write down place, language, device and date. The split changes with them.
 
+`references/reading-results.md` says what each thing on a results page or in an answer tells you, which rows it makes, and eight questions (G1 to G8) to ask of every cited page.
+
 If you have no live access, hand the person this list, keep the rows as "reasoned", and mark the gap column "not checked".
 
 ## Step 4. Merge and clean
@@ -112,6 +116,8 @@ If you have no live access, hand the person this list, keep the rows as "reasone
 | A row needs two answers | Split it |
 | A row is really the root in other words | Delete it, and use the wording in the opening answer |
 | A row the business cannot answer truthfully | Keep it, mark "[fact needed]" and name who would know |
+
+Worked pairs that look alike and are not, and pairs that look different and are the same, are in `references/reading-results.md`.
 
 ## Step 5. Grade who answers it now
 
@@ -173,6 +179,8 @@ python "${CLAUDE_SKILL_DIR}/scripts/fanout_check.py" map.csv
 
 It counts directions, tags, weights and decisions, finds near duplicate wording to look at, and lists empty cells. For an existing page, fill the `covered` column by reading the page, and the script adds weighted coverage. It never decides coverage from matching words, because a page can use every word and answer nothing.
 
+Then read the map once against lines V1 to V18 in `references/reading-results.md`. The script finds empty cells. It cannot see a tag that is not honest or a constraint that changes nothing.
+
 **Score the map**
 
 | Category | Points | Full marks |
@@ -210,6 +218,8 @@ Pass is 75 with nothing at zero. A map built with no live access can reach 65 at
 - The map has a root, a persona, a stage and a one sentence answer.
 - Every row has a direction, a source tag, a weight, a gap grade and a decision.
 - The script reports no empty cells, and each near duplicate pair was read and settled.
+- The block for this kind of question was compared, and each row left out has a reason.
+- Lines V1 to V18 all pass, or the fault is named under "Still open".
 - Every page in the plan has a title, a core question and an H2 list, and no question appears on two pages.
 - The unchecked parts are listed with what would settle them.
 
