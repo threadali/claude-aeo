@@ -64,9 +64,9 @@ Every question passes all four.
 | Belongs here | Same reader, same stage as the page | Send it to the page that owns it |
 | Answerable now | A full answer fits in a few sentences | Make it a section or a page |
 
-Put the question that most often stops a sale first, not the easiest one.
+Put the question that most often stops a sale first, not the easiest one. `references/question-shapes.md` lists shapes per kind of page to search for, and the questions owners tend to avoid.
 
-**Balance.** People reading an answer page mostly do not know the brand yet, so most questions are about the topic. Add a brand question only when buyers really ask it.
+**Balance.** Many people reading an answer page do not know the brand yet, so most questions are about the topic. Add a brand question only when buyers really ask it.
 
 ## Step 2. Word the question
 
@@ -108,7 +108,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/faq_check.py" faq.md
 python "${CLAUDE_SKILL_DIR}/scripts/faq_check.py" page.html
 ```
 
-The script counts words and sentences, points at suspects and compares visible text with the markup. Read each answer yourself, then score it.
+The script counts words and sentences, points at suspects and compares visible text with the markup. Read each answer yourself with lines Q1 to Q9 and A1 to A13 in `references/faq-checks.md`, then score it.
 
 | Two points each | 2 | 1 | 0 |
 |---|---|---|---|
@@ -118,7 +118,7 @@ The script counts words and sentences, points at suspects and compares visible t
 | Explains why | Mechanism or reason given | Hinted | Missing |
 | States the limit | Names a case where it is different | Vague, "some cases" | Missing |
 
-Rewrite anything under 8. Then judge the block.
+Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same file for the detail.
 
 | Block check | Good |
 |---|---|
@@ -146,6 +146,7 @@ Rewrite anything under 8. Then judge the block.
 - One FAQ block per page.
 - FAQPage markup only when question and answer match the page word for word. Hand this to `aeo-schema`.
 - An anchor per question, so support can link to it.
+- Lines P1 to P6 of `references/faq-checks.md` pass on the live page.
 
 ## Look where a careless pass does not
 
@@ -167,6 +168,7 @@ Rewrite anything under 8. Then judge the block.
 - Every answer scores 8 or more, or shows a "[fact needed]".
 - The script finds no doubles, no pointers to elsewhere and no mismatch with the markup.
 - Brand answers were compared with the policy or price list.
+- Every line of `references/faq-checks.md` is marked, and P lines are "not checked" until the page is live.
 
 ## Write up
 
