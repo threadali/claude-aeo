@@ -1,6 +1,6 @@
 # Markup checks, one by one
 
-Mark every line pass, fault, not applicable or not checked. A fault needs the exact value, the page and the block it sits in. "Not applicable" needs the reason. Run the groups that match the page, and always run the first and the last.
+Write down the faults and what you could not check. A fault needs the exact value, the page and the block it sits in. "Not applicable" needs the reason. Run the groups that match the page, and always run the first and the last.
 
 Google's requirements move. Where a line leans on Google's documentation it says so, and the page for that type should be opened before you promise a visible result.
 

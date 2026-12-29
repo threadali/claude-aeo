@@ -56,7 +56,7 @@ Write one line on what the business is before checking anything. It decides whic
 | Analytics | Helps | AI referral visits and what they do | "skipped: no analytics" |
 | An answer log from `ai-visibility-baseline` | Helps | What engines say today | "skipped: no baseline", and measurement is a finding |
 
-For what a register or regulator records, such as the legal name, founding date or a licence, the official source beats the owner's word. For prices, products and places served, take the owner's documents, then the owner, then the site, then third party pages. When two still disagree, list both with their addresses and ask. Never pick one.
+For what a register or regulator records, such as the legal name, registration date or a licence, the official source beats the owner's word. For prices, products and places served, take the owner's documents, then the owner, then the site, then third party pages. When two still disagree, list both with their addresses and ask. Never pick one.
 
 ## Step 1. Set the scope
 
@@ -130,7 +130,7 @@ The line by line checks for each area, with the fault and the fix, are in `refer
 | A search agent is blocked on key pages, or key answers need JavaScript | Better text helps nobody who cannot read it |
 | Most target pages are not indexed | Google's AI features need the index, so new copy waits |
 | An invented review, author, credential or statistic is live on the site | It is a legal and trust risk. Take it down first |
-| AI answers describe the brand wrongly and the site itself is the source | Every other fix would spread the wrong fact |
+| AI answers describe the brand wrongly and the site itself is the source | New text built on it would spread the wrong fact |
 
 With none of these, start with the weakest area on the page nearest to a sale.
 

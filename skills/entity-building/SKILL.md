@@ -53,7 +53,7 @@ When a brand is described the same way on its site, its profiles and other peopl
 | How AI describes the brand | Helps | Which errors matter | "skipped: no baseline" |
 | Access to business profiles | Helps | Hidden fields | "skipped: no profile access" |
 
-**Order of trust.** The official company register for what it records, such as the legal name, founding date and directors, even when the owner remembers it differently. Then the owner for brand name, offer and audience, the site's legal page, then profiles. If two trusted sources disagree, show both and ask.
+**Order of trust.** The official company register for what it records, such as the legal name, registration date and directors, even when the owner remembers it differently. A firm may have traded before it registered, so a founding year can differ and both can be true. Then the owner for brand name, offer and audience, the site's legal page, then profiles. If two trusted sources disagree, show both and ask.
 
 ## Step 1. Write the positioning sentence
 

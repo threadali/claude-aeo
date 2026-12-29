@@ -1,6 +1,6 @@
 # Deep checks per gate
 
-The numbering follows on from the tables in `SKILL.md`. Mark each line pass, fault, not applicable or not checked. Vendor screens and settings move, so where a line names a platform, find the setting by its purpose when the label has changed.
+The numbering follows on from the tables in `SKILL.md`. Write down the faults and what you could not check. Vendor screens and settings move, so where a line names a platform, find the setting by its purpose when the label has changed.
 
 ## Gate 1. Robots, beyond the file itself
 

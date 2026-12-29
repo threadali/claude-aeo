@@ -155,7 +155,7 @@ After that, do the five reading passes.
 2. **Sceptic.** Ask "says who" at each claim. Add the source, soften to what you know, or cut.
 3. **Stranger.** Would the persona use these words? Replace the trade's words with theirs, and explain the ones that must stay.
 4. **Honest seller.** Would you show this to a customer who should buy something else? If not, the limits are missing.
-5. **New.** Find the line from step 1 in the finished text. If a reader of the other pages would learn nothing here, the page is not done.
+5. **New.** Find the line from step 1 in the finished text. If a reader of the other pages would learn nothing here, go back to step 1 or tell the person so.
 
 ## Look where a careless pass does not
 

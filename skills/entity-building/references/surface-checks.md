@@ -1,6 +1,6 @@
 # Checks for each surface
 
-Read each surface as a stranger would, logged out. Copy the exact words into `surfaces.csv`, then mark each line. A fault needs the text, the address and who can change it.
+Read each surface as a stranger would, logged out. Copy the exact words into `surfaces.csv`, then go through the lines. A fault needs the text, the address and who can change it.
 
 ## The sentence itself
 

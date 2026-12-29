@@ -11,14 +11,14 @@ Claude AEO skills for Claude Code that work on one thing, getting your brand nam
 
 **What you get.**
 
-- An AI search audit that scores access, answers, proof, brand entity and tracking, with every fix ranked by impact and effort
+- An AI search audit that judges access, answers, proof, brand entity and tracking in plain words, with every fix ranked by impact and effort
 - A check that AI crawlers such as OAI-SearchBot, GPTBot, ClaudeBot and PerplexityBot can reach and quote your pages
 - An AI visibility baseline that shows who the engines cite today and how they describe your brand
 - The questions to answer first, graded by how weak the AI answers are right now
 - Answer first articles, FAQ blocks, featured snippet answers and fair comparison pages
 - Schema markup, entity fixes and a plan to earn the brand mentions AI answers may cite
 - A monthly AI visibility report with citations, share of voice and AI referral traffic
-- Scores you can check, because small scripts count the facts and the skill reads the page before it judges
+- Judgements you can check, because small scripts count the facts, the skill reads the page and every verdict comes with its reason
 - No paid AEO tool needed to start, an honest answer on llms.txt, and nothing published without your yes
 
 ## Install in 60 seconds
@@ -73,7 +73,7 @@ flowchart LR
 
 | Skill | Ask it to |
 |---|---|
-| `aeo-audit` | Score a site's AI answer readiness and rank every fix by impact and effort |
+| `aeo-audit` | Judge a site's AI answer readiness and rank every fix by impact and effort |
 | `ai-crawler-access` | Check that AI assistants can fetch and cite the site, and block AI training without losing answers |
 | `ai-visibility-baseline` | Log who AI engines cite and how they describe the brand today |
 | `ai-engine-playbook` | Find out why a brand shows in one engine and not another, for ChatGPT, Perplexity, Google AI Overviews, AI Mode, Gemini, Copilot and Claude |
@@ -92,7 +92,7 @@ flowchart LR
 | Skill | Ask it to |
 |---|---|
 | `answer-first-writing` | Write a page where every section answers its own question and is worth quoting |
-| `answer-block-rewrite` | Fix pages that rank but never get cited, section by section, on the same URL |
+| `answer-block-rewrite` | Rewrite pages that rank but never get cited, section by section, on the same URL |
 | `faq-blocks` | Write short FAQ answers that engines can lift as they are |
 | `featured-snippets` | Win a featured snippet or People Also Ask spot by rewriting one section in the right format |
 | `information-gain` | Turn the business's own records into citable facts and data studies |
@@ -140,7 +140,7 @@ The crawler check it returned, unedited.
 | Sitemap line | **None** in robots.txt. |
 | Pages load as server HTML without scripts | **Yes** for the 4 pages I fetched, using my fetch tool's user agent only. |
 
-The page scores it returned, unedited.
+The page checks it returned, unedited. This run is from an earlier version that still added up a score. The skills now give the verdict in words.
 
 | Item | Tutorial | FAQ | Man page |
 |---|---|---|---|
@@ -168,7 +168,7 @@ Answer engine optimization (AEO) is the work of getting your pages quoted and yo
 
 ### What is the difference between SEO, AEO and GEO?
 
-SEO gets a page ranked in search results. AEO and GEO, short for generative engine optimization, get a passage quoted inside an AI answer. Most people use the two names for the same work, and so does this repo. SEO still comes first, because Google says a page must be indexed to show in its AI features, and OpenAI and Microsoft say their assistants send queries to search services. For that side use [Page One](https://github.com/threadali/claude-seo-skills).
+SEO works on getting a page ranked in search results. AEO works on being the page that answers the question. GEO, short for generative engine optimization, works on being the brand an assistant recommends. Many people use the last two names for the same thing. This repo covers both and reports them apart, because the first depends on your own pages and the second depends more on what others say about you. SEO still comes first, because Google says a page must be indexed to show in its AI features, and OpenAI and Microsoft say their assistants send queries to search services. For that side use [Page One](https://github.com/threadali/claude-seo-skills).
 
 ### How do I get my brand mentioned by ChatGPT?
 

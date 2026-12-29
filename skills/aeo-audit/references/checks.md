@@ -84,7 +84,7 @@ Read each page against `checklist.md`. Then run these lines, which explain why a
 |---|---|---|---|---|
 | E1 | Most sections hold a number, threshold, time frame or named condition | Specific | General advice that any site could print | Add the figure the business knows |
 | E2 | Each figure says what was measured, on what and when | Specific | "Lasts 10 hours" with no conditions | Name the setting, the sample and the date |
-| E3 | At least one fact per page found nowhere else, with sample and period | Original | None on any page | Run `information-gain` |
+| E3 | The page gives something found nowhere else, such as a fact with sample and period | Original | The same points as every other page, in new words | Run `information-gain` |
 | E4 | First hand proof, such as own photos, a worked example or a test | Original | Stock pictures and a rewrite of the top results | Photograph the work, describe one real job |
 | E5 | Outside facts name the source and year in the sentence and link to the original | Sources | "Studies show", or a link to another blog quoting it | Find the original, or cut the claim |
 | E6 | Cited links still open and still say it | Sources | Dead link, or a page that says something else | Replace the source or remove the claim |
