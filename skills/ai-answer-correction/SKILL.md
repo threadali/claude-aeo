@@ -53,7 +53,7 @@ An assistant repeats what its sources say, or what it learned in training. You c
 | Site export or repo | Helps | Every own copy of the claim | Search the live site with `site:` |
 | Access to profiles | Helps | Quick fixes | List them for the person |
 
-The owner confirms the fact. The proof is a price page, a register, a contract term or a dated notice. If the owner's own pages disagree with each other, that comes first, since the engine may only be repeating one of them.
+The owner confirms the fact and the proof carries it, such as a price page, a register, a contract term or a dated notice. When an official source says something else, it wins over the owner's word. If the owner's own pages disagree with each other, that comes first, since the engine may only be repeating one of them.
 
 ## Step 1. Capture
 
@@ -159,7 +159,7 @@ One follow up after about two weeks, then move on to corroboration. Versions for
 
 ## Step 6. Add corroboration
 
-Our working view is that several independent pages that agree make it easier for the right fact to be found than one page does. It is not proven for any engine. Choose two or three that people would really use.
+Our working view is that several independent pages that agree make it easier for the right fact to be found than one page does. It is not proven for any engine. Choose only those that people would really use.
 - Pricing or facts page with a date.
 - A change notice, "What changed in March".
 - An FAQ answer.
@@ -197,19 +197,6 @@ If it is still wrong after the sources changed, search for a copy you missed. Th
 - Video descriptions and pinned comments.
 - A second wrong fact in the same answer that nobody mentioned.
 
-## Score the response
-
-| Category | Points |
-|---|---|
-| Error logged exactly, repeated runs | 15 |
-| Right fact confirmed with proof | 15 |
-| Every own copy found and fixed or listed | 30 |
-| Third party sources found, requests drafted | 20 |
-| Corroboration in place | 10 |
-| Recheck dates set | 10 |
-
-Pass is 80 as a starting value you can change. An error is not closed by score, only by the recheck.
-
 ## Ask only when it changes the work
 
 - "What is the right fact, and where is it shown?" Always, unless the person already said it.
@@ -220,7 +207,7 @@ Pass is 80 as a starting value you can change. An error is not closed by score, 
 
 - Each error has a row with date, engine, exact claim and right fact.
 - Searching the site for the wrong claim returns only dated history.
-- Every line for this type of error is marked hit, clear or not checked, and lines Z1 to Z7 passed for each closed row.
+- The lines for this type of error were run, what was not checked is named, and lines Z1 to Z7 passed for each closed row.
 - Requests are drafted for each outside source.
 - Recheck dates are set, and each row says open or closed.
 

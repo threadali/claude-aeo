@@ -94,7 +94,7 @@ Before you draft anything, find what prints the block. `references/platforms.md`
 - `sameAs` holds pages that are about this organisation. Main social profiles, registry entry, Wikidata item if one exists. A review profile about this organisation alone is fine, and Google's own guidance allows it. A list with other firms on it is not.
 - **WebSite** with publisher by id.
 - Other pages refer to the Organization by `@id`. They do not repeat it with small differences.
-- **Person** for each real author, on the bio page, with `@id`, `jobTitle`, `worksFor`, `knowsAbout` and `sameAs`. `knowsAbout` lists topics the person has published or worked on, ideally three to six.
+- **Person** for each real author, on the bio page, with `@id`, `jobTitle`, `worksFor`, `knowsAbout` and `sameAs`. `knowsAbout` lists topics the person has published or worked on, only those with something to show.
 
 ## Step 3. Mark up the page types
 
@@ -148,17 +148,9 @@ A block that does not parse is ignored, and one with wrong values spreads them. 
 3. **Days.** Product or Service templates, `sameAs` clean up across profiles.
 4. **Needs approval.** Removing a plugin's markup, publishing private details, any rating.
 
-## Score per template
+## Judge each template
 
-| Category | Points | Full marks |
-|---|---|---|
-| Valid | 25 | Parses, no errors in either validator |
-| True | 30 | Every value matches the page and the facts |
-| Linked | 20 | Ids resolve, one Organization |
-| Complete enough | 15 | The fields that carry meaning are filled |
-| Right type | 10 | Fits the page |
-
-Pass is 85 as a starting value you can change, and "true" must be full. Anything invented scores the template zero.
+True comes first. One invented value fails the template, however tidy the rest is. Then look at whether it is valid, whether ids resolve to one Organization, whether the type fits the page, and whether the fields that carry meaning are filled.
 
 ## Look where a careless pass does not
 
@@ -178,7 +170,7 @@ Pass is 85 as a starting value you can change, and "true" must be full. Anything
 
 ## Done when
 
-- Every line in the groups that apply has a mark, and "not checked" lines are listed with the reason.
+- The groups that apply were run, and "not checked" lines are listed with the reason.
 - One system prints each type, and you can name it.
 - Each template has one clean graph, validated, or marked "not validated".
 - One Organization id appears across all pages tested.

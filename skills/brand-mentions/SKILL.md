@@ -116,7 +116,7 @@ Before a place goes on the plan, run its group in `references/source-checks.md`.
 |---|---|
 | Who | Every recent customer, not only the happy ones |
 | When | Once they have the result, often two to three weeks after |
-| Where | The one or two platforms engines cite in this category |
+| Where | The platforms your buyers read, checking first which ones engines cite in this category |
 | Ask for | An honest review and nothing more. [Google's policy](https://support.google.com/contributionpolicy/answer/7400114) does not allow a request for particular content |
 | Platform rules | Read them first. Google allows no reward of any kind and no picking of happy customers. [Yelp](https://www.yelp-support.com/article/Don-t-Ask-for-Reviews?l=en_US) asks firms not to request reviews at all. Both read on 26 December 2026 |
 | How often | A steady few each week. Forty in one day looks bought, and may be removed |
@@ -133,14 +133,14 @@ Google's guide to AI features says that chasing inauthentic mentions is not as h
 - Read the rules of the group and a month of threads first.
 - Answer fully without the brand. Mention it only when it truly answers the question, and disclose the link.
 - Correct wrong facts about the brand politely, once, with a source.
-- Ideally nine helpful answers for each one that names the brand.
+- Most answers should not name the brand at all.
 - Do not start a thread asking what people think of your own brand while hiding who you are.
 - Old threads found among an engine's sources are worth a late, honest answer when the thread is open.
 
 ## Step 7. Press, podcasts and video
 
 - Offer an answer to a question the journalist or host is already covering.
-- Pitch in under about 120 words. Why now, the fact, who can speak, one link.
+- Pitch short enough to read on a phone without scrolling. Why now, the fact, who can speak, one link.
 - One person at a time, by name, after reading two of their pieces.
 - One follow up after several days, then stop.
 - For video reviewers, send the product with no conditions, and accept the verdict.
@@ -150,21 +150,21 @@ Draft shapes are in `references/monthly-plan.md`.
 
 ## Step 8. Keep the rhythm
 
-At least one new independent source a month. We plan for steady work, because a burst followed by silence leaves only old pages to find. The four week plan is in `references/monthly-plan.md`.
+Aim for steady work, often about one new independent source a month, because a burst followed by silence leaves only old pages to find. A month with no honest opening is fine. The four week plan is in `references/monthly-plan.md`.
 
-## Score the footprint
+## Judge the footprint
 
-Compare with the competitor who is recommended most.
+Compare with the competitor who is recommended most, and say in words where each stands. The comparison means nothing outside this pair.
 
-| Category | Points | Full marks |
+| Look at | Behind when | Then |
 |---|---|---|
-| Present on the sites AI cites | 30 | On most of the top ten |
-| Independent sources | 20 | As many separate sites as the leading competitor |
-| Described correctly | 20 | Category and audience right nearly everywhere |
-| Reviews | 15 | Recent, specific, answered |
-| Fresh | 15 | New independent mentions in most of the last six months |
+| The sites AI cites | They are on most, you are on few | Priorities 1 to 3 in step 3 |
+| Descriptions | Category or audience is wrong anywhere large | Correct those before adding any |
+| Reviews | Old, vague or unanswered | Step 5 |
+| Independent sources | Mostly your own or paid pages | Press and your own data, priorities 4 and 5 |
+| Freshness | Nothing new in months | The monthly rhythm |
 
-Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70 or more, hold the rhythm. The number has no meaning outside this comparison.
+Level on all five, keep the rhythm and work on something else.
 
 ## Look where a careless pass does not
 
@@ -186,7 +186,7 @@ Under 40, start with priorities 1 to 3. From 40 to 69, add press and data. At 70
 ## Done when
 
 - Mentions of the brand and at least one recommended competitor are logged from opened pages.
-- Every logged mention passed lines M1 to M9, and copies are counted once.
+- Every logged mention passed lines M1 to M9, and copies are counted once. Votes and likes were read as attention, not as proof that a post is right.
 - The gap list is ordered, and the top ten have an entry condition each.
 - Each action has an owner and a date.
 - At least one outreach draft and one review request are ready, marked for approval.
@@ -212,7 +212,7 @@ Give every part on a first answer, even with no data yet. Use placeholders and s
    | No. | Action | Owner | By | Effort | Expected effect |
    |---|---|---|---|---|---|
 
-5. **Monthly rhythm (table),** with at least one new independent source.
+5. **Monthly rhythm (table).**
 6. **Drafts for approval.** One outreach message, one review request.
 7. **Still open (bullets).** Not checked, needs a yes, facts missing.
 

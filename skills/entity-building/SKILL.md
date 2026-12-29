@@ -53,7 +53,7 @@ When a brand is described the same way on its site, its profiles and other peopl
 | How AI describes the brand | Helps | Which errors matter | "skipped: no baseline" |
 | Access to business profiles | Helps | Hidden fields | "skipped: no profile access" |
 
-**Order of trust.** The owner, the official company register, the site's legal page, then profiles. The register proves the legal name, not the brand name. If two trusted sources disagree, show both and ask.
+**Order of trust.** The official company register for what it records, such as the legal name, founding date and directors, even when the owner remembers it differently. Then the owner for brand name, offer and audience, the site's legal page, then profiles. If two trusted sources disagree, show both and ask.
 
 ## Step 1. Write the positioning sentence
 
@@ -154,7 +154,7 @@ No page shows two different founding years. No count without a date.
 
 ## Step 8. Own a few definitions
 
-Choose three to five terms where the brand says something others do not.
+Choose the few terms where the brand says something others do not. None is fine.
 
 | Test | Keep |
 |---|---|
@@ -168,19 +168,6 @@ One page owns each definition, two sentences first and an example after. Other p
 ## Step 9. See whether it worked
 
 Log lines W1 to W5 of `references/hard-cases.md` before the first change and again a month or more later. The same file covers a new name, a shared name, facts in conflict and the five questions to answer before anyone adds a Wikidata item.
-
-## Score the entity
-
-| Category | Points | Full marks |
-|---|---|---|
-| Approved sentence, used first on home, about and main profiles | 25 | All of them |
-| Facts consistent across surfaces | 25 | The script reports 95 percent or more |
-| About page complete | 15 | All eight parts |
-| Profiles linked both ways | 15 | Markup and backlinks |
-| People | 10 | Every author real, with a bio |
-| Independent confirmation | 10 | Several outside sources saying the same thing |
-
-Pass is 75 as a starting value you can change, with an approved sentence. Without approval the job is a proposal, whatever the points.
 
 ## Look where a careless pass does not
 
@@ -202,9 +189,10 @@ Pass is 75 as a starting value you can change, with an approved sentence. Withou
 
 ## Done when
 
-- The sentence was approved in words, not by silence.
-- Every surface found has a row, with who can change it, and its lines in `references/surface-checks.md` are marked.
+- The sentence was approved in words, not by silence. Until then the job is a proposal.
+- Every surface found has a row, with who can change it, and was read against its lines in `references/surface-checks.md`.
 - The before state of lines W1 to W5 is saved.
+- No profile lists an author, credential or fact nobody could confirm.
 - Every difference has a fix, and the ones the person applied were opened again and read.
 - Profiles still waiting are listed with the holder of the login.
 

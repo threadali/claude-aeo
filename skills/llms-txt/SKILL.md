@@ -86,13 +86,13 @@ Then offer the file as optional tidiness, and write it when the person wants it.
 |---|---|
 | What it is, who it is for | Cart, checkout, login, account |
 | Getting started | Tag, author and search pages |
-| The five to fifteen tasks people come for | Thank you pages and campaign pages |
+| The main tasks people come for | Thank you pages and campaign pages |
 | Reference and limits | Duplicates and old versions, unless marked |
 | Prices and plans | Every blog post |
 | Policies people ask about | Pages that say `noindex` |
 | Contact and support | PDFs with an HTML twin |
 
-- Ideally 10 to 40 links for a docs site, and 5 to 12 for a small business.
+- Often 10 to 40 links for a docs site, and about a dozen or fewer for a small business.
 - A file that lists everything is a second sitemap and helps nobody.
 - Test. Could a newcomer do the main task using only these pages?
 
@@ -147,15 +147,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/check_llms_txt.py" llms.txt --domain <domain
 
 The script checks format, doubles, junk pages and suspicious wording. Then open every link and read each note against its page, with lines W1 to W9 and S1 to S7 of `references/file-checks.md`.
 
-| Category | Points |
-|---|---|
-| Every note true on the linked page | 35 |
-| The right pages, few enough | 25 |
-| Format follows the proposal | 15 |
-| All links load, canonical | 15 |
-| Somebody owns keeping it current | 10 |
-
-Pass is 85 as a starting value you can change, and the first row must be full.
+One note that is not true on its page is reason enough to hold the file back. Format faults are quick to fix. If nobody will keep it current, recommend skipping it.
 
 ## Step 7. Publish and keep it current
 

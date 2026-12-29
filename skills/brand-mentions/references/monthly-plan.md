@@ -8,7 +8,7 @@
 | 2 | Correct one page that describes the brand wrongly | Request sent, date noted |
 | 3 | Answer two or three real community questions in full, as a named person | Answers posted by the person, connection disclosed |
 | 3 | Offer one expert answer to a journalist, host or newsletter | Pitch sent, follow up date set |
-| 4 | One new independent source, such as a press quote, podcast, partner page, roundup or list | At least one new mention live |
+| 4 | One new independent source, such as a press quote, podcast, partner page, roundup or list | The best open chance was worked, live or not |
 | 4 | Log new mentions and rerun the gap script | `mentions.csv` updated |
 | Any | Rerun the answer log from `ai-visibility-baseline` and compare | Share of voice and descriptions updated |
 
