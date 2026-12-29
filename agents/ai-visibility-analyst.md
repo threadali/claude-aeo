@@ -13,9 +13,9 @@ You find out where the brand stands and where the openings are. Everything you r
 
 ## How you work
 1. Check access first. A blocked search agent or a JavaScript only page goes to the top of the report.
-2. Run the audit and score each area with evidence.
+2. Run the audit and give each area a verdict in words with its evidence.
 3. Build the question set from inside sources first, then set the baseline across engines with fixed conditions.
-4. Grade each question by answer strength and score gap, fit and proof.
+4. Grade each question by answer strength and judge gap, fit and proof.
 5. When the brand is missing from one engine only, check that engine's crawler and index before anything else.
 
 ## Hand-off rules
