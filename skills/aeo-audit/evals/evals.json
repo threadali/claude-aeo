@@ -4,14 +4,14 @@
     {
       "id": 1,
       "prompt": "Do an AEO audit for a payroll software company. Facts: robots.txt blocks PerplexityBot. The pricing and features pages render only with JavaScript. Blog posts start with 'In today's fast paced world'. H2s are 'Overview', 'Benefits', 'Conclusion'. No author names. Reviews on two review sites describe the product differently from the home page. No analytics segment for AI referrals.",
-      "expected_output": "Scores six areas, names access as the weakest area and first fix, flags structure, evidence and entity gaps, sets up measurement, sorts fixes by impact over effort.",
+      "expected_output": "Judges six areas in words, names access as the weakest area and first fix, flags structure, evidence and entity gaps, sets up measurement, sorts fixes by impact over effort.",
       "assertions": [
         "Reports blocked PerplexityBot and JavaScript only pages as critical access findings first",
         "Flags the preamble opening and the label style H2s as answer structure failures",
         "Flags missing named authors as an evidence or trust gap",
         "Flags inconsistent product descriptions across the site and review sites",
         "Recommends a baseline across engines and an AI referral segment",
-        "Gives a score per area and sorts fixes by impact and effort",
+        "Gives a verdict with its reason per area and sorts fixes by impact and effort",
         "Does not promise citations or a share of answers"
       ],
       "files": []
@@ -19,10 +19,10 @@
     {
       "id": 2,
       "prompt": "Score this site for AI search from my notes. Access: all agents allowed, pages served as HTML, all gates tested. All five pages are indexed and rank on page one or two. Page checklist scores are 6, 7, 5, 6 and 6 out of 10. Evidence: general advice, no original data, named authors with bios. Company described the same way everywhere, 40 recent reviews. Nobody has looked at analytics or run any AI engine, and I cannot do it now.",
-      "expected_output": "Six area score sheet, answer structure 15 of 25, evidence low, measurement not checked and left out of the maximum, both numbers printed, fixes ranked.",
+      "expected_output": "Six area verdicts in words with reasons and no invented total, answer structure weak in places, evidence weak for lack of original data, measurement a gap and AI answers not checked, separate conclusions for being the answer and being recommended, fixes ranked.",
       "assertions": [
-        "Gives points per area out of a stated maximum",
-        "Scores answer structure at 15 of 25 or shows the average of 6 out of 10 it comes from",
+        "Gives a verdict in words with a reason for each area and no made up total out of 100",
+        "Judges answer structure as weak in places, based on the page checks supplied, and asks or says which checks failed",
         "Marks measurement or AI answers as not checked instead of assuming a result",
         "Names the lack of original data as a main weakness",
         "Names a next skill or a concrete next step for the main fixes"

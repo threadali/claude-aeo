@@ -27,7 +27,7 @@ Answers in AI engines usually quote or restate a passage, not a whole page. Our 
 - Promise citations or a share of answers. Engines change their answers run to run.
 - Invent an AI answer, a review, a statistic, an award or a year in business.
 - Report from a word count or a heading alone. Read the passage, then quote it with its address.
-- Blend "not checked" into a score. An area nobody could check has no score.
+- Read "not checked" as good or bad. An area nobody could check has no verdict.
 
 Risky tactics such as fake reviews or planted forum posts get one plain warning. The client decides.
 
@@ -54,15 +54,15 @@ Write one line on what the business is before checking anything. It decides whic
 | Search Console | Helps | Real queries, positions, indexing | "skipped: no Search Console" and use live searches |
 | Bing Webmaster Tools | Helps | The index Copilot searches, and citation counts in its AI performance report | "skipped: no Bing access" |
 | Analytics | Helps | AI referral visits and what they do | "skipped: no analytics" |
-| An answer log from `ai-visibility-baseline` | Helps | What engines say today | "skipped: no baseline", and area six cannot pass |
+| An answer log from `ai-visibility-baseline` | Helps | What engines say today | "skipped: no baseline", and measurement is a finding |
 
-Facts about the business come from the owner first, then the owner's documents, then the site, then official registers, then third party pages. When two disagree, for example two founding years, list both with their addresses and ask. Never pick one.
+For what a register or regulator records, such as the legal name, founding date or a licence, the official source beats the owner's word. For prices, products and places served, take the owner's documents, then the owner, then the site, then third party pages. When two still disagree, list both with their addresses and ask. Never pick one.
 
 ## Step 1. Set the scope
 
 1. List the target questions and tag each as problem, options, comparison or decision.
 2. Match each question to the one page that should answer it. "No page" is a finding, not a blank.
-3. Pick five pages to score in full. Take the pages behind the most valuable questions, and never five from one template.
+3. Pick about five pages to read in full. Take the pages behind the most valuable questions, and never five from one template.
 4. Read the header, footer, about page, contact page and one author page as well. They carry the entity facts.
 5. Save raw HTML for each page, and the HTML after scripts for at least one page per template.
 6. Copy the five main facts into a small sheet before you read. What the business is, who it serves, price or price range, places served, founding year. Add a row each time a page, profile or markup block says something different.
@@ -71,7 +71,7 @@ Facts about the business come from the owner first, then the owner's documents, 
 
 | Situation | Choose |
 |---|---|
-| Up to about ten pages | Read all of them. Score the five nearest to a sale |
+| Up to about ten pages | Read all of them. Report on those nearest to a sale |
 | One strong template and many thin ones | One strong page, two from the thin template, the price page, the about page |
 | No price page | The page a buyer would open to find the price. The absence is a finding |
 | Help centre carries the answers | At least one help page |
@@ -97,52 +97,42 @@ Run the first line on every sampled page and keep the output with the audit. Run
 
 The script gives titles, headings, first sentences, section lengths, dates, authors, markup types and suspect phrases. It cannot tell whether an answer is right, clear or useful. Read every first sentence against its heading yourself, then every section it flags, then at least one section it did not flag.
 
-## Step 3. Score the six areas
+## Step 3. Judge the six areas
 
-The 100 points, their split, the caps and the pass at 70 are our starting values. No engine publishes such a scale. Change them when a client's case calls for it, write the change down, and keep it the same for the next audit so that the two can be compared.
+No engine publishes a scale, so give no total out of 100. Each area gets a verdict in words and the evidence that decided it. If the person asks for a number, give a count, such as "4 of 5 pages open with the answer", and say it is a count.
 
-Work in this order. The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. Run every line there and mark it pass, fault, not applicable or not checked. The page score is in `references/checklist.md`. Then run the block for the kind of business in `references/site-types.md`.
+The line by line checks for each area, with the fault and the fix, are in `references/checks.md`. The page checks are in `references/checklist.md`. Then run the block for the kind of business in `references/site-types.md`.
 
-**The order to work in.** Access lines first, on all five pages. If a page fails A1 or A2, note it and still read the page, because the owner will want the whole list in one go. Then read each page once from top to bottom before you mark any structure line. Marking while reading for the first time makes you miss how the page contradicts itself.
+**The order to work in.** Access lines first, on every sampled page. If a page fails A1 or A2, note it and still read the page, because the owner will want the whole list in one go. Then read each page once from top to bottom before you judge its structure. Judging while reading for the first time makes you miss how the page contradicts itself.
 
-| Area | Points | Where the points come from |
+| Area | What decides it | Bears on |
 |---|---|---|
-| 1. Access | 20 | The five gates of `ai-crawler-access` |
-| 2. Organic floor | 10 | Target pages indexed 4, ranking anywhere for their question 4, no two pages fighting for one question 2 |
-| 3. Answer structure | 25 | Average page checklist score out of 10, times 2.5 |
-| 4. Evidence | 20 | Specific claims 6, original information 6, sources and dates 4, named people 4 |
-| 5. Entity and reputation | 15 | One description everywhere 5, details and profiles linked 4, independent mentions and real reviews 6 |
-| 6. Measurement | 10 | Baseline across engines 5, AI referral segment 3, a repeat date in the diary 2 |
+| 1. Access | The five gates of `ai-crawler-access` | Both |
+| 2. Organic floor | Target pages indexed, ranking anywhere for their question, no two pages fighting for one question | Being the answer |
+| 3. Answer structure | The page checklist across the sampled pages | Being the answer |
+| 4. Evidence | Specific claims, original information, sources and dates, named people | Both |
+| 5. Entity and reputation | One description everywhere, details and profiles linked, independent mentions and real reviews | Being recommended |
+| 6. Measurement | A baseline across engines, an AI referral segment, a date for the next run | Both |
 
-**What each share of an area's points means**
-
-| Share | Means |
+| Verdict | Use it when |
 |---|---|
-| 90 to 100 percent | Every check passes, with evidence |
-| 70 to 89 percent | Small faults that do not stop a citation |
-| 40 to 69 percent | Works on some pages or some profiles only |
-| 1 to 39 percent | Mostly failing |
-| 0 | Failing everywhere, or a critical fault |
+| Sound | What matters passes, with evidence. Small faults are listed |
+| Weak in places | It works on some pages or profiles. Name the ones where it does not |
+| Holding you back | It fails where the valuable questions are, or fails nearly everywhere |
+| Not checked | Say what would settle it |
 
-**Gates that cap the total**
+**Two conclusions, kept apart.** Being the page that answers and being the brand that gets recommended are different jobs. The first is worked on your own pages. The second rests more on what others say about you, and a perfect page may not change it. Give each its own finding and its own first action.
 
-| Condition | The total cannot pass |
+**What comes first, whatever else you find**
+
+| Condition | Why it goes first |
 |---|---|
-| A search agent is blocked on key pages, or key answers need JavaScript | 40 |
-| Most target pages are not indexed | 50 |
-| Any invented review, author, credential or statistic is live on the site | 50 |
-| AI answers describe the brand wrongly and the site itself is the source | 65 |
+| A search agent is blocked on key pages, or key answers need JavaScript | Better text helps nobody who cannot read it |
+| Most target pages are not indexed | Google's AI features need the index, so new copy waits |
+| An invented review, author, credential or statistic is live on the site | It is a legal and trust risk. Take it down first |
+| AI answers describe the brand wrongly and the site itself is the source | Every other fix would spread the wrong fact |
 
-**Reading the total**
-
-| Total | Verdict | What to do next |
-|---|---|---|
-| 85 to 100 | Ready | Spend on mentions, original data and tracking |
-| 70 to 84 | Pass, with gaps | Fix the listed sections, then track |
-| 50 to 69 | Not ready | Fix the weakest area before writing anything new |
-| Under 50 | Blocked | Access, indexing or honesty first. Pause content |
-
-The pass line starts at 70 with no cap in force. The weakest area is reported first, because it holds the rest back. When an area was not checked, score out of the points that were, and print both numbers, such as "52 of 90, measurement not checked".
+With none of these, start with the weakest area on the page nearest to a sale.
 
 ## Step 4. Look where a careless pass does not
 
@@ -179,7 +169,7 @@ Every finding needs five things. The exact text or header, its address, why an e
 | **Medium impact.** Improves pages that already rank | Do now | Next | Later |
 | **Low impact.** Tidies, no page depends on it | Batch | Later | Drop, and say so |
 
-Impact is high when the fix lifts a cap, touches a question close to a sale, or repairs a fact that is wrong in AI answers. It is low when nobody asks the question or the page already passes.
+Impact is high when the fix removes something from the "comes first" table, touches a question close to a sale, or repairs a fact that is wrong in AI answers. It is low when nobody asks the question or the page already passes.
 
 The method for each common fix, with how to prove it worked, is in `references/fixes.md`.
 
@@ -191,7 +181,7 @@ The method for each common fix, with how to prove it worked, is in `references/f
 | A template fault and a page fault | The template | One change, many pages |
 | An old page that ranks and a new page | The old page | It has already passed the organic floor |
 | More mentions and a clear description | The description | New mentions would repeat the confusion |
-| Two pages of equal value | The one nearer to a sale | Its citation is worth more |
+| Two pages of equal value | The one nearer to a sale | Its reader is closer to buying |
 
 **Usual order, quickest first**
 1. Minutes. robots.txt line, stray `nosnippet`, wrong fact in the footer, missing author name, updated date shown.
@@ -211,36 +201,34 @@ Ask once, together, with a recommended answer first.
 
 ## Done when
 
-- All six areas have a score or a "not checked" with a reason.
-- Five pages were read in full, and each has a checklist score with failing lines quoted.
-- Every line in `references/checks.md` and in the block for this kind of business has a mark.
+- All six areas have a verdict with its reason, or a "not checked".
+- The sampled pages were read in full, with failing lines quoted.
+- Every line in `references/checks.md` and in the block for this kind of business was looked at. Only faults and unchecked lines go in the report.
 - Every finding carries an exact quote and an address, and appears once.
 - The fact sheet from step 1 lists every version of every main fact, and none was chosen without asking.
 - Every fix names an owner type (developer, writer, marketer or owner), an effort and a skill.
 - The three highest impact findings were opened again and still hold.
-- After fixes go live, steps 2 and 3 are run again on the same five pages, and both scores are shown side by side.
+- After fixes go live, steps 2 and 3 are run again on the same pages, and what failed before is shown beside what it does now.
 
 ## Write up
 
-**1. Verdict (one paragraph).** The weakest area, what it stops, and the first fix.
+**1. Verdict (one paragraph, then two lines).** The weakest area, what it stops, and the first fix. Then one line on being the page that answers and one on being the brand that is recommended.
 
-**2. Score sheet (table)**
+**2. Areas (table)**
 
-| Area | Score | Out of | Main reason | Cap |
-|---|---|---|---|---|
+| Area | Verdict | What decided it |
+|---|---|---|
 
-**3. Page scores (table)**
+**3. Pages (table)**
 
-| Page | Question it should answer | Score out of 10 | Failing checks | First fix |
-|---|---|---|---|---|
-
-Under the score sheet, one line of counts. "Lines 98, passed 58, faults 26, not applicable 6, not checked 8" (illustrative).
+| Page | Question it should answer | Failing checks | First fix |
+|---|---|---|---|
 
 **4. Findings (short bullets, grouped by area, worst first).** Exact quote, address, why it matters, fix. No table, no repeats. Refer back instead of restating.
 
 **5. Fix list (table)**
 
-| No. | Fix | Area | Impact | Effort | Owner | Skill | Expected effect |
+| No. | Fix | Helps (answer, recommended or both) | Impact | Effort | Owner | Skill | Expected effect |
 |---|---|---|---|---|---|---|---|
 
 Write the expected effect as what becomes possible, such as "PerplexityBot can read the pricing page", never as a promised citation.
@@ -256,7 +244,7 @@ Write the expected effect as what becomes possible, such as "PerplexityBot can r
 - **Case.** Shop and brand. **Question.** "Is a cordless vacuum strong enough for a house with two dogs".
 - **Finding, answer structure.** "Engineered to go further" sits under the H2 "Performance" on the product page. The heading is a label and the sentence answers nothing. Fix. Heading "Can a cordless vacuum pick up dog hair from carpet?", then a two sentence answer naming the head to use and the run time on that setting. Skill `answer-block-rewrite`.
 - **Finding, evidence.** The run time appears with no test conditions. Fix. State the mode, the head and the floor type beside the number.
-- **Score sheet row.** Answer structure, 12 of 25 (illustrative), label headings on four of five pages, no cap.
+- **Area row.** Answer structure, holding you back. Four of the five pages use label headings and open with a slogan.
 - **Fix list row.** Rewrite three opening answers, high impact, hours, writer, `answer-block-rewrite`. Expected effect, each section can be quoted alone.
 
 ## Hand-offs
@@ -266,8 +254,8 @@ Write the expected effect as what becomes possible, such as "PerplexityBot can r
 | Any access gate fails | `ai-crawler-access` | Domain and key pages |
 | No question list, or a drafted one | `question-research` | The draft list |
 | Questions exist, no order | `answer-gap-grading` | The list and the answer log |
-| Page scores 6 to 8 | `answer-block-rewrite` | The page and its failing checks |
-| Page scores 0 to 5, or no page exists | `fan-out-map`, then `answer-first-writing` | The question, persona and stage |
+| Some sections of a page fail | `answer-block-rewrite` | The page and its failing checks |
+| Most of a page fails, or no page exists | `fan-out-map`, then `answer-first-writing` | The question, persona and stage |
 | No original information | `information-gain` | The list of records the business keeps |
 | Brand described differently in places | `entity-building` | Every variant with its address |
 | Absent from cited third party pages | `brand-mentions` | The cited domains |

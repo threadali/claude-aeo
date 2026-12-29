@@ -1,6 +1,6 @@
 # Extra checks by kind of business
 
-Run the block that fits, in addition to `checks.md`. A business that is two kinds, such as a shop with a repair service, gets both blocks. The area in the last column is where a fault lowers the score.
+Run the block that fits, in addition to `checks.md`. A business that is two kinds, such as a shop with a repair service, gets both blocks. The last column names the area a fault belongs to.
 
 ## Local or service area business
 

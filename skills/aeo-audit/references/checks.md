@@ -1,12 +1,12 @@
 # The checks behind each area
 
-Mark every line pass, fault, not applicable or not checked. A fault needs the exact text or header and its address. "Not applicable" and "not checked" both need a reason, and neither counts as a pass. Quote the line number, such as S7, in the findings so the reader can come back to the rule.
+Go through every line and write down the faults and the lines you could not check. A fault needs the exact text or header and its address. A line you could not check is not a pass. Quote the line number, such as S7, in the findings so the reader can come back to the rule.
 
-A line with a page scope is run on each of the five sampled pages. A line with a site scope is run once.
+A line with a page scope is run on each sampled page. A line with a site scope is run once.
 
 ## 1. Access
 
-Run `ai-crawler-access` and copy its gate table, which gives the 20 points. The lines below tell you before the full run whether the site has a serious problem.
+Run `ai-crawler-access` and copy its gate table. The lines below tell you before the full run whether the site has a serious problem.
 
 | No. | Check | Scope | Fault | Fix |
 |---|---|---|---|---|
@@ -23,22 +23,22 @@ Run `ai-crawler-access` and copy its gate table, which gives the 20 points. The 
 
 [Google states](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) that a page must be indexed and allowed to show a snippet to appear in its AI features, and that ordinary search work is what counts there. Since August 2026 the site must also be included under Settings, Search generative AI in Search Console, which is the default. For other engines the link between ranking and citation is something to test.
 
-| No. | Check | Scope | Counts toward | Fault | Fix |
+| No. | Check | Scope | Part | Fault | Fix |
 |---|---|---|---|---|---|
-| F1 | Indexed in Google | Page | Indexed, 4 | Crawled and not indexed | Improve or merge the page. Resubmitting alone rarely helps |
-| F2 | Indexed in Bing | Page | Indexed, 4 | Never verified, or absent | Verify, submit the sitemap |
-| F3 | Canonical points to itself | Page | Indexed, 4 | Points to a page without the answer | Correct it |
-| F4 | Page is in the sitemap | Page | Indexed, 4 | Missing, while tags, authors and thank you pages are listed | Add the page, take the junk out |
-| F5 | Ranks for its question, somewhere in the first five pages and ideally the first two | Page | Ranking, 4 | Nowhere | SEO work before AEO work |
-| F6 | The page type matches what ranks | Page | Ranking, 4 | A product page set against a results page full of guides, or the reverse | Answer the question on the type of page people want |
-| F7 | Title tag names the question or its answer | Page | Ranking, 4 | "Home", "Services", or the same title on several pages | Unique title in the buyer's words |
-| F8 | Two or more relevant pages link to it in body text | Page | Ranking, 4 | Reachable only from a sitemap or a footer | Link from the hub and one related answer |
-| F9 | One page per question | Site | No clash, 2 | Two or more pages answer it with different facts | Keep the strongest, fold the others in, redirect |
-| F10 | Tag, category and author archives do not outrank the answer page | Site | No clash, 2 | An archive of excerpts ranks in its place | Write a real introduction on the archive or keep it out of the index |
+| F1 | Indexed in Google | Page | Indexed | Crawled and not indexed | Improve or merge the page. Resubmitting alone rarely helps |
+| F2 | Indexed in Bing | Page | Indexed | Never verified, or absent | Verify, submit the sitemap |
+| F3 | Canonical points to itself | Page | Indexed | Points to a page without the answer | Correct it |
+| F4 | Page is in the sitemap | Page | Indexed | Missing, while tags, authors and thank you pages are listed | Add the page, take the junk out |
+| F5 | Ranks for its question, somewhere in the first five pages and ideally the first two | Page | Ranking | Nowhere | SEO work before AEO work |
+| F6 | The page type matches what ranks | Page | Ranking | A product page set against a results page full of guides, or the reverse | Answer the question on the type of page people want |
+| F7 | Title tag names the question or its answer | Page | Ranking | "Home", "Services", or the same title on several pages | Unique title in the buyer's words |
+| F8 | Two or more relevant pages link to it in body text | Page | Ranking | Reachable only from a sitemap or a footer | Link from the hub and one related answer |
+| F9 | One page per question | Site | No clash | Two or more pages answer it with different facts | Keep the strongest, fold the others in, redirect |
+| F10 | Tag, category and author archives do not outrank the answer page | Site | No clash | An archive of excerpts ranks in its place | Write a real introduction on the archive or keep it out of the index |
 
 ## 3. Answer structure
 
-Score each page with the ten point list in `checklist.md`. Then run these lines, which explain why a point was lost and catch what the ten points do not.
+Read each page against `checklist.md`. Then run these lines, which explain why a check failed and catch what the ten checks do not.
 
 **The top of the page**
 
@@ -74,25 +74,25 @@ Score each page with the ten point list in `checklist.md`. Then run these lines,
 | S18 | Label headings on one template | The template prints them | One developer fix covers many pages |
 | S19 | Good answers sitting low on the page | Written to keep people scrolling | Move answers up |
 | S20 | Sections over about 250 words under one heading | Two questions share a heading | Split them |
-| S21 | Very short sections with no condition or number | Nothing to quote | Add the fact, not more words |
+| S21 | Very short sections with no condition or number | Nothing the reader can act on | Add the fact, not more words |
 | S22 | The same block of text on many pages | Location or product pages built by swapping one word | Keep one general page. Give each of the others something only true there |
 | S23 | A block of text that belongs to another page or another brand | Copied template | Rewrite, then search the site for the same line |
 
 ## 4. Evidence
 
-| No. | Check | Points | Fault | Fix |
+| No. | Check | Part | Fault | Fix |
 |---|---|---|---|---|
-| E1 | Most sections hold a number, threshold, time frame or named condition | Specific, 6 | General advice that any site could print | Add the figure the business knows |
-| E2 | Each figure says what was measured, on what and when | Specific, 6 | "Lasts 10 hours" with no conditions | Name the setting, the sample and the date |
-| E3 | At least one fact per page found nowhere else, with sample and period | Original, 6 | None on any page | Run `information-gain` |
-| E4 | First hand proof, such as own photos, a worked example or a test | Original, 6 | Stock pictures and a rewrite of the top results | Photograph the work, describe one real job |
-| E5 | Outside facts name the source and year in the sentence and link to the original | Sources, 2 | "Studies show", or a link to another blog quoting it | Find the original, or cut the claim |
-| E6 | Cited links still open and still say it | Sources, 2 | Dead link, or a page that says something else | Replace the source or remove the claim |
-| E7 | A visible updated date matches the markup and a real change | Dates, 2 | No date, or a date that moves with no change in the text | Show the real one |
-| E8 | Nothing on the page has gone out of date | Dates, 2 | "This year", a past event in the future tense, a retired product | Write the year, remove the rest |
-| E9 | A real author or reviewer with a page that proves the experience | People, 4 | "Admin", "Team", or a person who cannot be found anywhere | Name the real person. Never invent one |
-| E10 | The author's experience fits this subject | People, 4 | One person signs articles on tax, roofing and nutrition | Name who really wrote or checked each |
-| E11 | Quoted customers can be traced to a real job, order or review | People, 4 | First name and a stock face | Ask for the record. Remove it if there is none |
+| E1 | Most sections hold a number, threshold, time frame or named condition | Specific | General advice that any site could print | Add the figure the business knows |
+| E2 | Each figure says what was measured, on what and when | Specific | "Lasts 10 hours" with no conditions | Name the setting, the sample and the date |
+| E3 | At least one fact per page found nowhere else, with sample and period | Original | None on any page | Run `information-gain` |
+| E4 | First hand proof, such as own photos, a worked example or a test | Original | Stock pictures and a rewrite of the top results | Photograph the work, describe one real job |
+| E5 | Outside facts name the source and year in the sentence and link to the original | Sources | "Studies show", or a link to another blog quoting it | Find the original, or cut the claim |
+| E6 | Cited links still open and still say it | Sources | Dead link, or a page that says something else | Replace the source or remove the claim |
+| E7 | A visible updated date matches the markup and a real change | Dates | No date, or a date that moves with no change in the text | Show the real one |
+| E8 | Nothing on the page has gone out of date | Dates | "This year", a past event in the future tense, a retired product | Write the year, remove the rest |
+| E9 | A real author or reviewer with a page that proves the experience | People | "Admin", "Team", or a person who cannot be found anywhere | Name the real person. Never invent one |
+| E10 | The author's experience fits this subject | People | One person signs articles on tax, roofing and nutrition | Name who really wrote or checked each |
+| E11 | Quoted customers can be traced to a real job, order or review | People | First name and a stock face | Ask for the record. Remove it if there is none |
 
 **Claims that need a second look every time**
 
@@ -109,36 +109,36 @@ Score each page with the ten point list in `checklist.md`. Then run these lines,
 
 ## 5. Entity and reputation
 
-| No. | Check | Points | Fault | Fix |
+| No. | Check | Part | Fault | Fix |
 |---|---|---|---|---|
-| B1 | Home, about, footer, markup and main profiles say the same thing in close wording | Description, 5 | Category or audience differs between places | `entity-building` |
-| B2 | The home page says what the business is in one plain sentence | Description, 5 | "We help you thrive" and nothing else | Name, category, audience, place |
-| B3 | One name is used, with the legal name explained once | Description, 5 | Three spellings, or the product name used as the company name | Choose one and state how the others relate |
-| B4 | Name, address, phone, founding year and founder agree everywhere | Details, 4 | Any variant | List all variants, ask which is right |
-| B5 | Organization markup lists official profiles, and each links back | Details, 4 | Dead, missing or unofficial profiles | `aeo-schema` |
-| B6 | The about page names real people and says how to reach them | Details, 4 | No names, a form and no address | Add names, roles and one direct contact |
-| B7 | Named and described on several sites the brand does not control, some within the last year | Mentions, 6 | Only its own pages and paid listings | `brand-mentions` |
-| B8 | Those descriptions match what the business does today | Mentions, 6 | Directories list a closed branch, an old service or a former owner | Correct the largest first |
-| B9 | Recent reviews on a platform that checks them, answered by the business | Mentions, 6 | None, very old, or copied to the site with no source | Ask real customers, within the platform's rules |
-| B10 | The review text mentions what the business wants to be known for | Mentions, 6 | "Great service" forty times | Reply to reviews by naming the job that was done. Do not ask for particular content where the platform forbids it, as Google does. Never supply the wording |
-| B11 | A search for the name shows this business | Mentions, 6 | Another firm, a person or a common word | Add the category to the name everywhere, then `entity-building` |
+| B1 | Home, about, footer, markup and main profiles say the same thing in close wording | Description | Category or audience differs between places | `entity-building` |
+| B2 | The home page says what the business is in one plain sentence | Description | "We help you thrive" and nothing else | Name, category, audience, place |
+| B3 | One name is used, with the legal name explained once | Description | Three spellings, or the product name used as the company name | Choose one and state how the others relate |
+| B4 | Name, address, phone, founding year and founder agree everywhere | Details | Any variant | List all variants, ask which is right |
+| B5 | Organization markup lists official profiles, and each links back | Details | Dead, missing or unofficial profiles | `aeo-schema` |
+| B6 | The about page names real people and says how to reach them | Details | No names, a form and no address | Add names, roles and one direct contact |
+| B7 | Named and described on several sites the brand does not control, some within the last year | Mentions | Only its own pages and paid listings | `brand-mentions` |
+| B8 | Those descriptions match what the business does today | Mentions | Directories list a closed branch, an old service or a former owner | Correct the largest first |
+| B9 | Recent reviews on a platform that checks them, answered by the business | Mentions | None, very old, or copied to the site with no source | Ask real customers, within the platform's rules |
+| B10 | The review text mentions what the business wants to be known for | Mentions | "Great service" forty times | Reply to reviews by naming the job that was done. Do not ask for particular content where the platform forbids it, as Google does. Never supply the wording |
+| B11 | A search for the name shows this business | Mentions | Another firm, a person or a common word | Add the category to the name everywhere, then `entity-building` |
 
 Search for the brand name with its category, with "reviews" and with "alternatives". Read the first page of each. Copy the sentence each result uses to describe the brand, because the differences between those sentences are the finding.
 
 ## 6. Measurement
 
-| No. | Check | Points | Fault | Fix |
+| No. | Check | Part | Fault | Fix |
 |---|---|---|---|---|
-| M1 | 20 or more questions, three or more engines, repeated runs, written conditions | Baseline, 5 | One screenshot, or nothing | `ai-visibility-baseline` |
-| M2 | Cited and named are logged apart | Baseline, 5 | One "visibility" figure from a tool nobody can explain | Log the two in their own columns |
-| M3 | AI assistants grouped apart from other referrals | Segment, 3 | Visits buried in Referral | `citation-tracking` |
-| M4 | A sale or lead from that group can be seen | Segment, 3 | Visits only | Add the group to the conversion report |
-| M5 | New customers are asked how they heard of the business | Segment, 3 | No field, or a list with no AI option | Add the option to the form and the phone script |
-| M6 | A date and a named person for the next run | Date, 2 | Nobody owns it | Set both |
+| M1 | 20 or more questions, three or more engines, repeated runs, written conditions | Baseline | One screenshot, or nothing | `ai-visibility-baseline` |
+| M2 | Cited and named are logged apart | Baseline | One "visibility" figure from a tool nobody can explain | Log the two in their own columns |
+| M3 | AI assistants grouped apart from other referrals | Segment | Visits buried in Referral | `citation-tracking` |
+| M4 | A sale or lead from that group can be seen | Segment | Visits only | Add the group to the conversion report |
+| M5 | New customers are asked how they heard of the business | Segment | No field, or a list with no AI option | Add the option to the form and the phone script |
+| M6 | A date and a named person for the next run | Date | Nobody owns it | Set both |
 
 ## 7. Hidden places
 
-These carry no points of their own. A fault here lowers the area it belongs to.
+A fault here counts in the area it belongs to.
 
 | No. | Place | Look for | Area |
 |---|---|---|---|
@@ -159,7 +159,7 @@ These carry no points of their own. A fault here lowers the area it belongs to.
 
 ## Quirks worth knowing
 
-- A page can rank first and never be cited, when its answer is spread over six paragraphs. Ranking and quoting are different tests.
+- A page can rank first and not be cited. Ranking and quoting are different tests, and no engine says why one page was left out, so report causes as likely and not as known.
 - Asking an assistant "why don't you cite us" gives a plausible story, not evidence. Use what it cites, not what it says about itself.
 - The same question asked twice can return different sources. Never report a single run as a fact about the engine.
 - Site templates often print the author and date in the markup and not on the page. Check both.

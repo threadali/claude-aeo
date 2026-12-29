@@ -156,7 +156,7 @@ python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" raw.html rendere
 | H3 | Prices, spec tables and FAQ answers are there. These are the parts most often loaded later | Widget or app adds them | Move the data into the page |
 | H4 | Links to other pages are real `<a href>` links | Click handlers | Use links |
 | H5 | The main content comes early | Thousands of lines of menu before the answer, so a fetcher with a size limit may cut it off. Googlebot reads the first 2 MB of an HTML file | Move the menu markup after the content, or trim it |
-| H6 | Raw text share is ideally above 90 percent of the rendered text | Between 50 and 90, read what is missing. Below 50, treat the page as unreadable for any fetcher that skips scripts. The two figures are our starting values, so change them to fit | Start with the part that holds the answer |
+| H6 | Nearly all the rendered text is in the raw HTML | A clear difference. Read what is missing, because a lost answer matters and a lost menu does not | Start with the part that holds the answer |
 
 Lines H7 to H16 in `references/deep-checks.md` go through the usual fault for each way of building a site. Run the ones that fit.
 
@@ -211,17 +211,15 @@ llms.txt is not on this list. It opens and blocks nothing, and it is never the f
 
 ## Step 8. Give the verdict
 
-One gate per link in the chain. A gate that was not tested is "not checked", never "pass".
+One gate per link in the chain. A gate that was not tested is "not checked", never "pass". One critical gate makes the verdict "blocked", however well the others do. Name the pages when a gate passes on some and not on others.
 
-| Gate | Pass | Critical | Points |
-|---|---|---|---|
-| Robots | Every search and user agent allowed on every key page | Any search agent blocked on a key page | 6 |
-| Edge | Key text returned to every agent, or the log shows real agents getting 200 | Confirmed refusals or challenge pages | 6 |
-| Raw HTML | Answer, headings and FAQ present without scripts | Answer missing | 4 |
-| Quoting allowed | No blocking control on key pages | `noindex` or `nosnippet` on a key page | 2 |
-| Indexes | Key pages in Google and in Bing | Missing from either | 2 |
-
-The total out of 20 is the access score in `aeo-audit`. Half points are allowed for a gate that passes on some key pages only. Any critical result makes the verdict "blocked" whatever the total says. An unchecked gate scores nothing and is left out of the maximum, so report "11 of 14, edge not checked".
+| Gate | Pass | Critical |
+|---|---|---|
+| Robots | Every search and user agent allowed on every key page | Any search agent blocked on a key page |
+| Edge | Key text returned to every agent, or the log shows real agents getting 200 | Confirmed refusals or challenge pages |
+| Raw HTML | Answer, headings and FAQ present without scripts | Answer missing |
+| Quoting allowed | No blocking control on key pages | `noindex` or `nosnippet` on a key page |
+| Indexes | Key pages in Google and in Bing | Missing from either |
 
 **From the gates to a sentence the owner understands**
 
