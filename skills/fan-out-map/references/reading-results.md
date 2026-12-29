@@ -15,7 +15,7 @@ Searching is quick. Turning what you see into rows is where the quality comes fr
 | Two kinds of page mixed | The question is read in two ways | Decide which reader is yours and say so in the root |
 | A calculator or a map at the top | People want their own figure | A row that shows how to work it out, with one example |
 | Dates in most titles | Fresh facts matter | Add the check rows for price, rule or version |
-| The same three facts on every page | Common ground | Cover it in one line each. It will not earn the citation |
+| The same three facts on every page | Common ground | Cover it in one line each. It gives nobody a reason to pick your page |
 
 ## From an assistant's answer
 
@@ -36,7 +36,7 @@ Open each cited page and answer these before you grade the gap.
 
 | No. | Ask | If the answer is no |
 |---|---|---|
-| G1 | Is the sentence that was used really on the page | The engine joined it from parts. A page that says it outright has a chance |
+| G1 | Is the sentence that was used really on the page | The engine joined it from parts. A page that says it outright may be easier to quote. That is an idea to test |
 | G2 | Does it answer this row, or only touch it | Partial |
 | G3 | Does it give the condition or the number | Partial |
 | G4 | Is it for this buyer, place and currency | Yes, there is a gap |
@@ -79,8 +79,8 @@ The test is always the same. Write the one line answer to each. If you would wri
 | V2 | The one sentence answer is written and true | "[to do]" | Write it, or narrow the root |
 | V3 | Every direction has a row or a reason | A direction is empty and nobody says why | Go through the patterns again |
 | V4 | The rows for this kind of question in `case-maps.md` were compared | Not opened | Compare, add what is missing |
-| V5 | At least one row says who should not | Everyone is a customer | Add it |
-| V6 | At least one row is about doing nothing or keeping what they have | Only products are compared | Add it |
+| V5 | A row says who should not, when there is such a person | Everyone is a customer | Add it |
+| V6 | A row is about doing nothing or keeping what they have | Only products are compared | Add it |
 | V7 | Each constraint changes the answer | Decoration | Delete |
 | V8 | Tags are honest | "Seen" with no engine or date | Retag as "reasoned" |
 | V9 | Weight 3 is rare enough to mean something | Everything is a 3 | Ask what would make the core answer wrong. Only those |

@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "Make a fan-out map for 'what solar battery size do I need for a 3 bedroom house in Arizona'. The client sells and installs batteries. Tell me whether this is one article or more.",
-      "expected_output": "Writes the core question with persona and stage, expands into 8 to 15 sub questions across meaning, conditions, comparison, constraints and steps, notes gaps, makes a reasoned one or several page decision, and gives question style H2s.",
+      "expected_output": "Writes the core question with persona and stage, expands into the distinct sub questions this buyer needs across meaning, conditions, comparison, constraints and steps, notes gaps, makes a reasoned one or several page decision, and gives question style H2s.",
       "assertions": [
-        "Produces between 8 and 15 sub questions",
+        "Produces as many distinct sub questions as this buyer needs, often 8 to 15, with no synonyms of the root",
         "Covers all five directions including at least one constraint such as Arizona heat, budget or outage length",
         "Marks for each sub question whether a good answer already exists or a gap",
         "Makes an explicit one page or split decision with a reason tied to stage, persona or length",

@@ -12,7 +12,7 @@ Run F lines while filling `facts.csv`, T lines on the finished table, W lines on
 | F4 | An absence is proven | "No API", because you did not see one | Their documentation or their support says no. Otherwise "not listed on [page], [date]" |
 | F5 | A limit is current and has its unit | "10 GB", per user or per company unknown | Quote the line from the plan page |
 | F6 | A certificate is on the issuer's list or the rival's trust page | "Probably compliant" | Leave out |
-| F7 | A performance figure comes from a dated test with a method | "Twice as fast" from their advert, or ours | Say whose claim it is, or remove it |
+| F7 | A performance figure comes from our own dated test with the method shown, or is named as somebody else's | "Twice as fast" from their advert, or ours | Say whose claim it is, or remove it |
 | F8 | A review theme has at least a few recent reviews behind it, with links | One angry review | Leave out, or say "one reviewer" and ask if it is worth the space |
 | F9 | Promotions are not taken for prices | First three months at half price | Normal price first, offer in brackets with the end date |
 | F10 | Name, owner and status of the rival are current | A brand that was merged last year | Say what became of it |
@@ -24,7 +24,7 @@ Run F lines while filling `facts.csv`, T lines on the finished table, W lines on
 |---|---|---|---|
 | O1 | Each value is on our public site too | The comparison is the only page that says it | Publish it there first |
 | O2 | Planned features are not in the table | "Coming soon" as a yes | "No", with the plan in the text only if it is public |
-| O3 | Two limits have been named by someone who talks to customers | "Our weakness is that we care too much" | Read lost deals and support tickets |
+| O3 | The limits have been named by someone who talks to customers | "Our weakness is that we care too much" | Read lost deals and support tickets |
 | O4 | Our price includes what the buyer must also buy | Set up fee left out | Add it to the first year cost |
 
 ## Table

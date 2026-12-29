@@ -68,7 +68,7 @@ Write each one narrowly enough that you could pick the person out of a room.
 | Not this person | A firm with its own payroll team | (blank) |
 
 - Take them from real customers. Ask who the last five good customers were and what started the search.
-- Three is a working number. Merge two that would accept the same answers.
+- Three is a working number, and two or four are fine. Merge two that would accept the same answers.
 - Separate the user, the payer and the approver when they are different people.
 
 ## Step 2. Mine each tier
@@ -93,6 +93,7 @@ Write each one narrowly enough that you could pick the person out of a room.
 - Search the problem in the buyer's words, not the category name.
 - Read the replies. The follow up question is usually sharper than the post.
 - Note the date. Old threads describe old products.
+- A thread proves that somebody asked. The claims in it are leads to check, votes show attention and not accuracy, and one person's story is not a trend.
 
 **Search**
 - Search each root question and copy People also ask, autocomplete and related searches.
@@ -140,7 +141,7 @@ Write the constrained version beside the plain one, for example "for a clinic wi
 
 ## Step 5. Build the language bank
 
-Eight to twelve exact phrases per persona.
+The exact phrases each persona uses, as many as the sources hold.
 
 | Phrase as said | Means | Trade word to avoid | Use in |
 |---|---|---|---|
@@ -159,20 +160,7 @@ python "${CLAUDE_SKILL_DIR}/scripts/question_bank.py" questions.csv --products "
 - Read every row flagged for personal data, and then a random ten that were not.
 - Rewrite problem questions that hold a product name, or move them to a later stage.
 - Run lines B1 to B7 of `references/mining.md` on the bank as a whole.
-- Fill thin cells by going back to a source. If nothing turns up, write "thin, no source" and do not invent eight questions to fill it.
-
-**Score the bank**
-
-| Category | Points | Full marks |
-|---|---|---|
-| Real sources | 30 | 80 percent or more of rows from a real source, inside tier included |
-| Coverage | 20 | Eight or more per persona and stage, or the thin cells explained |
-| Constraints | 15 | About a third of rows carry one |
-| Wording | 15 | Reads like people, not keywords |
-| Clean | 10 | No personal data, no duplicates |
-| Confirmed twice | 10 | Ten or more questions found in two tiers |
-
-Pass is 75 as a starting value you can change. With no inside source, 70 is the ceiling, and the bank is called "outside view only".
+- Fill thin cells by going back to a source. If nothing turns up, write "thin, no source" and leave it thin.
 
 ## Look where a careless pass does not
 
@@ -193,8 +181,8 @@ Pass is 75 as a starting value you can change. With no inside source, 70 is the 
 
 ## Done when
 
-- Three personas each have every field filled from a source or marked assumed.
-- Each row has a persona, a stage and a tier.
+- Each persona has every field filled from a source or marked assumed.
+- Each row has a persona, a stage and a tier. With no inside source the bank is called "outside view only".
 - The script was run, and every flag was read and settled.
 - Ten rows were traced back to their source, with the result noted.
 - Questions confirmed in two tiers are listed.
@@ -235,7 +223,7 @@ Pass is 75 as a starting value you can change. With no inside source, 70 is the 
 
 - The first row names no product, so it belongs to the problem stage.
 - "Is it a good bike" was left out. No constraint, and no person behind it.
-- Every row is "draft", so this bank scores low until reviews or tickets confirm it.
+- Every row is "draft", so this bank is a list of guesses until reviews or tickets confirm it.
 
 ## Hand-offs
 

@@ -52,7 +52,7 @@ There is early research behind this. Aggarwal and colleagues ([Generative Engine
 | Target questions | Helps | Which facts matter | Take from `answer-gap-grading` |
 | The top pages today | Helps | What is already known | "skipped: no live results" |
 
-When a record and a person's memory disagree, count the record and ask what explains the difference. The explanation is often the better fact.
+A general remark from the client can prove what the product does. It cannot prove results, health, safety or legal claims, so those need a record or an official source. When a record and a person's memory disagree, count the record and ask what explains the difference. The explanation is often the better fact.
 
 ## Step 1. List what the business records
 
@@ -158,17 +158,15 @@ The study outline is in `references/stat-library.md`.
 
 Add each approved fact to the library. Writers paste the wording and do not paraphrase. Review every six months. Mark old rows retired with a date, and never delete them, because old pages may still quote them.
 
-## Score each fact
+## Judge each fact
 
-| Category | Points | Full marks |
-|---|---|---|
-| Unique | 25 | Nobody else can publish it |
-| Useful | 25 | Changes what a buyer would do |
-| Sound | 25 | Sample, period, counting rule, bias considered |
-| Quotable | 15 | One sentence that is right alone |
-| Safe | 10 | No personal data, owner agrees |
+Use a fact when all of these are true. When one is missing, name it and keep digging.
 
-Use facts at 70 or more, with nothing at zero. Under 70, name the missing part and keep digging.
+- **New.** The pages already out there do not say it. A known point in new words is not new.
+- **Useful.** It changes what a buyer would do.
+- **Sound.** Sample, period, counting rule and bias were considered. Expert detail is labelled an observation instead.
+- **Quotable.** One sentence is right alone.
+- **Safe.** No personal data, and the owner agrees.
 
 ## Look where a careless pass does not
 
@@ -190,7 +188,7 @@ Use facts at 70 or more, with nothing at zero. Under 70, name the missing part a
 
 - Every fact has count, sample, dates, rule and attribution, or is labelled an observation.
 - The script finds no mismatch between quote and numbers.
-- Lines C1 to G4 that apply are marked, and the fact was searched for to see whether it is new.
+- No fault from lines C1 to G4 is open, and the fact was searched for to see whether it is new.
 - No person or customer can be identified without written consent.
 - Each of the top three facts has a page and a position on it.
 - The owner approved the exact wording.
@@ -201,8 +199,8 @@ Use facts at 70 or more, with nothing at zero. Under 70, name the missing part a
 
 **Library (table, also `stats.csv`)**
 
-| Id | Quote | Source inside | Sample | Period | How counted | Attribution | Answers which question | Used on | Score |
-|---|---|---|---|---|---|---|---|---|---|
+| Id | Quote | Source inside | Sample | Period | How counted | Attribution | Answers which question | Used on |
+|---|---|---|---|---|---|---|---|---|
 
 **Where they go (table)**
 
@@ -230,4 +228,4 @@ Use facts at 70 or more, with nothing at zero. Under 70, name the missing part a
 - `answer-first-writing` or `answer-block-rewrite` with the fact and its place.
 - `aeo-schema` for a study, with author, dates and method.
 - `brand-mentions` with one fact journalists can use.
-- `answer-gap-grading` to raise the proof score of a waiting question.
+- `answer-gap-grading` to raise the proof of a waiting question.

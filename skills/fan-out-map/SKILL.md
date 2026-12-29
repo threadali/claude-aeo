@@ -65,7 +65,7 @@ Our working idea is that a page can be cited for one of those narrower searches 
 | buyer | Support, sales, reviews or a community thread |
 | reasoned | You worked it out from the patterns. Useful, and labelled |
 
-A map where every row is "reasoned" is a draft. Say so at the top.
+A map where every row is "reasoned", or built with no live access, is a draft. Say so at the top.
 
 ## Step 1. Write the root
 
@@ -93,7 +93,7 @@ Then add two passes that most maps miss.
 - **The next turn.** After reading your one sentence answer, what does the person ask next? Write the two likeliest follow ups.
 - **The check.** What would a careful engine look up to verify the answer? Prices, a standard, a rule, a maker's limit, a date.
 
-For one page, a map ideally holds 8 to 15 sub questions. Under 8 usually means a direction was skipped, or the question is a section and not a page. Over 15 usually means two stages are mixed. When the person wants a whole topic, build one map per root question, never one giant map.
+A map holds as many rows as the buyer needs. For one page that is often 8 to 15. A much shorter one can mean a direction was skipped, or that the question is a section and not a page. A much longer one often mixes two stages. When the person wants a whole topic, build one map per root question, never one giant map.
 
 ## Step 3. Check it against reality
 
@@ -146,8 +146,8 @@ Decide row by row, then look at the total.
 | Answer fits in two to four sentences and stands alone | FAQ on this page |
 | Different stage, for example "what is it" on a price page | Link to another page. Split if none exists |
 | Different persona | Split |
-| Needs more than about 1,500 words to answer properly | Split |
-| The page would pass about 2,500 words with it, and it has weight 1 or 2 | Split, or move to FAQ |
+| Needs a full page of its own to answer properly | Split |
+| Would bury the core answer, and has weight 1 or 2 | Split, or move to FAQ |
 | An existing page already answers it well | Link, and do not write it twice |
 | Off topic for the business | Drop, with the reason |
 
@@ -158,9 +158,9 @@ Decide row by row, then look at the total.
 | One persona, one stage, most rows kept | One page |
 | Rows fall into two or more clear stages | One page per stage, linked in the order a buyer moves |
 | One split row has five or more follow ups of its own | It is a root. Give it its own map |
-| Splits would leave pages with one short answer each | Bring them back as sections or FAQ. Thin pages lose |
+| Splits would leave pages with one short answer each | Bring them back as sections or FAQ. One short answer is not worth a click |
 
-The word figures are starting values, not limits. Meaning decides, length only warns.
+Meaning decides. A word count does not.
 
 ## Step 7. Turn rows into headings
 
@@ -179,24 +179,11 @@ Save the map as CSV with the columns in the write up, then run this.
 python "${CLAUDE_SKILL_DIR}/scripts/fanout_check.py" map.csv
 ```
 
-It counts directions, tags, weights and decisions, finds near duplicate wording to look at, and lists empty cells. For an existing page, fill the `covered` column by reading the page, and the script adds weighted coverage. It never decides coverage from matching words, because a page can use every word and answer nothing.
+It counts directions, tags, weights and decisions, finds near duplicate wording to look at, and lists empty cells. For an existing page, fill the `covered` column by reading the page, and the script adds weighted coverage. Treat that figure as a hint. It never decides coverage from matching words, because a page can use every word and answer nothing.
 
 Then read the map once against lines V1 to V18 in `references/reading-results.md`. The script finds empty cells. It cannot see a tag that is not honest or a constraint that changes nothing.
 
-**Score the map**
-
-| Category | Points | Full marks |
-|---|---|---|
-| All five directions used, or a reason given for one left out | 20 | Every direction, with at least one real constraint |
-| Evidence | 20 | Half the rows or more are seen, search or buyer |
-| Distinct rows | 15 | Every row needs its own answer |
-| Gap grading | 15 | Every row names a page or says "no good answer" |
-| Page decision | 15 | Reason given in terms of stage, persona or length |
-| Headings | 15 | Every kept row is a question with a one line answer or a named missing fact |
-
-Pass is 75 with nothing at zero. That line and the points are starting values you can change. A map built with no live access can reach 65 at most. That is honest, and it is a draft.
-
-**Coverage of an existing page.** Weighted coverage is ideally 80 percent or more of the kept rows, and every weight 3 row is fully covered. Under 60 percent means rewrite from the map. Between the two, add the missing sections with `answer-block-rewrite`.
+**An existing page.** Look at which rows are missing, not how many. If weight 3 rows are missing or the page answers another question, rewrite from the map. If the core is there, add the missing sections with `answer-block-rewrite`. If only weight 1 rows are missing, leave the page alone.
 
 ## Where careless maps go wrong
 
@@ -221,7 +208,7 @@ Pass is 75 with nothing at zero. That line and the points are starting values yo
 - Every row has a direction, a source tag, a weight, a gap grade and a decision.
 - The script reports no empty cells, and each near duplicate pair was read and settled.
 - The block for this kind of question was compared, and each row left out has a reason.
-- Lines V1 to V18 all pass, or the fault is named under "Still open".
+- Faults from lines V1 to V18 are fixed, or named under "Still open".
 - Every page in the plan has a title, a core question and an H2 list, and no question appears on two pages.
 - The unchecked parts are listed with what would settle them.
 
@@ -270,7 +257,7 @@ Root. "Are Quillstone sets a good gift for a 6 year old who has never built one"
 
 - **Decision.** One page. Every kept row serves the same buyer at the same stage, and none needs a long answer.
 - **What makes it more than synonyms.** The toddler row changes the advice completely, because small parts are a choking risk, and it comes from the household and not from the product.
-- **Status.** A draft at 65 or less until somebody checks live results.
+- **Status.** A draft until somebody checks live results.
 
 ## Hand-offs
 

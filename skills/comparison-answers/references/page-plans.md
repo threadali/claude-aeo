@@ -7,13 +7,13 @@ Take the plan, delete what the reader does not need, and keep the order. Lengths
 1. Title. "[A] or [B] for [buyer]"
 2. Verdict, two sentences, one case for each
 3. Disclosure and check date
-4. Table, 6 to 10 rows
+4. Table of the attributes that decide
 5. The one difference that decides, explained with an example
 6. "Who is [A] best for?" and "Who is [B] best for?", the same four parts
 7. First year cost for one typical buyer, with the sum
 8. Switching between them, both ways
 9. "When should you choose neither?"
-10. Three to six questions with answers
+10. The questions left open, with answers
 
 ## Alternatives
 

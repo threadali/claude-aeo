@@ -89,8 +89,6 @@ Run the first group on every result you read, then the group for the chosen shap
 |---|---|
 | The answer ends the search, such as a date or a conversion | "Being named is the gain. Do not expect visits" |
 | The reader needs the next step, a tool, or a price for their case | "Worth it. Give the short answer and the reason to go on" |
-| Fewer than about 50 impressions a month, a starting value you can change | "Do it when you edit the page anyway" |
+| Hardly anyone sees the page for this query | "Do it when you edit the page anyway" |
 | The page sells well as it is | "Add the block below the part that sells, and watch sales as well as clicks" |
 | An AI Overview shows on most checks | "Write the same block, and log citations in place of the snippet" |
-
-The figure of 50 is our rule of thumb for where the hour goes. Change it to fit the business.

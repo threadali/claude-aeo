@@ -157,18 +157,6 @@ A voice assistant usually reads one answer aloud, so we write a paragraph for it
 - Keep the heading and its `id`.
 - When it is lost, work through lines V1 to V7 in `references/shape-checks.md`. Restore only if our own edit came just before the loss.
 
-## Score the block
-
-| Category | Points |
-|---|---|
-| Matches the query and heading | 25 |
-| Right shape, close to the live length | 25 |
-| Right when read alone | 20 |
-| Facts as good as or better than the holder's | 20 |
-| In the raw HTML, no blocking control | 10 |
-
-Pass is 80 as a starting value you can change. With the live result not checked, "right shape" earns 15 at most.
-
 ## Look where a careless pass does not
 
 - The second heading on the page that asks nearly the same thing.
@@ -187,7 +175,7 @@ Pass is 80 as a starting value you can change. With the live result not checked,
 
 - The live result is recorded with date and place, or marked not checked.
 - One section changed, and the rest of the page is identical.
-- The block passes the checks and scores 80 or more.
+- The block passes the checks in step 5, with facts as good as or better than the holder's. With no live result read, the write up says the shape is a guess.
 - Lines Z1 to Z6 of `references/shape-checks.md` passed, with the old section saved for a rollback.
 - Recheck days are set.
 
@@ -233,7 +221,7 @@ Heading. "How do you clean a cast iron skillet?" Answer block.
 4. Rub on a very thin layer of cooking oil.
 5. Wipe off the extra oil and let it cool.
 
-- Five steps because there are five actions. Shape chosen from the query type, so the score for shape stops at 15 until someone reads the live result.
+- Five steps because there are five actions. Shape chosen from the query type, so it stays a guess until someone reads the live result.
 - "Never use soap" is a common claim, and the steps above go against it. Check the maker's care page before publishing.
 
 ## Hand-offs

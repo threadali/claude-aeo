@@ -7,7 +7,7 @@ metadata:
 
 # Comparison answers
 
-Comparison questions are where many buyers decide, and assistants often answer them with lists and tables. We build a page with a fair verdict for each use case, a clean table and sources, because it helps the reader and gives an engine something it can quote. That it will be quoted is something to test, not a promise.
+Comparison questions are where many buyers decide, and an assistant may answer them with a list or a table. We build a page with a fair verdict for each use case, a clean table and sources, because it helps the reader and gives an engine something it can quote. That it will be quoted is something to test, not a promise.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -35,8 +35,8 @@ Comparison questions are where many buyers decide, and assistants often answer t
 | Type | Reader has | Page must do | Options shown |
 |---|---|---|---|
 | Versus (A or B) | A shortlist of two | Say who fits which, in the first lines | Two, plus "neither" when true |
-| Alternatives (instead of A) | A reason to leave A | Group options by that reason | Ideally four to eight, ours included and labelled |
-| Best for (use case) | A need, no names | Explain how options were chosen, then rank by need | Ideally five to ten |
+| Alternatives (instead of A) | A reason to leave A | Group options by that reason | As many as you can say something true and different about, ours included and labelled |
+| Best for (use case) | A need, no names | Explain how options were chosen, then rank by need | As many as truly fit the need |
 | Us against them | Nearly ready | Show the trade off plainly | Two |
 | Type against type | No brands yet | Compare approaches, no brand push | Two to four |
 
@@ -46,7 +46,8 @@ One page per type and use case. "Alternatives to A" and "A or us" serve differen
 
 | Condition | Do |
 |---|---|
-| Buyers ask it, in sales calls or live results | Write it |
+| Buyers ask it, and we can add something the pages already ranking do not have | Write it |
+| Buyers ask it, and good fair pages already say all we know | Find the missing fact first, or skip |
 | Nobody compares the two | Skip |
 | The client loses on every point that matters to this reader | Write it for the reader who fits, or skip |
 | The rival is far smaller | Skip. You would only introduce them |
@@ -63,11 +64,11 @@ One page per type and use case. "Alternatives to A" and "A or us" serve differen
 | Reasons for won and lost deals | Helps most | The deciding attribute | "skipped: no sales notes" |
 | What engines answer today | Helps | Which attributes they compare | "skipped: no engine run" |
 
-**Order of trust for a competitor fact.** Their price page or documentation today, then their terms, then their release notes, then a dated independent test, then many reviews saying the same thing. A sales rep's memory is a lead to check, not a source. When their own pages disagree, quote both or leave it out.
+**What can carry a competitor claim.** Their own price page, documentation, terms or release notes today, or our own dated test with the method shown. Someone else's test is named as theirs. Reviews show what reviewers say, never a fact about the product. The client's word or a sales rep's memory is a lead to check, not a source. When their own pages disagree, quote both or leave it out.
 
 ## Step 1. Choose attributes buyers decide on
 
-Aim for 6 to 10. Take them from sales notes, reviews and the map, never from the client's feature list.
+As many as really decide the choice. Take them from sales notes, reviews and the map, never from the client's feature list.
 
 | Usually decides | Ask |
 |---|---|
@@ -81,7 +82,7 @@ Aim for 6 to 10. Take them from sales notes, reviews and the map, never from the
 | Leaving | Export, notice, refunds |
 | Rules | Certifications, data location |
 
-- At least two attributes where a rival is better. If you find none, you have not looked.
+- Include every deciding attribute where a rival is better. If you find none, look again before you believe it.
 - Values that can be checked. "Up to 10 users" and not "scales well".
 - Same unit and same plan level in every column.
 
@@ -159,20 +160,7 @@ For "best for" lists, add a short method. How options were found, what was requi
 - **Date test.** Does every price show when it was checked?
 - **Alone test.** Is each section right when quoted alone, limit included?
 
-Then run lines T1 to T8 on the table, W1 to W8 on the text and P1 to P6 on the live page.
-
-## Score the page
-
-| Category | Points | Full marks |
-|---|---|---|
-| Verdict | 20 | Splits by need, quotable |
-| Sources and dates | 25 | Every competitor fact |
-| Attributes | 15 | What buyers decide on, same units |
-| Own limits | 15 | Two real ones, near the top |
-| Balance | 15 | Same depth and tone per option |
-| Format | 10 | Real table, disclosure, question headings |
-
-Pass is 80 as a starting value you can change, and "sources and dates" must be at least 20. An unsourced negative claim fails the page whatever the total.
+One unsourced negative claim fails the page, however good the rest is. Then run lines T1 to T8 on the table, W1 to W8 on the text and P1 to P6 on the live page.
 
 ## Look where a careless pass does not
 
@@ -194,8 +182,8 @@ Pass is 80 as a starting value you can change, and "sources and dates" must be a
 
 - The script reports no empty cell, no unsourced competitor fact and no check older than 90 days.
 - The verdict names a case for each option.
-- Two limits of the client's product are on the page.
-- All five fairness tests pass on the final text, and each line of `references/fact-checks.md` is marked.
+- The real limits of the client's product are on the page.
+- All five fairness tests pass on the final text, and no fault from `references/fact-checks.md` is open.
 - A recheck date about three months ahead has an owner.
 
 ## Write up
@@ -207,8 +195,7 @@ Pass is 80 as a starting value you can change, and "sources and dates" must be a
    |---|---|---|---|---|---|
 
 3. **Claims left out (bullets).** Each with the reason and the source that would allow it.
-4. **Score (table).**
-5. **Still open (bullets).** Facts from the client, legal check, permission to publish.
+4. **Still open (bullets).** Facts from the client, legal check, permission to publish.
 
 ## Illustration
 
