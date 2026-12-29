@@ -1,6 +1,6 @@
 ---
 name: faq-blocks
-description: Write FAQ blocks that AI engines can quote, each answer in four sentences or fewer with a direct answer, how it works, an optional brand point and a limit, scored before use. Use when asked to write FAQs for AEO, add an FAQ section to a page, write questions and answers for AI Overviews or ChatGPT, improve weak FAQ answers, or decide how many FAQs a page needs and how many should mention the brand.
+description: Write FAQ blocks that AI engines can quote, each answer in four sentences or fewer with a direct answer, how it works, an optional brand point and a limit, checked before use. Use when asked to write FAQs for AEO, add an FAQ section to a page, write questions and answers for AI Overviews or ChatGPT, improve weak FAQ answers, or decide how many FAQs a page needs and how many should mention the brand.
 metadata:
   version: 2.0.0
 ---

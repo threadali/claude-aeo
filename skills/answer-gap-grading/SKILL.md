@@ -1,6 +1,6 @@
 ---
 name: answer-gap-grading
-description: Grade how weak AI engines' answers are for each target question, then score and rank the questions so content goes first where AI answers are hedged, generic or wrong and the business can supply the missing facts. Use when asked which AEO topics to write first, where AI answers are weak, how to prioritise a question list for AI search, find content gaps in ChatGPT or Perplexity answers, or build a phased AEO content plan.
+description: Grade how weak AI engines' answers are for each target question, then weigh and rank the questions so content goes first where AI answers are hedged, generic or wrong and the business can supply the missing facts. Use when asked which AEO topics to write first, where AI answers are weak, how to prioritise a question list for AI search, find content gaps in ChatGPT or Perplexity answers, or build a phased AEO content plan.
 metadata:
   version: 2.0.0
 ---
