@@ -48,16 +48,18 @@ The order of the page for each type, what its first sentence must hold and the m
 |---|---|---|---|
 | Core question, persona, stage | Yes | Direction | Take from `fan-out-map`, or draft and mark it |
 | Heading list with one line answers | Yes | Structure | Run `fan-out-map` first |
-| One piece of original information | Yes | The reason to be cited | Ask once. If there is none, mark the draft "no original information, will struggle to be cited" |
+| One piece of original information | Yes | What readers get here and nowhere else | Ask once. If there is none, say so in the write up |
 | Language bank | Helps | Buyer wording | Use the words in reviews and tickets |
 | Positioning sentence | Helps | The brand described the same way | Use the home page wording, marked "to confirm" |
 | Author with real experience | Helps | Trust | Leave "[author needed]". Never invent one |
 
-**Order of trust for facts.** The owner's records, the owner's documents, official bodies and standards, the maker's own page, original research, respected press. Blogs that repeat a figure are not a source. Follow the link to where it was first published.
+**Order of trust for facts.** Official bodies, registers and standards for anything they cover, even when the owner says otherwise. Then the owner's records and documents for their own business, the maker's own page, original research, respected press. An owner's remark can prove what the product does. It cannot prove results, health, safety, legal or rival claims. Blogs that repeat a figure are not a source. Follow the link to where it was first published.
 
 **When sources disagree.** Do not average and do not pick the nicer number. Say what each measured, or ask the owner when it is their own fact.
 
 ## Step 1. Plan before writing
+
+Read the pages that rank or get cited for the question, and write one line on what this page will give that they do not. That can be a fact, a case they skip, a clearer choice or a correction. The same points in new words do not count. If you find nothing, tell the person before drafting and suggest what would change that.
 
 1. Write the one sentence answer. If it needs "and also", you have two pages.
 2. Write one line under each heading saying what the reader will know after it.
@@ -86,13 +88,13 @@ The order of the page for each type, what its first sentence must hold and the m
 
 ## Step 2. Write in page order
 
-1. **Title.** The question, or a direct answer to it, in the buyer's words.
-2. **Summary.** Three to five bullets near the top. Each is a complete fact that works alone. "Prices vary by size" is a teaser. The price range is a fact.
+1. **Title.** The question, or a direct answer to it, in the buyer's words and without a colon.
+2. **Summary.** A few bullets near the top when the page is long enough to need them. Each is a complete fact that works alone. "Prices vary by size" is a teaser. The price range is a fact.
 3. **Opening answer.** One sentence that fully answers the core question and says who it applies to. Ideally 20 to 40 words, short enough to say in one breath. If it will not fit, the question is really two.
 4. **Proof.** Two or three short paragraphs that back the answer with a mechanism, a number or an example. No new topics.
 5. **Cover sections.** One H2 per kept sub question, built with the section template.
-6. **FAQ.** Real questions the body does not answer, usually three to eight, written with `faq-blocks`.
-7. **Next steps.** Ideally three links to related answer pages, and one factual product mention.
+6. **FAQ.** Real questions the body does not answer, as many as there are, written with `faq-blocks`. None is fine.
+7. **Next steps.** Links to the related answer pages a reader would want next, and one factual product mention.
 8. **Author, date, sources.** Name, one line of relevant experience, updated date, and the list of sources with dates.
 
 ## Step 3. Build each section
@@ -116,8 +118,9 @@ Skip a part only when it would be filler. Never skip the direct answer.
 - Prefer "between 8 and 12 weeks in most cases" to "usually quick".
 - Name the source inside the sentence. "The UK's HSE says…" travels with the quote. A footnote does not.
 - A figure you know from general knowledge still needs its source. If you cannot name one, write "[source needed]" where it stands.
-- Keep sentences under 20 words on average, and paragraphs to two or three sentences. Vary them, so it reads like a person.
+- Keep most sentences and paragraphs short, and vary them so it reads like a person.
 - Say each thing once.
+- Write the substance first. Then check the buyer's phrases sit where they fit. Never add a sentence only to hold a phrase.
 - Remove "in today's world", "it is important to note", "whether you are X or Y" and any opening that could start any article.
 - No "as mentioned above", and no "this" or "it" that points to another section.
 
@@ -133,8 +136,8 @@ About every second section is plenty, and none is fine. The pattern is "[Brand]'
 
 ## Step 6. Add what text cannot do
 
-- At least one original visual, such as a chart, a labelled photo or an annotated screenshot.
-- Every fact in an image is also in the text, because images are not reliably read.
+- An original visual where it explains something faster than words, such as a chart, a labelled photo or an annotated screenshot.
+- Every fact in an image is also in the text, because you cannot count on every reader or fetcher to read an image.
 - Alt text says what the image shows, with its key figure.
 - Tables are real HTML tables with a header row, not pictures.
 
@@ -144,28 +147,15 @@ About every second section is plenty, and none is fine. The pattern is "[Brand]'
 python "${CLAUDE_SKILL_DIR}/../aeo-audit/scripts/page_facts.py" draft.md
 ```
 
-Fix every flag or say why it stays. Then go through lines W1 to W57 in `references/edit-checks.md`, truth first, words later. A page can lose a paragraph in the truth checks, and it is wasted effort to polish that paragraph before.
+Read every flag and fix the ones that are real. Then go through lines W1 to W57 in `references/edit-checks.md`, truth first, words later. A page can lose a paragraph in the truth checks, and it is wasted effort to polish that paragraph before.
 
-After that, do the four reading passes.
+After that, do the five reading passes.
 
 1. **Alone.** Cover everything above a section and read it. If it needs the hidden part, rewrite it.
 2. **Sceptic.** Ask "says who" at each claim. Add the source, soften to what you know, or cut.
 3. **Stranger.** Would the persona use these words? Replace the trade's words with theirs, and explain the ones that must stay.
 4. **Honest seller.** Would you show this to a customer who should buy something else? If not, the limits are missing.
-
-## Score the draft
-
-| Category | Points | Full marks |
-|---|---|---|
-| Opening answer | 15 | Complete, one breath, says who it applies to |
-| Section answers | 20 | Every H2 answered in its first lines |
-| Standalone sections | 10 | None needs another |
-| Specific and sourced | 20 | A checkable claim per section, sources in the sentence |
-| Original information | 15 | One fact with sample and period, placed in the first half |
-| Limits | 10 | Says who should do something else |
-| Language | 10 | Buyer's words, no filler, no sales phrases |
-
-Pass is 80 as a starting value you can change, with original information above zero. A draft without it can pass on craft and still not be worth citing, so report that plainly. Also give the ten point page score from `aeo-audit`, because later audits use it.
+5. **New.** Find the line from step 1 in the finished text. If a reader of the other pages would learn nothing here, the page is not done.
 
 ## Look where a careless pass does not
 
@@ -187,22 +177,22 @@ Pass is 80 as a starting value you can change, with original information above z
 
 - The first sentence after the title and summary answers the core question.
 - Every kept row of the map is a section or an FAQ, or its absence is explained.
+- What this page gives that the others do not is on the page, or the write up says plainly that there is nothing new.
 - No unsourced figure is left without a "[source needed]" or "[fact needed]" mark.
-- Lines W1 to W57 are marked, and W1 to W10 have no open fault. A page with an unproven figure is not finished, however well it reads.
-- The script's flags are fixed or explained, and all four reading passes were done on the final text.
-- The draft scores 80 or more, or the missing points are listed with what is needed to earn them.
+- W1 to W10 have no open fault. A page with an unproven figure is not finished, however well it reads.
+- All five reading passes were done on the final text.
 
 ## Write up
 
 1. **The page,** ready to paste, in page order.
 2. **Title and description options.** Two of each.
-3. **Score (table).** Category, points, reason for any loss.
+3. **What is new here, and what is still weak (two or three lines).**
 4. **Facts and sources (table)**
 
-   | Claim | Source | Date | Status |
-   |---|---|---|---|
+   | Claim | Source | Date |
+   |---|---|---|
 
-5. **Needed from the owner (bullets).** Each missing fact, where it goes, who would know.
+5. **For the owner, only when needed.** Missing facts, and sentences only they can confirm. For each give the sentence, why it needs them, what we found, and room for the answer.
 6. **Visual briefs (bullets).** What to show, the data behind it, the alt text.
 
 ## Illustration

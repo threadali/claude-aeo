@@ -1,6 +1,6 @@
 # Line by line edit
 
-Do this after the draft is complete and before you score it. Work in the order below, because there is no point in polishing a sentence that the truth checks will remove. Mark each line pass, fault or not applicable.
+Do this after the draft is complete and before the reading passes. Work in the order below, because there is no point in polishing a sentence that the truth checks will remove. Fix what fails. There is no need to log what passes.
 
 ## 1. Truth
 
@@ -12,10 +12,10 @@ Do this after the draft is complete and before you score it. Work in the order b
 | W4 | The number describes the same thing | A US figure in a UK page, or adults applied to children | Say what was measured, or drop it |
 | W5 | Dates sit beside figures that move | A price with no month | Add it |
 | W6 | Sums add up | Parts that do not make the total | Work it out again |
-| W7 | Owner's facts were confirmed by the owner | Taken from an old brochure | Ask, and mark it until then |
+| W7 | Owner's facts are current, and a claim on results, safety or law has more than the owner's word | Taken from an old brochure, or from a sales call | Look for the record or the official source, then ask |
 | W8 | Nothing is described as tested, seen or measured unless it was | "In our experience" with nobody behind it | Name who and when, or cut |
 | W9 | Quotes are word for word, with permission | A tidied up quote | Restore it, or report it without quotation marks |
-| W10 | A rival is described from its own page, with the date read | Hearsay | Read, link, date |
+| W10 | A rival is described from its own page, or from our own dated test with the method shown | Hearsay | Read, link, date |
 
 ## 2. The answer
 

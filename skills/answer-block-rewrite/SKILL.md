@@ -7,7 +7,7 @@ metadata:
 
 # Answer block rewrite
 
-Most sites already have pages that rank and never get cited. The facts are there, buried under warm up lines and label headings. Rewrite the failing sections in place and keep the URL, because a new URL starts from nothing.
+Many pages rank and are not cited. Often the facts are there, buried under warm up lines and label headings. That is one likely reason among several, and the cheapest to fix. Rewrite the failing sections in place and keep the URL, because it holds the links and rankings the page has earned.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -68,7 +68,7 @@ Facts already on the page can be wrong. When a figure on the page differs from t
 1. Save the current HTML and text, with the date.
 2. Save title, description, updated date, markup and internal links in and out.
 3. Note position, clicks and citations today, or "not checked".
-4. List every fact, number, link and image. This is the list you check against at the end. The layout is in `references/publish-and-recover.md`.
+4. List what works and must survive. Every fact, number, link and image, the exact terms the page ranks for, and the good lines. This is the list you check against at the end. The layout is in `references/publish-and-recover.md`.
 5. Note which blocks are shared with other pages, and whether a second copy exists for phones.
 
 **Which pages to take first, when there are many**
@@ -131,7 +131,7 @@ When a section fails and the reason is not clear, look up its kind in `reference
 | Test 1 fails and no answer exists | Write it, or mark "[fact needed]" |
 | Test 6 fails | Split into two headings |
 | Test 7 fails | Correct before anything else |
-| Fails four or more and nobody asks the question | Propose removal, and wait for a yes |
+| Fails most tests and nobody asks the question | Propose removal, and wait for a yes |
 
 ## Step 4. Rewrite the failing sections
 
@@ -168,14 +168,15 @@ Five before and after pairs, one of them a section to leave alone, are at the en
 - One new section or FAQ answer, for the gap from step 2.
 - Backed by something the business knows and others do not. Use `information-gain` when nothing is at hand.
 - Placed in the first half when it serves the main question.
-- If no gap exists, add nothing. Longer is not better.
+- If no gap exists, add nothing. A short page that works stays about as short.
+- The same point in new words is not a new angle.
 
 ## Step 6. Fix the top and the edges
 
 - One sentence answer under the title.
-- Three to five standalone facts as a summary, when the page is long enough to need one.
+- A few standalone facts as a summary, when the page is long enough to need one.
 - Visible updated date, equal to the markup, set to the day of this real change.
-- Title tag and description that agree with the new opening. Leave a title that earns well.
+- Title tag and description that agree with the new opening. Leave a title that earns well. A new title has no colon.
 - Anchors. If a heading's `id` changes, keep the old one too, because other pages may link to it.
 - FAQ markup equal to the new text. Pass it to `aeo-schema`.
 - Internal links from two related pages, with anchors that say what the page answers.
@@ -189,20 +190,6 @@ Five before and after pairs, one of them a section to leave alone, are at the en
 - Translated versions of the page.
 - Excerpts of this page printed on category pages.
 - A review or updated date printed by the template, whatever you typed.
-
-## Score before and after
-
-| Category | Points |
-|---|---|
-| Sections that answer in the first sentence | 25 |
-| Sections that stand alone | 15 |
-| Question headings | 10 |
-| Specific, sourced claims | 20 |
-| Limits stated | 10 |
-| New information the cited pages lack | 10 |
-| Facts current and consistent | 10 |
-
-Score each category by the share of sections that pass. Pass is 80 as a starting value you can change, and no category may fall below its old score. Show both columns.
 
 ## Step 7. Recheck
 
@@ -220,7 +207,7 @@ The checks for the person who applies the draft (Z1 to Z12), the change log and 
 - Ask Google and Bing to recrawl.
 - Look at live search engines after a couple of weeks, and at Google's AI features later. These are practitioner estimates, not promises.
 - Compare position and clicks with the saved numbers. If they fall clearly and stay down, restore the old section, not the whole page.
-- Still not cited after a long wait. The competitor has an edge the text cannot fix. Look at independent mentions, or aim at a narrower question.
+- Still not cited after a long wait. The cause may not be the text. Look at access, links and independent mentions, or aim at a narrower question.
 
 ## Ask only when it changes the work
 
@@ -232,9 +219,10 @@ The checks for the person who applies the draft (Z1 to Z12), the change log and 
 
 - Every section has a decision, and untouched sections are identical to the saved copy.
 - The comparison script was run, and each line it printed has a reason or a source.
-- Every fact on the step 1 list is still there, corrected, or removed with a yes.
+- Everything on the step 1 list is still there, corrected, or removed with a yes.
 - Every rewritten section passes all seven tests, or carries a "[fact needed]".
-- Both scores are shown, and the change log is ready to paste.
+- The seven tests were run on the new page as on the old one, and nothing that passed before fails now.
+- The change log is ready to paste.
 
 ## Write up
 
@@ -248,8 +236,6 @@ The checks for the person who applies the draft (Z1 to Z12), the change log and 
 **Before and after,** one pair per changed section, with the failed tests named under the old text.
 
 **New section,** with the gap it fills.
-
-**Score (table).** Category, before, after.
 
 **Change log (bullets).** What changed, date, what stayed.
 

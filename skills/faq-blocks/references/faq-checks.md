@@ -1,6 +1,6 @@
 # FAQ checks
 
-Read each question with its answer and nothing else on the screen. Mark each line pass or fault. A fault needs the exact words.
+Read each question with its answer and nothing else on the screen. A fault needs the exact words.
 
 ## The question
 

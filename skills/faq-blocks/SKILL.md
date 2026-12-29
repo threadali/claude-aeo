@@ -22,7 +22,7 @@ A good FAQ answer is a ready made passage. One question, one complete answer, no
 - Removing an existing FAQ that customers or support link to.
 
 **Never**
-- Invent a question to fill a quota, or a brand question nobody asked.
+- Invent a question to fill the block, or a brand question nobody asked.
 - Invent a price, time or figure. Write "[fact needed]".
 - Open with "it depends". Say what it depends on and give the common case.
 - Paste the same FAQ on many pages.
@@ -30,16 +30,16 @@ A good FAQ answer is a ready made passage. One question, one complete answer, no
 
 ## Know the case first
 
-| Page | Usual number | Brand questions | Best sources |
-|---|---|---|---|
-| Answer article | 3 to 8 | None to two | Fan-out rows marked FAQ, follow ups in engines |
-| Service page | 4 to 8 | About half. Process, price, area | Calls, quotes, complaints |
-| Product page | 4 to 8 | Most. Fit, compatibility, care, returns | Product questions, returns, reviews |
-| Pricing page | 5 to 10 | Most. Billing, limits, cancelling | Sales objections, billing tickets |
-| Comparison page | 3 to 6 | Balanced between the options | Reviews, switching questions |
-| Central help or FAQ page | As many as needed, in groups | Most | Tickets. Each answer links to its full page |
+| Page | Brand questions | Best sources |
+|---|---|---|
+| Answer article | Few or none | Fan-out rows marked FAQ, follow ups in engines |
+| Service page | About half. Process, price, area | Calls, quotes, complaints |
+| Product page | Most. Fit, compatibility, care, returns | Product questions, returns, reviews |
+| Pricing page | Most. Billing, limits, cancelling | Sales objections, billing tickets |
+| Comparison page | Balanced between the options | Reviews, switching questions |
+| Central help or FAQ page, in groups | Most | Tickets. Each answer links to its full page |
 
-Fewer than three real questions is not worth a block, so fold them into the body. More than eight on an article usually means the FAQ repeats the body or drifts to another topic.
+Use as many questions as pass the four tests in step 1. None is fine, and one or two usually sit better in the body. A long list on an article often means the FAQ repeats the body or drifts to another topic.
 
 ## Inputs and where facts come from
 
@@ -51,7 +51,7 @@ Fewer than three real questions is not worth a block, so fold them into the body
 | Map from `fan-out-map` | Helps | Rows marked FAQ | "skipped: no map" |
 | Live follow up questions | Helps | Wording | "skipped: no live results" |
 
-A policy page outranks a sales page, and the owner outranks both. If the page and the policy disagree, ask.
+A policy page outranks a sales page. If they disagree, ask the owner. On law, health and safety the official source outranks the owner.
 
 ## Step 1. Choose the questions
 
@@ -76,9 +76,9 @@ Put the question that most often stops a sale first, not the easiest one. `refer
 - No sales message inside. "Why are we the best choice?" is not a question anyone asks.
 - Different from every heading on the page.
 
-## Step 3. Write the answer in up to four sentences
+## Step 3. Write a short answer
 
-Four jobs, so at most four sentences.
+There are up to four jobs, so usually up to four sentences. Leave out a job the answer does not need.
 
 | Sentence | Job | Example shape |
 |---|---|---|
@@ -101,24 +101,24 @@ Four jobs, so at most four sentences.
 | Two or three things | The common case, then the one that moves it most |
 | Many things | The typical range, then where to get an exact figure |
 
-## Step 4. Check, then score
+## Step 4. Check
 
 ```
 python "${CLAUDE_SKILL_DIR}/scripts/faq_check.py" faq.md
 python "${CLAUDE_SKILL_DIR}/scripts/faq_check.py" page.html
 ```
 
-The script counts words and sentences, points at suspects and compares visible text with the markup. Read each answer yourself with lines Q1 to Q9 and A1 to A13 in `references/faq-checks.md`, then score it.
+The script counts words and sentences, points at suspects and compares visible text with the markup. Read each answer yourself with lines Q1 to Q9 and A1 to A13 in `references/faq-checks.md`, then judge it on these five.
 
-| Two points each | 2 | 1 | 0 |
-|---|---|---|---|
-| Stands alone | Clear if read with only its question | One vague word | Needs the page |
-| Reusable as written | Could be quoted with no edit | Needs a trim | Needs a rewrite |
-| Neutral tone | Facts only | One soft phrase | A pitch |
-| Explains why | Mechanism or reason given | Hinted | Missing |
-| States the limit | Names a case where it is different | Vague, "some cases" | Missing |
+| Test | Good | Rewrite when |
+|---|---|---|
+| Stands alone | Clear if read with only its question | It needs the page |
+| Reusable as written | Could be quoted with no edit | It has to be trimmed first |
+| Neutral tone | Facts only | It pitches |
+| Explains why | Mechanism or reason given | The reader would ask why and gets nothing |
+| States the limit | Names a case where it is different | A true limit is missing or vague, "some cases" |
 
-Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same file for the detail.
+Then judge the block, with lines B1 to B7 of the same file for the detail.
 
 | Block check | Good |
 |---|---|
@@ -131,7 +131,7 @@ Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same 
 
 | What you find | Do |
 |---|---|
-| Specific, true, scores 8 or more | Keep it word for word |
+| Specific, true, passes the five tests | Keep it word for word |
 | Same answer on many pages with one word changed | Keep one. Write a real difference on the others, or remove them |
 | A feature list | Take the one feature that answers the question |
 | Two questions in one | Split |
@@ -165,19 +165,16 @@ Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same 
 ## Done when
 
 - Every question has a named source and passes the four tests.
-- Every answer scores 8 or more, or shows a "[fact needed]".
+- Every answer passes the five tests, or shows a "[fact needed]".
 - The script finds no doubles, no pointers to elsewhere and no mismatch with the markup.
 - Brand answers were compared with the policy or price list.
-- Every line of `references/faq-checks.md` is marked, and P lines are "not checked" until the page is live.
+- P lines of `references/faq-checks.md` are named as open until the page is live.
 
 ## Write up
 
 **The FAQ,** exactly as it will appear on the page.
 
-**Scores (table)**
-
-| Question | Source | Alone | Reusable | Neutral | Why | Limit | Total | Reason for lost points |
-|---|---|---|---|---|---|---|---|---|
+**Where each question came from (table).** Question, source, and any test its answer still fails.
 
 **Left out (bullets).** Each question with the reason and where it went.
 
@@ -191,11 +188,11 @@ Rewrite anything under 8. Then judge the block, with lines B1 to B7 of the same 
 
 Weak. "Can I read in the bath and does it have games?" "It depends! Our amazing device has a glare free screen, weeks of battery, thousands of titles, adjustable light and more. Shop now!"
 
-- Two questions, a dodge, a feature list and a pitch. Score 0 for tone, mechanism and limit.
+- Two questions, a dodge, a feature list and a pitch. It fails on tone, reason and limit.
 
 Better. "Can I use a Pagewell in the bath?" "Yes, if the model is rated waterproof. The rating covers a short drop in fresh water, not regular soaking. Older and cheaper models may have no rating at all, so check the exact model before you risk it."
 
-- 2 alone, 2 reusable, 2 neutral, 1 why, 2 limit. Total 9.
+- It stands alone, stays neutral and names the limit. The reason is thin, and one more detail from the maker's page would fix that.
 - To check before publishing, the rating of each current model on the maker's page.
 
 ## Hand-offs
