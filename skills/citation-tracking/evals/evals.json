@@ -12,7 +12,7 @@
         "Reports the 60 AI sessions and 5 conversions and says referral counts are a floor",
         "Marks Gemini as not checked this month",
         "Declines to guarantee a 50 percent share",
-        "Ends with three next actions"
+        "Ends with a short list of next actions"
       ],
       "files": []
     },

@@ -166,27 +166,15 @@ Never turn these into a date in a client report. Say when you will look again.
 - Redirects that strip the referrer or the campaign tag.
 - Conversions recorded on another domain, such as a booking tool.
 
-## Step 7. Choose three actions
+## Step 7. Choose the actions
 
-Only three, so they get done. Pick in this order.
+Usually about three, so they get done. Fewer is fine in a quiet month. Pick in this order.
 
 1. A lost question that leads to sales, with a clear cause.
 2. A cause that explains several losses at once.
 3. A shaky or never question with a weak answer, where you have proof.
 
 Each action has an owner, an effort and the question ids it should move.
-
-## Score the month's tracking
-
-| Category | Points |
-|---|---|
-| Every question rerun or marked not checked | 25 |
-| Conditions unchanged, or the change stated | 20 |
-| Every loss has one named cause with both passages read | 25 |
-| Visits reported with the floor stated | 10 |
-| Three actions with owner and effort | 20 |
-
-Pass is 80 as a starting value you can change. Below it, do not send the report. Fix the gap or name it in the limits line.
 
 ## Ask only when it changes the work
 
@@ -198,14 +186,14 @@ Pass is 80 as a starting value you can change. Below it, do not send the report.
 
 - Every question and engine pair has a mark, or "not checked".
 - Totals in the text match the script output.
-- Every lost question has a cause and a fix, or "watch another month".
-- The report passed lines R1 to R8, and last month's three actions are followed up.
+- Every lost question has a cause and a fix, with both passages read, or "watch another month". Until then the report is not sent.
+- The report passed lines R1 to R8, and last month's actions are followed up.
 - The report reads clearly to someone who has never heard the term AEO.
 - The next run date is written in the sheet, not in the report's last line.
 
 ## Write up
 
-The report is the whole reply. Nothing comes before the conclusion and nothing comes after the three actions. Questions from the client, such as a request for a guarantee, are answered inside the report above the actions. A check the sender must make goes into the actions or into one line of limits above them.
+The report is the whole reply. Nothing comes before the conclusion and nothing comes after the actions. Questions from the client, such as a request for a guarantee, are answered inside the report above the actions. A check the sender must make goes into the actions or into one line of limits above them.
 
 1. **Conclusion (two lines).** What happened and what it means for the business.
 2. **Share per engine (table)**
@@ -225,7 +213,7 @@ The report is the whole reply. Nothing comes before the conclusion and nothing c
 
 5. **Limits (one or two lines).** Engines not checked, floor on visits, anything that differed.
 6. **Client questions, answered.**
-7. **Next three actions (numbered).** Action, owner, effort, questions it should move.
+7. **Next actions (numbered).** Action, owner, effort, questions it should move.
 
 Write for a business owner. "Perplexity quoted you on 7 of 30 questions" needs no glossary.
 

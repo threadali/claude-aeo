@@ -1,6 +1,6 @@
 # Checks for the run, the log and the reading
 
-Mark each line pass, fault or not checked. A fault in the first two groups can spoil the whole month, so run those before the second question.
+Write down faults and what you could not check. A fault in the first two groups can spoil the whole month, so run those before the second question.
 
 ## Before the first question
 

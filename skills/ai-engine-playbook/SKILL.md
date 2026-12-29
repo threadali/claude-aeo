@@ -115,7 +115,7 @@ Patterns point to a check. They do not prove a cause.
 
 ## Step 3. Fix in this order
 
-1. **Supply.** `ai-crawler-access`. Nothing below matters until this passes.
+1. **Supply.** `ai-crawler-access`. While a page is blocked, unread or missing from the index this engine uses, no other work starts.
 2. **Answer on the page.** `answer-block-rewrite` or `answer-first-writing`.
 3. **Identity.** `entity-building`.
 4. **Outside sources this engine cites.** `brand-mentions`.
@@ -123,7 +123,7 @@ Patterns point to a check. They do not prove a cause.
 
 For a plan by day, the choice of the first pages, answers to common claims and the points where the work should stop, use `references/first-month.md`.
 
-## Step 4. Work the engine's own emphasis
+## Step 4. Test the engine's own emphasis
 
 What each engine tends to reward is not documented, apart from the few lines quoted in `references/engines.md`. The rows below are ideas to test. Before acting on a row, look at ten of that engine's answers to your own questions and see whether it holds there. Use it to choose between two good options, never to skip a basic.
 
@@ -160,18 +160,6 @@ Ask what the owner wants to protect, then show what each control costs.
 
 The site setting reached every property on 31 August 2026 and takes one to two days to act. When only some pages matter, test a page level control on a few of them first, with clicks noted before and after. Read Google's page on these controls before acting.
 
-## Score one engine
-
-| Category | Points | Full marks |
-|---|---|---|
-| Supply | 40 | Allowed, fetched and indexed where this engine looks |
-| Page answers | 25 | Target pages score 8 or more on the `aeo-audit` checklist |
-| Outside sources | 20 | Present on most pages this engine cites |
-| Identity | 10 | Described correctly by this engine |
-| Measured | 5 | Fixed questions, monthly |
-
-The points, the pass at 70 and the supply line at 30 are starting values, so change them to fit the client. With supply under 30, no other work starts. Not checked parts are left out of the total and named.
-
 ## Look where a careless pass does not
 
 - A security plugin's own list of "bad bots".
@@ -196,7 +184,7 @@ The points, the pass at 70 and the supply line at 30 are starting values, so cha
 
 ## Write up
 
-**Verdict (one line).** The gap for this engine.
+**Verdict (one line).** The gap for this engine, and whether it is about being cited or about being recommended.
 
 **Supply line (table)**
 

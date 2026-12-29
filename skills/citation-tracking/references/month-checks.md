@@ -1,6 +1,6 @@
 # Checks for the month
 
-Mark every line pass, fault or not checked. A fault in the first group stops the comparison until it is fixed or stated in the report.
+Write down faults and what you could not check. A fault in the first group stops the comparison until it is fixed or stated in the report.
 
 ## Do the two logs compare
 
@@ -58,5 +58,5 @@ Mark every line pass, fault or not checked. A fault in the first group stops the
 | R4 | No cause is claimed from timing alone | "The new FAQ won us the citation" | "The answer now uses a sentence from the new FAQ", if it does. If not, "after, not because" |
 | R5 | "Not checked" appears wherever it applies | A blank cell | Write it |
 | R6 | A change of engine is marked | A drop shown with no note on a new model or layout | One line, with the date |
-| R7 | The three actions follow from the losses | Actions copied from last month | Question ids beside each action |
+| R7 | The actions follow from the losses | Actions copied from last month | Question ids beside each action |
 | R8 | Last month's actions are followed up | They vanish | One line each. Done, not done, and what moved |

@@ -33,7 +33,7 @@ You cannot prove progress without a starting point. The baseline is a fixed set 
 
 | Case | Question set leans toward | Watch for |
 |---|---|---|
-| Local or service area business | "near me", named places, price, emergency, "who is best for" | Location of the device. Map packs and directories take most citations |
+| Local or service area business | "near me", named places, price, emergency, "who is best for" | Location of the device. Map packs and directories often sit among the sources |
 | SaaS or software | Alternatives, integrations, team size, migration, price | Old review pages, renamed products |
 | Shop or brand | Best for a use, compatible with, worth it, returns | Retailers cited in place of the brand |
 | Services to other businesses | How to choose, cost ranges, risk, who does this in a sector | Few brand names at all, so mentions are scarce and valuable |
@@ -52,7 +52,7 @@ You cannot prove progress without a starting point. The baseline is a fixed set 
 
 ## Step 1. Build the question set
 
-Aim for 20 to 50. Fewer than 20 swings too much from run to run. More than 50 is rarely rerun by hand.
+Usually 20 to 50. A shorter list swings a lot from run to run, and a longer one is rarely rerun by hand.
 
 | Group | Share of the set | Example shape | Tells you |
 |---|---|---|---|
@@ -70,21 +70,21 @@ Aim for 20 to 50. Fewer than 20 swings too much from run to run. More than 50 is
 - Still valid in a year. Leave out dated events, or the comparison breaks.
 - Has a fixed id that never changes, such as Q01.
 
-Shapes for each group, sorted by kind of business, are in `references/question-sets.md`, with twelve tests (Q1 to Q12) for the finished set. Run all twelve before you ask for approval.
+Shapes for each group, sorted by kind of business, are in `references/question-sets.md`, with twelve tests (Q1 to Q12) for the finished set.
 
 **How to spread the set over several offers**
 
 | The business has | Do |
 |---|---|
 | One main offer | All five groups on that offer |
-| Two or three offers | At least five questions each, decision stage first |
+| Two or three offers | A few questions each, decision stage first |
 | Many offers | Choose the three that earn most. Say which are not measured |
 | Several places | The same three decision questions in each place, and the rest once |
 | Several languages | A set of its own for each, written by someone who speaks it. A translated question is often one nobody asks |
 
 Report branded and unbranded results apart. Mixing them makes any brand look visible.
 
-Get the set approved, then freeze it. Later additions get new ids and start their own history.
+Show the set, take the person's changes, then freeze it. Later additions get new ids and start their own history.
 
 ## Step 2. Fix the conditions
 
@@ -153,8 +153,8 @@ Lines C10 to C29 in `references/run-checks.md` cover what goes wrong while runni
 | Grade | Condition |
 |---|---|
 | Strong | Specific, sourced, answers the question asked, and agrees across runs |
-| Mixed | Partly answers, or one sign of weakness, or runs disagree |
-| Weak | Two or more signs of weakness, or no useful answer |
+| Mixed | Partly answers, or runs disagree |
+| Weak | This buyer still cannot act on it, or a fact that matters is wrong |
 
 **Signs of weakness.** Hedging with nothing after it. Praise with no names or numbers. An answer to a broader or different question. Sources that do not say what they are cited for. Old prices or closed companies. A different answer on the next run.
 
@@ -225,20 +225,6 @@ A table that sorts a wrong or odd answer by its likely cause is in `references/r
 - Answers that recommend you for the wrong audience. That looks like a win in the count and sends the wrong people.
 - Warnings about the brand, such as "some users report". Trace the source.
 
-## Score the baseline itself
-
-This grades the quality of the measurement, not the brand.
-
-| Category | Points |
-|---|---|
-| 20 or more questions across all five groups | 25 |
-| Three or more engines, each run for real | 20 |
-| Two or more runs per question and engine | 20 |
-| Conditions written down and repeatable | 15 |
-| Exact descriptions and sources logged | 20 |
-
-Pass is 80 as a starting value you can change. Under that, call it a snapshot and not a baseline, and say what is missing.
-
 ## Ask only when it changes the work
 
 - "Which three competitors do you lose work to?" Recommend the ones sales meets, not the largest in the market. If there is no answer, use those the engines name most.
@@ -252,7 +238,8 @@ Pass is 80 as a starting value you can change. Under that, call it a snapshot an
 - Every engine not run is listed as "not checked", with the prompts ready to paste.
 - Every description of the brand was compared with the owner's facts and marked right, outdated or wrong.
 - Five random log rows were checked against their screenshots.
-- Lines Q1 to Q12 and C1 to C40 have a mark, and every fault was fixed or is named under the limits.
+- Faults found with lines Q1 to Q12 and C1 to C40 were fixed or are named under the limits.
+- A set with single runs, one engine or unwritten conditions is called a snapshot and not a baseline.
 - The date of the next run is set.
 
 ## Write up

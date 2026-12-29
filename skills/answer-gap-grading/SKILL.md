@@ -18,13 +18,13 @@ Where an engine already gives a strong, well sourced answer, a new page has litt
 - Recommend an order and say what to leave out.
 
 **Ask first**
-- Dropping a question the owner cares about. Show the scores and let them choose.
+- Dropping a question the owner cares about. Show the reasons and let them choose.
 - Committing the team to a publishing pace.
 
 **Never**
 - Grade from a guess. A question nobody ran is "not graded".
 - Give new numbers to the person's questions. Keep Q1 and Q2 as they named them, in every table and sentence, even when rows are sorted.
-- Score proof on what the business could find out one day. Score what it can show now.
+- Judge proof on what the business could find out one day. Judge what it can show now.
 - Treat search volume as a reason to raise or drop a question.
 - Say that a first wave question will be cited.
 
@@ -34,19 +34,19 @@ Where an engine already gives a strong, well sourced answer, a new page has litt
 |---|---|
 | The person supplies notes from their own checks | Grade from the notes, quote them, and list what the notes do not show |
 | A log from `ai-visibility-baseline` exists | Use it and skip step 1 |
-| No engine access and no notes | Hand over prompts. Score fit and proof now, leave gap empty |
+| No engine access and no notes | Hand over prompts. Judge fit and proof now, leave gap empty |
 | Local business | Answers for a named place are often weaker than national ones in our experience. Run the question with the place and see |
 | Health, money, law or safety | A cautious answer can be right. "See a professional" is weak only when useful safe detail was left out |
-| New site with little authority | Prefer narrow, constrained questions, even when a broad one scores the same |
+| New site with little authority | Prefer narrow, constrained questions, even when a broad one looks as good |
 
 ## Inputs and where facts come from
 
 | Input | Needed | What it adds | When missing |
 |---|---|---|---|
 | Question list with persona and stage | Yes | What to grade | Run `question-research` |
-| Answers from two or more engines | Yes | The gap score | "not graded" |
-| What the business sells, where, and to whom | Yes | The fit score | Read the site, mark it assumed |
-| Records, data, photos, experts the business has | Yes | The proof score | Ask once. Unknown proof scores 2, not 4 |
+| Answers from two or more engines | Yes | The gap | "not graded" |
+| What the business sells, where, and to whom | Yes | The fit | Read the site, mark it assumed |
+| Records, data, photos, experts the business has | Yes | The proof | Ask once. Unknown proof counts as low until it is shown |
 | Sales value per question or service | Helps | Order inside a wave | "skipped: no sales values" |
 
 When engines disagree with each other about a fact, find the official source before grading. One of them may be right, which makes that question less weak than it looks.
@@ -76,51 +76,53 @@ Go through lines A1 to D6 in `references/reading-answers.md` for each answer. Th
 
 | Grade | Condition |
 |---|---|
-| Weak | Two or more signs, or no useful answer |
-| Mixed | One sign, partial coverage, or engines disagree |
+| Weak | This buyer still cannot act on it, or a fact that matters is wrong. One serious sign is enough |
+| Mixed | It helps in part, a sign leaves something open, or engines disagree |
 | Strong | Specific, sourced and consistent across engines and runs |
 
 If one engine is strong and another weak, grade the question mixed and name the weak engine, because the work may be aimed there.
 
-## Step 4. Score three things from 1 to 5
+## Step 4. Judge gap, fit and proof
 
-| Score | Gap. How weak are the answers | Fit. How close to what is sold | Proof. What can the business add now |
+Say high, middling or low for each, with the reason beside it.
+
+| | Gap. How weak are the answers | Fit. How close to what is sold | Proof. What can the business add now |
 |---|---|---|---|
-| 5 | No engine gives a useful answer, or it is wrong | Someone asking could buy this week | Own data with sample and period, or first hand detail nobody publishes |
-| 4 | Two or more signs in most runs | Asked by the right buyer, a step or two before buying | Specific facts from records or an expert, ready to use |
-| 3 | One clear sign, or engines disagree | Right buyer, early stage | Real experience, few figures |
-| 2 | Small omissions | Loosely related, or a service hardly sold | Only general knowledge |
-| 1 | Strong everywhere | The business does not sell it, or not to these people | Nothing to add |
+| High | No engine gives this buyer a useful answer, or it is wrong | The right buyer, buying now or a step or two before | A named fact ready to use, such as own data with sample and period, first hand detail, or specifics from records or an expert |
+| Middling | One clear hole, or engines disagree | The right buyer, early stage | Real experience, little written down |
+| Low | Small omissions, or strong everywhere | Loosely related, not sold, or not to these people | Only general knowledge |
 
-- A strong grade means a gap of 1 or 2. A weak grade means 4 or 5. Mixed usually means 3.
-- Proof of 4 or 5 needs the fact written down, for example "price range from our 2026 quotes". No fact named, no 4.
-- Fit falls to 1 when the business does not offer the thing, however good the question is.
+- The gap follows the grade. A weak answer is a high gap, a strong answer is a low one.
+- High proof needs the fact written down, for example "price range from our 2026 quotes". No fact named, not high.
+- Fit is low when the business does not offer the thing, however good the question is.
 - For unclear cases, such as records nobody has counted or a user who is not the payer, use the lines in `references/scoring-notes.md`.
 
-## Step 5. Sort into waves by the weakest score
+## Step 5. Sort into waves
 
-A total hides a fatal gap. Gap 5, fit 5 and proof 1 adds up to 11 and still fails, because the business has nothing to say.
+One low answer can sink a question that is high on the other two. A big gap and a perfect buyer are no use when the business has nothing to say.
 
-| Wave | Condition | Do |
+| Wave | Usually | Do |
 |---|---|---|
-| First wave | Gap 4 or 5, proof 4 or 5, fit 3 or more | Write now |
-| Next | Every score 3 or more, but not first wave | Write after, or raise proof first |
-| Waits | Any score of 1 or 2 | See the table below |
+| First wave | High gap, high proof, fit middling or better | Write now |
+| Next | Nothing low, but not first wave | Write after, or raise proof first |
+| Waits | Something is low | See the table below |
 | Not graded | Anything missing | Run it |
+
+Move a question when you have a better reason than the table, and say it. Order inside a wave by closeness to a sale, then by how many other questions the same page would answer.
+
+**For a long list,** the script does a first sort. It takes numbers from 1 to 5 as shorthand (4 or 5 is high, 3 middling, 1 or 2 low) and flags a grade that does not fit its gap. Its total is a hint. Your reasons set the order.
 
 ```
 python "${CLAUDE_SKILL_DIR}/scripts/rank_questions.py" --template > grades.csv
 python "${CLAUDE_SKILL_DIR}/scripts/rank_questions.py" grades.csv
 ```
 
-Order inside a wave by total, then by closeness to a sale, then by how many other questions the same page would answer.
-
 **What to do with a question that waits**
 
-| Low score | Do |
+| What is low | Do |
 |---|---|
 | Gap | Do not write to win it. Make sure an existing page covers it briefly if buyers need it |
-| Proof | Send to `information-gain`. If a fact turns up, score it again |
+| Proof | Send to `information-gain`. If a fact turns up, judge it again |
 | Fit | Leave it. Say why once |
 | Two or more | Drop it from the plan, keep it in the bank |
 
@@ -141,7 +143,7 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 - Regrade three questions without looking at the first result. If two or more change, the signs were read too loosely.
 - If everything is weak, you may be grading tone. Look for a missing fact in each.
 - If everything is strong, try the constrained version of each question.
-- If proof is 4 or 5 for every question, ask the owner to show the record behind two of them.
+- If proof is high for every question, ask the owner to show the record behind two of them.
 - Read the cited source for each weak answer. Sometimes the source is good and the engine used it badly. That gap is smaller than it looks.
 
 ## Look where a careless pass does not
@@ -154,15 +156,15 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 ## Ask only when it changes the work
 
-- "What records do you have on these five?" Recommend quotes, job sheets and tickets. Without a reply, proof stays at 2.
-- "Do you want more of this type of work?" Ask when fit is unclear and the gap is 4 or 5.
+- "What records do you have on these five?" Recommend quotes, job sheets and tickets. Without a reply, proof stays low.
+- "Do you want more of this type of work?" Ask when fit is unclear and the gap is high.
 
 ## Done when
 
 - Every question has a grade with quoted signs, or "not graded" with the prompt to run.
 - One fact in each answer was checked against an official source.
-- Every score of 4 or 5 for proof names the fact.
-- The script reports no mismatches between grade and gap.
+- Every high proof names the fact.
+- Each place in the order has a reason in words.
 - The person's own labels appear unchanged.
 - Each first wave question has a page, new or existing.
 
@@ -172,8 +174,8 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 **Grades (table)**
 
-| Question | Persona | Stage | Grade | Signs seen, quoted | Gap | Fit | Proof | Total | Wave |
-|---|---|---|---|---|---|---|---|---|---|
+| Question | Persona | Stage | Grade | Signs seen, quoted | Gap | Fit | Proof | Wave and why |
+|---|---|---|---|---|---|---|---|---|
 
 **First wave (table)**
 
@@ -190,9 +192,9 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 | Question | Signs seen | Grade | Gap | Fit | Proof | Wave |
 |---|---|---|---|---|---|---|
-| QB. Will a Tuckaway fit under a train seat in rush hour? | "Folding bikes are compact", no size, no train | Weak | 5 | 4 | 5, staff can measure the fold and photograph it on local trains | First wave |
-| QC. When was Tuckaway founded? | None | Strong | 1 | 2 | 1 | Waits |
-| QA. Is a folding bike safe on wet hills? | Two engines disagree about brakes | Mixed | 3 | 4 | 3, test rides, nothing recorded | Next |
+| QB. Will a Tuckaway fit under a train seat in rush hour? | "Folding bikes are compact", no size, no train | Weak | High | High | High, staff can measure the fold and photograph it on local trains | First wave |
+| QC. When was Tuckaway founded? | None | Strong | Low | Low | Low | Waits |
+| QA. Is a folding bike safe on wet hills? | Two engines disagree about brakes | Mixed | Middling | High | Middling, test rides, nothing recorded | Next |
 
 - QB wins because the shop can create the missing fact in an afternoon.
 - QA moves up if the shop writes down what it sees on test rides.
@@ -200,7 +202,7 @@ Order inside a wave by total, then by closeness to a sale, then by how many othe
 
 ## Hand-offs
 
-- First wave to `fan-out-map`, with `grades.csv` and the fact for each page.
+- First wave to `fan-out-map`, with the grades and the fact for each page.
 - Existing pages to `answer-block-rewrite`.
 - Low proof to `information-gain`.
 - Wrong answers about the business itself to `ai-answer-correction`, which goes before any new page.

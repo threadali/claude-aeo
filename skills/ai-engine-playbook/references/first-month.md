@@ -5,9 +5,9 @@ A plan for the common order "get us into [engine]". Move on only when the exit l
 | Stage | Do | Exit line |
 |---|---|---|
 | Days 1 and 2, see | Five to 20 questions, two or three runs, cited pages opened and sorted by type | Each question has a result and a type of source |
-| Day 3, supply | The shared checks and the engine's group from `engine-checks.md` | Every line has a mark and proof |
+| Day 3, supply | The shared checks and the engine's group from `engine-checks.md` | Every fault has proof, and what was not checked is named |
 | Days 4 to 6, unblock | Robots, firewall, index, one owner page per question | A fetch as the engine's agent returns the answer, and the index holds the page |
-| Days 7 to 14, answer | Rewrite the pages nearest to a win, ideally three to five | Each passes the tests of `answer-block-rewrite` |
+| Days 7 to 14, answer | Rewrite the pages nearest to a win, as many as can be done well | Each passes the tests of `answer-block-rewrite` |
 | Days 7 to 20, outside | Correct your entry on the pages it cites already, then ask for one or two new places | Corrections sent, with dates |
 | Day 20 onwards, wait and rerun | The same questions, the same conditions | Second log beside the first |
 

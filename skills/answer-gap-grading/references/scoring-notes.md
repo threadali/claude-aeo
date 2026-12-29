@@ -1,47 +1,40 @@
-# Notes for steady scores
+# Notes for steady judging
 
-The scale is in `SKILL.md` and does not change here. These notes settle the cases where two people would score differently. The scores here are starting values. Change one when your case calls for it, and then use it for the whole list.
+High, middling and low are explained in `SKILL.md`. These notes cover the cases where two people would judge differently. Depart from one when your case calls for it, and say why.
 
 ## Gap
 
-| No. | Case | Score |
+| No. | Case | Judge it |
 |---|---|---|
-| G1 | Weak in one engine, strong in the one customers use | 2 or 3. Name the engine |
-| G2 | Wrong in a way that could hurt somebody | 5, and pass it on today |
-| G3 | Right and thin | 3 |
-| G4 | Right, complete, cites only sellers | 2 |
-| G5 | Strong for the plain question, weak for the constrained one | Score the constrained one as its own row |
-| G6 | The engine says it does not know | 5 if the fact exists somewhere, "not graded" if nobody could know |
+| G1 | Weak in one engine, strong in the one customers use | Low or middling. Name the engine |
+| G2 | Wrong in a way that could hurt somebody | High, and pass it on today |
+| G3 | Right and thin | Middling |
+| G4 | Right, complete, cites only sellers | Low |
+| G5 | Strong for the plain question, weak for the constrained one | Judge the constrained one as its own row |
+| G6 | The engine says it does not know | High if the fact exists somewhere, "not graded" if nobody could know |
 
 ## Fit
 
-| No. | Case | Score |
+| No. | Case | Judge it |
 |---|---|---|
-| F1 | The buyer asks, for a product that is out of stock for good | 1 |
-| F2 | The user asks, another person pays | 3 or 4, by how much the user decides |
-| F3 | The right buyer, outside the area served | 1 |
+| F1 | The buyer asks, for a product that is out of stock for good | Low |
+| F2 | The user asks, another person pays | Middling or high, by how much the user decides |
+| F3 | The right buyer, outside the area served | Low |
 | F4 | Existing customers ask it | Support, not this list. Unless new buyers ask it too |
-| F5 | A small service the owner wants to grow | Score what is sold now, and note the plan |
+| F5 | A small service the owner wants to grow | Judge what is sold now, and note the plan |
 
 ## Proof
 
-| No. | Case | Score |
+| No. | Case | Judge it |
 |---|---|---|
-| P1 | "We have done this for 20 years" with nothing written down | 3 at most |
-| P2 | Records exist and nobody has counted them | 3. It becomes 4 or 5 after the count |
-| P3 | An expert who will be named and answers in detail | 4 |
-| P4 | Data that the owner will not publish | 2 |
-| P5 | A case study with one customer | 3, or 4 if it answers exactly this question |
-| P6 | A figure from somebody else's report | 2. Every rival can quote it too |
+| P1 | "We have done this for 20 years" with nothing written down | Middling at most |
+| P2 | Records exist and nobody has counted them | Middling. It becomes high after the count |
+| P3 | An expert who will be named and answers in detail | High |
+| P4 | Data that the owner will not publish | Low |
+| P5 | A case study with one customer | Middling, or high if it answers exactly this question |
+| P6 | A figure from somebody else's report | Low. Every rival can quote it too |
 
-## Two people, one list
-
-1. Each scores ten questions alone.
-2. Compare. A difference of one point is fine. For two or more, both read out the words they relied on.
-3. Write the agreed rule under the case above, with the date.
-4. Score the rest. Swap five at the end as a check.
-
-## From a score to a page brief
+## From a judgement to a page brief
 
 One line per first wave question. If a part cannot be filled, it is not first wave yet.
 
@@ -57,4 +50,4 @@ One line per first wave question. If a part cannot be filled, it is not first wa
 | The engine now uses your fact and cites somebody else | They repeated it | Make your page the plain original, with sample and date |
 | The answer got better without you | The gap closed | Move the question to "waits" |
 
-After ten or so pages, compare gap scores with what happened. If questions scored 5 did no better than those scored 3, the reading was off or the score says little in this field. Tell the owner either way.
+After ten or so pages, compare the gaps with what happened. If high gaps did no better than middling ones, the reading was off or the gap says little in this field. Tell the owner either way.

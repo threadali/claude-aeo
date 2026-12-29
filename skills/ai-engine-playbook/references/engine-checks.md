@@ -1,6 +1,6 @@
 # Checks for each engine
 
-Run the shared lines first, then only the group for the engine asked about. Mark each line pass, fault or not checked, with the proof. Agent names, partners and report names were checked on 26 December 2026 against the pages listed in `engines.md`. Open the vendor's page again for any line a decision rests on, and write the date you looked.
+Run the shared lines first, then only the group for the engine asked about. Keep the proof for each fault, and name what you could not check. Agent names, partners and report names were checked on 26 December 2026 against the pages listed in `engines.md`. Open the vendor's page again for any line a decision rests on, and write the date you looked.
 
 What an engine picks once it can see a page is not published in detail. Lines about emphasis are worded as things to try.
 
